@@ -5,6 +5,7 @@ This file is for people and agents changing the automations or the brain templat
 - **The README is for founders, and it stays short:** what you install and what it does. Anything for maintainers goes in this file.
 - **Automations are skills.** Each automation lives in `automations/<automation>/SKILL.md`. A folder with only a `README.md` is a planned automation and is not loaded as a skill. Keep the table in `README.md` in step with this folder.
 - **Every automation starts with `START.md`.** An automation's `SKILL.md` runs those checks before its first step: AI Rob set up (if not, send the founder to https://airobsnyder.com/ and stop), then Autopull set up (if not, run the `setup` automation). Only `setup` skips that second check.
+- **Every judgment goes to AI Rob.** Any step that judges (who has PULL, what to say, what to do, what to change, whether it worked) is marked **AI Rob** and names the job it asks for. Autopull itself only gathers, counts, files and sends. `START.md` section 3 is the rule.
 - **Every gap goes back to AI Rob.** When an automation finds AI Rob has no job, asset or answer for something, it follows `FEEDBACK.md`. Every `SKILL.md` that calls AI Rob points to it.
 - **Each automation maps to a scheduled run** (`setup` step 5). A new automation that runs on its own adds its run there and to `brain/automations/settings.md`.
 - **No AI Rob content in this repo.** An automation names the AI Rob job it needs ("run extreme deal review", "write the call plan") and never copies AI Rob's instructions, doctrine or wording.
