@@ -1,16 +1,15 @@
 # Company
 
+Filled in by `setup` from the website, docs, emails and calls. "Not found" means setup couldn't find it.
+
 Last updated: [date]
 
 - **Company:**
 - **What we sell, in one line:**
-- **Typical first contract (per year):**
-- **Current ARR:**
-- **Stage:**
-- **Goal and by when:** (default: $100M ARR)
+- **Who we sell to today:**
 
 ## Who sells
 
-| Person | Role | Hours a week they can sell |
-|---|---|---|
-| | | |
+| Person | Role |
+|---|---|
+| | |

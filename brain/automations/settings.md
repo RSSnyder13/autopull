@@ -1,33 +1,41 @@
 # Autopull settings
 
-Filled in by `setup`. Change anything by telling the agent, or by editing this file.
+Setup fills this in with the defaults below. Change anything by telling the agent, or by editing this file.
 
 Last changed: [date]
 
-- **Brain:** [full path to this folder]
-- **Sellers:** [names, so coaching is split by person]
-- **Notify on:** [Slack / email / push / desktop] · tested: [date, or "not yet"]
+- **Sellers:** [the people on the founder's side of the calls, so coaching is split by person]
+- **Messages go to:** the founder's own email if email is connected, otherwise this app · tested: [date, or "not yet"]
+
+## Where the brain lives
+
+Setup fills this in from what the founder already uses. "This folder" means the default path in the brain's `AGENTS.md`.
+
+- **Settings, changes, runs, reports, feedback:** [this folder / Notion page / Drive folder, with its link]
+- **Deals:** [this folder / the CRM (name), its stages are the sales process steps]
+- **Company, case study, sales process, materials, coaching, learnings:** [this folder / Notion / Drive, with links]
+- **The sales process page:** [this folder / where it was published]
 
 ## Schedule
 
-- **Morning run (deal-check, then call-prep):** [weekdays 7:30]
-- **During the day (call-review, replies to buyer emails, same-day call-prep, reminders):** [every hour, 9:00 to 18:00, weekdays]
-- **Reminder before each call:** [within the hour before]
-- **Weekly review:** [Friday 15:00]
+- **Morning run (deal-check, then call-prep):** weekdays 7:30
+- **During the day (call-review, replies to buyer emails, same-day call-prep, reminders):** every hour, 9:00 to 18:00, weekdays
+- **Reminder before each call:** within the hour before
+- **Weekly review:** Friday 15:00
 - **Scheduled in:** [the agent's scheduler / cron on <machine>] · [task names or ids]
 
 ## Drafts
 
-- **Email drafts:** [put follow-ups in my email drafts / keep them in the brain only]
-- **Sending:** never. Everything is a draft. [Change only if the founder says so, and say what may be sent.]
+- **Email drafts:** put them in my email drafts, if email is connected
+- **Sending:** never. Everything is a draft.
 
 ## In the loop or not
 
-- **Sales process, scripts and materials:** [review first / apply and notify me]
-- **Coaching:** [review first / apply and notify me]
-- **Case study:** always review first
+- **Sales process, scripts and materials:** apply and tell me
+- **Coaching:** apply and tell me
+- **Case study:** always waits for my yes
 
 ## Feedback to AI Rob
 
-- **Send feedback on AI Rob's gaps:** [send automatically / ask me first / don't send]
-- **Include our company and product in it:** [yes / no]. Buyer names are always taken out.
+- **Send feedback on AI Rob's gaps:** send automatically, with buyer names taken out
+- **Include our company and product in it:** no

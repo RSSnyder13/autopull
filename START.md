@@ -18,11 +18,13 @@ Then end. When they come back, run this check again before anything else.
 
 ## 2. Autopull is set up
 
-First find the brain. It is the folder named in the request or the scheduled task. If none is named, it is the working folder, or the folder inside it, whose `AGENTS.md` has the GTM brain's "Where things are" table.
+First find the brain. The brain is the founder's documents, wherever they live: a folder or repo, Notion, Google Drive, their CRM, or a mix. Its `automations/settings.md` says where each document lives ("Where the brain lives"). Find that settings document in this order: the location named in the request or the scheduled task; the location recorded in the working folder's `CLAUDE.md` or the agent's memory; the working folder, or the folder inside it, whose `AGENTS.md` has the GTM brain's "Where things are" table.
+
+Read and write every document where the settings say it lives. The paths in the automations are the default layout, for a brain that's a folder.
 
 Autopull is set up when all of these exist in the brain:
-- The brain's folders and `automations/settings.md` (from `${CLAUDE_PLUGIN_ROOT}/brain/`).
-- A written case study in `gtm/case-study.md` and a written sales process in `gtm/sales-process.md` (more than the template's "Empty until then" text).
+- `automations/settings.md`.
+- A written case study and a written sales process (more than the template's "Empty until then" text).
 
 If any are missing, tell the founder in one line that Autopull has to be set up first, then run the `setup` automation. When setup is done, carry on with what they asked for.
 
@@ -33,6 +35,7 @@ The only thing that skips this check is the `setup` automation itself.
 Autopull gathers, counts, files, drafts what AI Rob wrote, and sends. It never judges. Every judgment comes from AI Rob, asked for by job name, with no exceptions and no fallback.
 
 - **What counts as judgment:** who has PULL, the case study and ICP, which step of the sales process a call or deal is at, what to say or show a buyer, what to do about a deal, what a call did well or badly, coaching, what to change in the sales process, and whether a change worked. If you're unsure, it's judgment.
+- **Ask for a job, not a setup.** Loading AI Rob is not a request to it. Don't run AI Rob's own onboarding, setup, GTM agent, homepage or goal: Autopull replaces them. Every time you ask AI Rob for a job, tell it: this is Autopull asking; answer from the evidence given; don't ask the founder questions, list them in your answer instead; Autopull covers the sales process from the first meeting on, with no goals, revenue targets or pipeline.
 - **Ask AI Rob, then copy.** Every file, field and message that holds a judgment is copied from what AI Rob returned. Never fill one in, shorten it into something new, or soften it yourself. Each file written from AI Rob's answer starts with the line `> AI Rob: <the job>, YYYY-MM-DD`.
 - **If AI Rob can't be loaded at any point in a run,** stop the run there. Tell the founder what didn't get done and that AI Rob needs to be set up at https://airobsnyder.com/.
 - **If AI Rob has no job for it, or doesn't answer it,** don't do it yourself. Leave it undone, tell the founder in one line, and follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
