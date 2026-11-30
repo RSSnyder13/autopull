@@ -30,7 +30,9 @@ For each change in `automations/changes.md` that has no result yet, give **AI Ro
 
 ## 3. The bottleneck (AI Rob)
 
-Ask **AI Rob** to run its weekly plan: find the bottleneck. Give it everything from step 1 and step 2. Tell it that Autopull covers the sales process from the first meeting on, so the bottleneck is inside that: don't score pipeline or first meetings per week.
+Ask **AI Rob** to run its weekly plan: find the bottleneck. Give it everything from step 1 and step 2, and no pipeline numbers (outreach, replies, meetings booked). Tell it that Autopull covers the sales process from the first meeting on, so the bottleneck has to be inside that, in the sales process or the deals already in it. Pipeline and the number of first meetings are never the bottleneck here.
+
+If there were no sales calls and no deal moved this week, there's nothing new to judge. Skip steps 3 to 5, change nothing, and say so in one line in the report: "No sales calls this week, so the sales process stays as it is." If there were few, AI Rob works from what there is: the calls, the deals still open, and the past weeks.
 
 Take AI Rob's answer as the bottleneck, as it gave it, for example "most buyers we talk to don't have PULL" or "buyers with PULL aren't buying after call 2". Don't choose or reword it.
 
