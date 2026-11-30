@@ -15,11 +15,9 @@ This is how to implement PULL in your sales process, without having to think abo
 - **Your deals:** tells you who's gone quiet and what to do, and drafts replies to buyers.
 - **Your week:** analyzes everything, suggests changes to your ICP, your sales process and your coaching, then checks whether you followed them and whether they worked. You can have the changes made for you and just be told what changed.
 
-It doesn't do outreach.
-
 ## Install
 
-Install AI Rob in the same app first: https://airobsnyder.com/. Then install Autopull and say **"set up Autopull"**.
+Install Autopull, then say **"set up Autopull"**.
 
 **Claude Code**
 
