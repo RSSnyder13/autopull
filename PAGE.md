@@ -15,7 +15,7 @@ Rebuild the page from the brain's files. Keep the template's layout, sections an
 | Section | Built from |
 |---|---|
 | 1. Your ICP | The newest version in `gtm/case-study.md`. Mark it "waiting for your yes" if it hasn't been approved. |
-| 2. The steps of your sales process | The newest version of `gtm/sales-process.md`: one card per step, in order, with its name, goal, and links to its script, deck or agreement, and follow-up. |
+| 2. The steps of your sales process | The newest version of `gtm/sales-process.md`: one card per step, in order, with its name, goal, its script, and links to its deck, follow-up and agreement in `gtm/materials/<step>/`. |
 | 3. Your deals | The fields at the top of every `deals/*/deal.md` that isn't won or lost: deal, step, PULL, next step. Deals with PULL first. Below the table, the counts per step: calls held, how many had PULL, how many moved to the next step. |
 | 4. What Autopull does for you | `automations/settings.md`: when each run happens and where messages go. |
 | 5. How it's improving | `automations/changes.md` and `gtm/learnings.md`, newest first: what changed, why, whether it was followed, and whether it worked. |

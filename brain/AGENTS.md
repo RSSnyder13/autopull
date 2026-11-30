@@ -17,11 +17,12 @@ Also:
 
 | Path | What it holds | Written by |
 |---|---|---|
-| `company/company.md` | What we sell, price, stage, the goal and its date, who sells and their hours | Founder, at setup |
-| `company/product.md` | What the product does, pricing, the moment a customer "hits X" | Founder, at setup |
+| `company/company.md` | What we sell, to whom, and who sells | Setup, from the founder's own data |
+| `company/product.md` | What the product does, pricing, the moment a customer "hits X" | Setup, from the founder's own data |
 | `company/tools.md` | Which tools are connected and where each kind of data lives | Setup, updated when a tool is added |
 | `gtm/case-study.md` | The repeatable case study. Current version on top, every past version below | Setup, then changes the founder approves |
 | `gtm/sales-process.md` | The founder's steps, each with the PULL stage it gets a buyer to, its script, materials and follow-up. Dated versions | Setup, then the weekly review |
+| `gtm/materials/<step>/` | The deck, follow-up email and agreement for each step of the sales process. Call prep fits them to each buyer | AI Rob, in setup, then the weekly review |
 | `gtm/coaching.md` | What each seller should change on calls. Dated entries per seller | Setup, then the weekly review |
 | `gtm/learnings.md` | What each week taught us. One dated entry per week | Weekly review |
 | `gtm/sales.md` | One row per sales call | Call review |
@@ -49,7 +50,7 @@ To load AI Rob:
 
 1. If an `ai-rob` skill is installed, load it.
 2. If not, and a Skillfully connector is available, load the skill named exactly `ai-rob` from it.
-3. Ask for the job by name and follow its routing.
+3. Ask for the job by name, as the plugin's `START.md` section 3 says.
 
 If AI Rob can't be loaded, do nothing else. Tell the founder to set it up at https://airobsnyder.com/ and ask again. Every judgment in this brain comes from AI Rob (the plugin's `START.md` says what counts): never write one yourself, from memory or otherwise. Never copy AI Rob's instructions into this repo.
 

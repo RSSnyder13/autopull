@@ -7,7 +7,6 @@ Where each kind of data lives, and whether the agent can reach it. Automations r
 | Calendar | | | |
 | Email | | | |
 | Call recordings and transcripts | | | |
+| Docs (scripts, decks, playbooks) | | | |
 | CRM | | | |
-| Billing / revenue | | | |
-| Product analytics | | | |
 | Notifications (where the founder gets messages) | | | |

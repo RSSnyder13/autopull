@@ -42,7 +42,7 @@ Have **AI Rob** write this week's entry at the top of `gtm/learnings.md`, with t
 
 ## 5. Fix the bottleneck (AI Rob)
 
-Ask **AI Rob** for the changes that fix the bottleneck it found, and only that, each with what changes and what we expect to see. Depending on the bottleneck, that's the case study (who has PULL and where it repeats), the steps, scripts, materials and follow-ups in `gtm/sales-process.md`, or a seller's coaching. When the case study changes, AI Rob also updates the parts of the sales process and coaching that depend on it.
+Ask **AI Rob** for the changes that fix the bottleneck it found, and only that, each with what changes and what we expect to see. Depending on the bottleneck, that's the case study (who has PULL and where it repeats), the steps, scripts and follow-ups in `gtm/sales-process.md` and the materials in `gtm/materials/`, or a seller's coaching. When the case study changes, AI Rob also updates the parts of the sales process and coaching that depend on it.
 
 Add each change to `automations/changes.md` as AI Rob wrote it. Then, per `automations/settings.md`:
 * **Sales process, scripts, materials and coaching, "apply and notify":** write AI Rob's new version of `gtm/sales-process.md` and its new entry in `gtm/coaching.md`, and mark the changes applied. Tomorrow's prep uses them.

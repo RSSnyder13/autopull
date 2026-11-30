@@ -37,7 +37,7 @@ Have **AI Rob** write the call plan for this step, from the current `gtm/sales-p
 
 ## 4. The materials (AI Rob)
 
-Make the materials this step lists in `gtm/sales-process.md`, all in the same prep folder. Have **AI Rob** make each one:
+Make the materials this step lists in `gtm/sales-process.md`, all in the same prep folder. Have **AI Rob** make each one, starting from the step's materials in `gtm/materials/<step>/` and fitting them to this buyer:
 * **Deck:** `deck.html`, one self-contained HTML file the founder can open and present. The slides AI Rob says this call needs, built on the case study.
 * **Buyer doc:** `buyer-doc.md`, for example the recap and agenda a champion forwards before call 2.
 * **Agreement:** `agreement.md`, the simple agreement, at the step where the deal closes.

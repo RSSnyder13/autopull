@@ -1,6 +1,6 @@
 ---
 name: setup
-description: The setup automation, and the way into Autopull. Finds the founder's GTM brain or makes one, pulls in their past sales calls, deals and current sales process, has AI Rob audit it all (who has PULL, where deals die, what to change), writes the case study and an opinionated sales process, shows it all on one page, and schedules the daily and weekly automations. Use for "get started", "set me up", "set up Autopull", "set up my sales process", "audit my sales", and whenever another automation finds Autopull isn't set up.
+description: The setup automation, and the way into Autopull. With almost no questions, it pulls the founder's past sales calls (Fathom, Granola or any call recorder), email, calendar, CRM and docs, has AI Rob audit them, and has AI Rob write the founder's ICP (case study), sales process, scripts and materials for every step. It shows it all on one page, schedules the daily and weekly automations, and only then asks the founder what's different. Use for "get started", "set me up", "set up Autopull", "set up my sales process", "audit my sales", and whenever another automation finds Autopull isn't set up.
 version: 0.2.0
 ---
 
@@ -8,59 +8,71 @@ version: 0.2.0
 
 > `${CLAUDE_PLUGIN_ROOT}` is the Autopull folder, two levels up from this `SKILL.md`. If the variable isn't set (Codex, ChatGPT, Claude.ai), use that folder.
 
-Turns whatever sales process the founder has into Rob's: a brain that holds everything, an audit, a written case study and sales process, the page that shows it, and the automations on a schedule. After setup the founder only works with customers. Paths below are in the founder's GTM brain unless they start with `${CLAUDE_PLUGIN_ROOT}`. Every step marked **AI Rob** needs AI Rob loaded first, as the brain's `AGENTS.md` says.
+Builds the founder's whole PULL sales process from their own data, with almost no questions. Pull everything first, have AI Rob generate everything, then show the founder and let them correct it. Paths below are in the founder's GTM brain unless they start with `${CLAUDE_PLUGIN_ROOT}`. Every step marked **AI Rob** follows section 3 of `${CLAUDE_PLUGIN_ROOT}/START.md`.
+
+**Don't ask the founder anything until step 7.** No goals, revenue, ARR, targets or pipeline questions, ever: Autopull doesn't use them. The one exception is in step 2: if no call recorder and no email are connected, there's nothing to build from, so ask for that and nothing else.
 
 ## Before anything
 
 Run check 1 in `${CLAUDE_PLUGIN_ROOT}/START.md`: AI Rob is set up. If it isn't, send the founder to https://airobsnyder.com/ and stop. Skip check 2: this automation is what sets Autopull up.
 
-If Autopull is already set up (check 2 in `START.md` passes), say so, show the sales process page, then run only what's missing: step 5 if nothing is scheduled, and step 1's top-up of template files that are missing.
+If Autopull is already set up (check 2 in `START.md` passes), say so, show the sales process page, then run only what's missing.
 
 ## 0. Show what they're going to get
 
-Before anything else, show the founder the empty sales process page (`${CLAUDE_PLUGIN_ROOT}/brain/sales-process.html`, as `${CLAUDE_PLUGIN_ROOT}/PAGE.md` says) and tell them in one line: this is what setup builds, from their own calls.
+Show the founder the empty sales process page (`${CLAUDE_PLUGIN_ROOT}/brain/sales-process.html`, as `${CLAUDE_PLUGIN_ROOT}/PAGE.md` says) and tell them in one line: this is what setup builds from their own calls, and they don't need to do anything until it's done.
 
-## 1. Find the brain, or make one
+## 1. The brain
 
-Look before you make. Check the working folder, then ask the founder in one question whether they already keep their company or sales knowledge somewhere you can reach: a repo, a folder, a notes vault.
+* If the working folder, or a folder inside it, is already an Autopull brain (an `AGENTS.md` with the brain's "Where things are" table), use it. Copy in any file from `${CLAUDE_PLUGIN_ROOT}/brain/` it doesn't have yet. Never overwrite one that exists.
+* If the working folder is the founder's own repo or notes, use it as the brain. Copy in every file from `${CLAUDE_PLUGIN_ROOT}/brain/` that doesn't clash. If `AGENTS.md`, `CLAUDE.md` or `README.md` already exist, add the template's content to the end of each as a "GTM brain" section instead. Leave the founder's own files where they are.
+* Otherwise, copy `${CLAUDE_PLUGIN_ROOT}/brain/` into the working folder and run `git init`.
 
-* **An Autopull brain** (an `AGENTS.md` with the brain's "Where things are" table): use it. Copy in any file from `${CLAUDE_PLUGIN_ROOT}/brain/` that it doesn't have yet. Never overwrite one that exists.
-* **Some other repo or knowledge base:** use it as the brain. Copy in every file from `${CLAUDE_PLUGIN_ROOT}/brain/` that doesn't clash. If `AGENTS.md`, `CLAUDE.md` or `README.md` already exist, add the template's content to the end of each as a "GTM brain" section instead. Leave the founder's own files where they are, and list the ones that hold deals, call notes or playbooks in `company/tools.md` so the audit reads them.
-* **Nothing:** copy `${CLAUDE_PLUGIN_ROOT}/brain/` into the working folder and run `git init`. Tell the founder to keep it private: it holds their prospects and customers.
+Write the brain's full path at the top of `automations/settings.md`.
 
-Write the brain's full path at the top of `automations/settings.md`. Every scheduled run uses it to find the brain.
+## 2. Find what's connected
 
-Then ask the founder the questions in `company/company.md` and `company/product.md` and fill them in. If they don't know something yet, write "not defined yet".
+Look at the tools this agent can already use. Don't ask. Check for:
+* **Call recordings and transcripts:** Fathom, Granola, Gong, Fireflies, Otter, Zoom, or any other.
+* **Email and calendar:** Gmail, Outlook, Google Calendar.
+* **CRM:** HubSpot, Salesforce, Attio, Pipedrive, or any other.
+* **Docs:** Google Drive, Notion, or the founder's own files in the working folder.
 
-## 2. Connect and pull the data
+Write what you found in `company/tools.md`. For anything missing, write "not connected" and what connecting it would add.
 
-* Find out which tools the founder uses and which are connected to this agent: calendar, email, call recorder, CRM, billing, product analytics, and where they want messages. Fill in `company/tools.md`. For anything not connected, write "not connected", say what connecting it unlocks, and offer to connect it now. The calendar, the call recorder and email matter most: without them nothing runs on its own.
-* Pull what the connected tools hold:
-   * Every past sales call and its transcript.
-   * Every deal, and how it ended: who bought, who didn't, who went quiet (CRM, billing, email).
-   * What success looks like after the sale, and which customers got there (product analytics, billing, the founder). This is X in `company/product.md`.
-* Create a folder in `deals/` for each buyer, as `deals/README.md` describes. If a connected tool has no transcripts, ask the founder for them and save them in `raw/calls/`.
+If no call recorder and no email are connected, ask the founder for exactly one thing: connect their call recorder and email (offer to add the connectors if the app can), or paste a few call transcripts. Save pasted transcripts in `raw/calls/`.
 
-## 3. Pull in their current sales process
+## 3. Pull everything
 
-Ask the founder for whatever they run today, in whatever shape it's in: call scripts, decks, a playbook, email templates, CRM stages, their own notes on what works. Save each in `raw/imports/` as it came. If they have nothing written, ask them to describe how a deal goes from first call to signed, and save that.
+From every connected tool, without asking:
+* **Every past sales call** and its transcript.
+* **Every deal:** the emails with each buyer, meetings, CRM records, and how it ended (bought, didn't, went quiet).
+* **What the founder runs today:** call scripts, decks, playbooks, email templates and CRM stages, from their docs, their email and the CRM. Save each in `raw/imports/` as it came.
+* **The company and product:** what they sell, to whom, the price, who sells, and what a customer gets once it works. Take these from the website, docs, emails and calls. Fill in `company/company.md` and `company/product.md`, and write "not found" for anything you can't find.
+
+Create a folder in `deals/` for each buyer, as `deals/README.md` describes.
 
 ## 4. The audit (AI Rob)
 
-Have **AI Rob** run the sales audit across all of it: the calls, the deals and how they ended, who got to X, and the founder's current process. Everything below is AI Rob's, copied from what it returned:
+Ask **AI Rob** to run the sales audit on everything from step 3, as section 3 of `START.md` says. Everything below is AI Rob's, copied from what it returned:
 
 * `pull` and `stage` on every `deal.md`, with the deciding evidence in its timeline.
-* `reports/audit-YYYY-MM-DD.md`: who has PULL and who doesn't, where deals die and why, what the current process does that works and what it doesn't, the case study, and the first changes, each with what it should change.
-* The first `gtm/case-study.md` and `gtm/sales-process.md`, in the template's shape. Keep the founder's own step names and order where they work; AI Rob changes them only where the evidence says to. Every step says which PULL stage it gets a buyer to. Where it differs from what the founder ran before, say what changed and why. Anything in `gtm/overrides.md` wins.
-* The first entry in `gtm/coaching.md`, one section per seller.
+* `reports/audit-YYYY-MM-DD.md`: who has PULL and who doesn't, where deals die and why, what the founder's current process does that works and what doesn't, and what changes.
+* `gtm/case-study.md`: the ICP, the repeatable case study.
+* `gtm/sales-process.md`, in the template's shape: the steps (keeping the founder's own names and order where they work), the PULL stage each one gets a buyer to, and the script for each.
+* `gtm/coaching.md`: the first entry, one section per seller.
 
-Show the founder the audit and the case study. The case study waits for their yes, as the brain's rules say.
+Keep AI Rob's questions for the founder. They go in step 7.
 
-If AI Rob couldn't judge something, or had nothing for a part of the founder's process, follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
+## 5. The materials for every step (AI Rob)
 
-## 5. Settings and schedule
+For every step in `gtm/sales-process.md`, ask **AI Rob** for the materials that step uses, built on the case study: the deck (`deck.html`, one self-contained HTML file), the follow-up email, and for the step where the deal closes, the agreement. Save them in `gtm/materials/<step>/`. Call prep starts from these and fits them to each buyer.
 
-Ask the founder the questions in `automations/settings.md` and fill it in. Use the defaults for anything they don't care about. Then schedule three runs, each with the brain's path in its prompt:
+If AI Rob has no job for one, leave it out, say so in step 7, and follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
+
+## 6. Settings and schedule
+
+Fill in `automations/settings.md` with its defaults, without asking. Take the sellers from the people on the founder's side of the calls. Then schedule three runs, each with the brain's path in its prompt:
 
 | Run | When (default) | What it runs |
 |---|---|---|
@@ -70,12 +82,13 @@ Ask the founder the questions in `automations/settings.md` and fill it in. Use t
 
 * Use the agent's own scheduler if it has one. Otherwise use cron with the agent's command line, for example: `30 7 * * 1-5 cd <brain> && claude -p "Run the Autopull morning run: deal-check, then call-prep." --permission-mode acceptEdits`.
 * Write what was scheduled, and where, in `automations/settings.md`.
-* Send one test message where the founder wants them and confirm they got it.
 
-## 6. Show the page and tell the founder
+## 7. Show it, then ask
 
-Fill in the sales process page and show it, as `${CLAUDE_PLUGIN_ROOT}/PAGE.md` says. Then one short message:
-* What was set up, and what isn't connected (and what that costs them).
-* The audit's headline, copied from the audit: who has PULL, the biggest leak, the first change.
-* What happens next: when the first morning message arrives, and that after each call a review and a drafted next step will arrive by themselves.
-* What needs them: the case study yes, and any "review first" settings.
+Fill in the sales process page and show it, as `${CLAUDE_PLUGIN_ROOT}/PAGE.md` says. Then one message:
+* What was built: the ICP, the steps and scripts, the materials, every deal, and the audit's headline (copied from the audit).
+* What it was built from, and what isn't connected.
+* What happens next: when the first morning message arrives, and that after each call a review and a drafted next step arrive by themselves. The settings it chose, and that they can change any of them by saying so.
+* The questions: AI Rob's questions from step 4, then "What's different from how you see it?" The case study waits for their yes, as the brain's rules say.
+
+When the founder corrects something, give **AI Rob** the correction and write its new version. Never make the change yourself. If the founder says "that's not how I want to do it", add a dated entry to `gtm/overrides.md` first.

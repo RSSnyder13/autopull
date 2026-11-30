@@ -7,7 +7,7 @@ This file is for people and agents changing the automations or the brain templat
 - **Every automation starts with `START.md`.** An automation's `SKILL.md` runs those checks before its first step: AI Rob set up (if not, send the founder to https://airobsnyder.com/ and stop), then Autopull set up (if not, run the `setup` automation). Only `setup` skips that second check.
 - **Every judgment goes to AI Rob.** Any step that judges (who has PULL, what to say, what to do, what to change, whether it worked) is marked **AI Rob** and names the job it asks for. Autopull itself only gathers, counts, files and sends. `START.md` section 3 is the rule.
 - **Every gap goes back to AI Rob.** When an automation finds AI Rob has no job, asset or answer for something, it follows `FEEDBACK.md`. Every `SKILL.md` that calls AI Rob points to it.
-- **Each automation maps to a scheduled run** (`setup` step 5). A new automation that runs on its own adds its run there and to `brain/automations/settings.md`.
+- **Each automation maps to a scheduled run** (`setup` step 6). A new automation that runs on its own adds its run there and to `brain/automations/settings.md`.
 - **No AI Rob content in this repo.** An automation names the AI Rob job it needs ("run extreme deal review", "write the call plan") and never copies AI Rob's instructions, doctrine or wording.
 - **Automations write only into the founder's brain,** using the paths in `brain/AGENTS.md`. If an automation needs a new file, add it to `brain/` and to the table in `brain/AGENTS.md`.
 - **Refer to plugin files with `${CLAUDE_PLUGIN_ROOT}`** (for example `${CLAUDE_PLUGIN_ROOT}/brain/`), never with `../` paths.
