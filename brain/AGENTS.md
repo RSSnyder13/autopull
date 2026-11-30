@@ -1,6 +1,6 @@
 # GTM brain
 
-This folder is the founder's GTM brain: everything known about who buys, why, how deals move, and what the automations have learned. It is a private git repo, or a folder inside the founder's own repo. Every automation reads and writes here.
+This folder is the founder's GTM brain, and their CRM: everything known about who buys, why, how deals move, and what the automations have learned. The founder can make it their own (their step names, their own fields on a deal, their own files). The automations only need what's in the table below. It is a private git repo, or a folder inside the founder's own repo. Every automation reads and writes here.
 
 ## Three rules
 
@@ -21,7 +21,7 @@ Also:
 | `company/product.md` | What the product does, pricing, the moment a customer "hits X" | Founder, at setup |
 | `company/tools.md` | Which tools are connected and where each kind of data lives | Setup, updated when a tool is added |
 | `gtm/case-study.md` | The repeatable case study. Current version on top, every past version below | Setup, then changes the founder approves |
-| `gtm/sales-process.md` | Each step of the sales process: goal, exit, script, materials, follow-up. Dated versions | Setup, then the weekly review |
+| `gtm/sales-process.md` | The founder's steps, each with the factory stage it gets a buyer to, its script, materials and follow-up. Dated versions | Setup, then the weekly review |
 | `gtm/coaching.md` | What each seller should change on calls. Dated entries per seller | Setup, then the weekly review |
 | `gtm/learnings.md` | What each week taught us. One dated entry per week | Weekly review |
 | `gtm/sales.md` | One row per sales call | Call review |
@@ -30,7 +30,7 @@ Also:
 | `deals/<person-company>/deal.md` | One buyer or opportunity: current state on top, timeline below | Any automation that touches the deal |
 | `deals/<person-company>/prep/<YYYY-MM-DD-HHMM>/` | The plan and materials for one call | Call prep |
 | `deals/<person-company>/reviews/<YYYY-MM-DD-HHMM>/` | One AI Rob deal review and the drafted next step. Never edited | Call review |
-| `deals/<person-company>/drafts/` | Moves drafted for a deal that needs one | Deal check |
+| `deals/<person-company>/drafts/` | Replies to buyer emails and moves for deals that need one, each with what the founder did with it | Deal check |
 | `automations/settings.md` | Where the brain is, the schedule, drafts, and whether the founder reviews changes first | Setup, then the founder |
 | `automations/changes.md` | Every change suggested or made, its hypothesis, and whether it worked | Weekly review |
 | `automations/runs/YYYY-MM-DD.md` | What each automation did that day and what it sent | Every automation |

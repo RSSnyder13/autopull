@@ -11,7 +11,7 @@ Last changed: [date]
 ## Schedule
 
 - **Morning run (deal-check, then call-prep):** [weekdays 7:30]
-- **During the day (call-review, same-day call-prep, reminders):** [every hour, 9:00 to 18:00, weekdays]
+- **During the day (call-review, replies to buyer emails, same-day call-prep, reminders):** [every hour, 9:00 to 18:00, weekdays]
 - **Reminder before each call:** [within the hour before]
 - **Weekly review:** [Friday 15:00]
 - **Scheduled in:** [the agent's scheduler / cron on <machine>] · [task names or ids]

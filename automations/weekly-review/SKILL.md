@@ -1,6 +1,6 @@
 ---
 name: weekly-review
-description: The weekly-review automation, which is what makes the sales process improve itself. Once a week it refreshes the factory, checks whether last week's changes were used and worked, writes down what the week taught, and has AI Rob change the case study, the sales process (steps, scripts, materials, follow-ups) and each seller's coaching. It applies the changes or asks first, as the founder chose, and sends AI Rob feedback on its gaps. Use for "weekly sales review", "what did we learn this week", "improve my sales process", or the weekly scheduled run.
+description: The weekly-review automation, which is what makes the sales process improve itself. Once a week it checks whether last week's changes were followed and whether they worked, writes down what the week taught, and has AI Rob suggest changes to the case study, the sales process (steps, scripts, materials, follow-ups) and each seller's coaching. It applies the changes or asks first, as the founder chose, and sends AI Rob feedback on its gaps. Use for "weekly sales review", "what did we learn this week", "improve my sales process", or the weekly scheduled run.
 version: 0.2.0
 ---
 
@@ -26,28 +26,28 @@ Read, for the week since the last report in `reports/`:
 * Open entries in `automations/changes.md`.
 * `gtm/learnings.md` (every past week), `gtm/coaching.md`, `gtm/overrides.md` and `feedback/ai-rob.md`.
 
-## 3. Did last week's changes work? (AI Rob)
+## 3. Did last week's changes get followed, and did they work? (AI Rob)
 
-For each change in `automations/changes.md` that has no result yet, have **AI Rob**:
-* Check whether it was actually used in this week's calls.
-* Judge whether it had the effect its hypothesis predicted, didn't, or it's too early to tell.
+Measure every week, from the factory (`node cli.js analyze`) and the files, never from memory. For each change in `automations/changes.md` that has no result yet, have **AI Rob**:
+* Check whether it was followed in this week's calls (from the reviews) and in the emails (the outcome lines `deal-check` writes under each draft).
+* Check whether it worked: did the numbers it was meant to move move.
 * Decide: keep it, roll it back, or tweak it.
 
-Write the result under the entry. If AI Rob predicted something that didn't happen, follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
+Write the result under the entry, with the numbers. If AI Rob predicted something that didn't happen, follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
 
 ## 4. What the week taught (AI Rob)
 
 Have **AI Rob** write this week's entry at the top of `gtm/learnings.md`: what we learned about who has PULL, about each step of the sales process, and about each seller. Have it read the past entries first and call out patterns that keep coming back.
 
-## 5. Changes (AI Rob)
+## 5. Suggest changes (AI Rob)
 
-Have **AI Rob** suggest changes, each with a hypothesis of what exactly changes and what we expect to see:
-* **Case study:** for example, targeting the people who actually have PULL, which should double the close rate if they'll take the call.
-* **Sales process:** steps, scripts, the materials each step uses, and the follow-ups, to make it more aerodynamic. For example, cutting the demo to the "your unblocked life" flow should save ten minutes and leave room for the detailed-fit question in call 1, which should lift conversion to call 2.
+Have **AI Rob** suggest changes, each with what exactly changes and what we expect to see:
+* **Case study:** who has PULL and where it repeats.
+* **Sales process:** the steps, scripts, materials and follow-ups.
 * **Coaching:** the most important improvements for each seller, by name.
 
-Add each to `automations/changes.md` as suggested. Then, per `automations/settings.md`:
-* **Sales process and coaching, "apply and notify":** write a new dated version of `gtm/sales-process.md` and a new dated entry in `gtm/coaching.md`, and mark the changes applied. Tomorrow's prep uses them.
+When the case study changes, have AI Rob update the parts of the sales process and coaching that depend on it in the same change. Add each change to `automations/changes.md`. Then, per `automations/settings.md`:
+* **Sales process, scripts, materials and coaching, "apply and notify":** write a new dated version of `gtm/sales-process.md` and a new dated entry in `gtm/coaching.md`, and mark the changes applied. Tomorrow's prep uses them.
 * **"Review first":** mark them suggested and ask the founder. Apply the ones they say yes to.
 * **Case study:** always wait for the founder's yes, then write a new version of `gtm/case-study.md`.
 * If the setting isn't filled in, ask the founder which they want and save the answer.
@@ -57,7 +57,7 @@ Add each to `automations/changes.md` as suggested. Then, per `automations/settin
 Write `reports/weekly-YYYY-MM-DD.md` and send it where `automations/settings.md` says. Keep the message short; the report has the detail.
 * The factory: the bottleneck and the numbers that moved, from the engine.
 * What the week taught, in three lines.
-* Last week's changes: kept, rolled back or tweaked, and why.
+* Last week's changes: followed or not, worked or not, and kept, rolled back or tweaked.
 * This week's changes: what was applied (and that the founder can roll any back by asking), and what needs their yes.
 * AI Rob feedback: what was sent this week, and anything waiting for the founder (see `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`).
 

@@ -23,10 +23,10 @@ Run the checks in `${CLAUDE_PLUGIN_ROOT}/START.md`. If AI Rob isn't set up, send
 ## 2. The review (AI Rob)
 
 Have **AI Rob** run extreme deal review on the call, with the deal's history, the prep plan for this call, and the current `gtm/sales-process.md` and `gtm/case-study.md`. Save it as `deals/<deal>/reviews/<YYYY-MM-DD-HHMM>/review.md`. It covers:
-* **PULL:** the grade and the deciding evidence, in the buyer's words.
-* **Coaching:** what the seller did well and what to change, for this seller by name.
-* **Case study:** what this call says about who has PULL and why.
-* **Sales process:** whether the plan for this step was followed, and whether the step itself worked.
+* **PULL:** the grade and the deciding evidence, in the buyer's words. What this call says about who has PULL (the case study).
+* **Against the script:** how the seller did against the plan and script for this call.
+* **Against what should have happened:** what the seller should have done instead, for this seller by name.
+* **Sales process:** whether this step of the process itself worked.
 * **Next step:** what has to happen next, by when, and who does it.
 
 ## 3. Draft the next step (AI Rob)
@@ -38,7 +38,7 @@ Have **AI Rob** draft whatever the next step needs, in the same review folder: `
 
 ## 4. Update the deal
 
-* In `deal.md`: update the fields (`stage`, `pull`, `next_step`, `last_contact`), write a new "Now" section linking the review, and add a timeline line.
+* In `deal.md`: update the fields (`stage`, `pull`, `next_step`, `last_contact`), write a new "Now" section linking the review, and add a timeline line. `stage` is the founder's own step name from `gtm/sales-process.md`.
 * Add a row to `gtm/sales.md`.
 * If `factory/factory.json` exists, upsert this deal's `deal-review` task (as `factory/prompts/refresh.md` step 4 describes) and run `node cli.js validate` in `factory/`.
 * Add a "Call review" section to `automations/runs/YYYY-MM-DD.md`.
