@@ -2,9 +2,9 @@
 
 Your steps, in your words, in the order that works for you. Rename, add, merge or reorder them whenever you like.
 
-What never changes is the order of the stages underneath, the factory's stages: a buyer has PULL before the product fits conceptually, it fits before the detailed questions are answered, and those come before the plan to buy and the signature. So each step says which of these it gets a buyer to:
+What never changes is the order of the PULL stages underneath: a buyer has PULL before the product fits conceptually, it fits before the detailed questions are answered, and those come before the plan to buy and the signature. So each step says which of these it gets a buyer to:
 
-`met` first conversation · `pull` PULL · `conceptual` conceptual fit · `detailed` detailed fit · `planning` project planning · `closed` closed
+first conversation · PULL · conceptual fit · detailed fit · project planning · closed
 
 A step can get a buyer to more than one stage (a first call that finds PULL and fits it conceptually), and a stage can take more than one step.
 
