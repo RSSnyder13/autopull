@@ -47,7 +47,7 @@ Have **AI Rob** run the sales audit across all of it: the calls, the deals and h
 
 * Set `pull` and `stage` on every `deal.md`, with the deciding evidence in its timeline.
 * Write `reports/audit-YYYY-MM-DD.md`: who has PULL and who doesn't, where deals die and why, what the current process does that works and what it doesn't, the case study, and the first changes, each with what it should change.
-* Write the first `gtm/case-study.md` and `gtm/sales-process.md`. The sales process is Rob's structure filled in with this founder's evidence: one section per step (call 1, call 2, group call, close, and any the evidence needs), each with its goal, what has to be true to move on, the script, the materials (deck, buyer doc, agreement) and the follow-up. Where it differs from what the founder ran before, say what changed and why. Anything in `gtm/overrides.md` wins.
+* Write the first `gtm/case-study.md` and `gtm/sales-process.md`, in the template's shape. Keep the founder's own step names and order where they work; AI Rob changes them only where the evidence says to. Every step names the factory stage it gets a buyer to, and its must-dos. Where it differs from what the founder ran before, say what changed and why. Anything in `gtm/overrides.md` wins.
 * Write the first entry in `gtm/coaching.md`, one section per seller.
 * Show the founder the audit and the case study. The case study waits for their yes, as the brain's rules say.
 
@@ -67,7 +67,7 @@ Ask the founder the questions in `automations/settings.md` and fill it in. Use t
 | Run | When (default) | What it runs |
 |---|---|---|
 | Morning | Weekdays, 7:30 | `deal-check`, then `call-prep`. One message with everything for the day. |
-| During the day | Every hour, 9:00 to 18:00 on weekdays | `call-review` for calls that ended, `call-prep` for calls booked today with no prep yet, and a reminder for calls in the next hour. |
+| During the day | Every hour, 9:00 to 18:00 on weekdays | `call-review` for calls that ended, `deal-check` for buyer emails that need a reply, `call-prep` for calls booked today with no prep yet, and a reminder for calls in the next hour. |
 | Weekly | Friday, 15:00 | `weekly-review` |
 
 * Use the agent's own scheduler if it has one. Otherwise use cron with the agent's command line, for example: `30 7 * * 1-5 cd <brain> && claude -p "Run the Autopull morning run: deal-check, then call-prep." --permission-mode acceptEdits`.

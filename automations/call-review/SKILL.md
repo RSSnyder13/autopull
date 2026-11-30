@@ -22,12 +22,14 @@ Run the checks in `${CLAUDE_PLUGIN_ROOT}/START.md`. If AI Rob isn't set up, send
 
 ## 2. The review (AI Rob)
 
-Have **AI Rob** run extreme deal review on the call, with the deal's history, the prep plan for this call, and the current `gtm/sales-process.md` and `gtm/case-study.md`. Save it as `deals/<deal>/reviews/<YYYY-MM-DD-HHMM>/review.md`. It covers:
-* **PULL:** the grade and the deciding evidence, in the buyer's words.
-* **Coaching:** what the seller did well and what to change, for this seller by name.
-* **Case study:** what this call says about who has PULL and why.
-* **Sales process:** whether the plan for this step was followed, and whether the step itself worked.
-* **Next step:** what has to happen next, by when, and who does it.
+Have **AI Rob** run extreme deal review on the call, with the deal's history, the prep plan for this call, and the current `gtm/sales-process.md` and `gtm/case-study.md`. Save it as `deals/<deal>/reviews/<YYYY-MM-DD-HHMM>/review.md`. It checks the call three ways:
+* **Against the case study:** did they have PULL? The grade and the deciding evidence, in the buyer's words, and what this says about who has PULL and why.
+* **Against the script:** for each must-do in the prep plan, did the seller do it (yes or no, with the line from the transcript). If there was no prep plan, use the step's must-dos in `gtm/sales-process.md`.
+* **Against what should have happened:** what the seller should have done that wasn't in the script, and what to change, for this seller by name.
+
+Then the **next step**: what has to happen next, by when, and who does it.
+
+At the top of the review, write the versions the call ran on (from the prep plan) and the score: `must-dos: 3 of 4 · pull: yes · moved on: yes / no / not yet`. The weekly review adds these up.
 
 ## 3. Draft the next step (AI Rob)
 
@@ -38,13 +40,13 @@ Have **AI Rob** draft whatever the next step needs, in the same review folder: `
 
 ## 4. Update the deal
 
-* In `deal.md`: update the fields (`stage`, `pull`, `next_step`, `last_contact`), write a new "Now" section linking the review, and add a timeline line.
+* In `deal.md`: update the fields (`stage`, `pull`, `next_step`, `last_contact`), write a new "Now" section linking the review, and add a timeline line. `stage` is the founder's own step name from `gtm/sales-process.md`.
 * Add a row to `gtm/sales.md`.
 * If `factory/factory.json` exists, upsert this deal's `deal-review` task (as `factory/prompts/refresh.md` step 4 describes) and run `node cli.js validate` in `factory/`.
 * Add a "Call review" section to `automations/runs/YYYY-MM-DD.md`.
 
 ## 5. Send it
 
-One message per call, as soon as it's ready: the PULL grade in one line, the one coaching point, the next step, and the drafted follow-up (or where it is). Send where `automations/settings.md` says.
+One message per call, as soon as it's ready: the PULL grade in one line, the must-dos score, the one coaching point, the next step, and the drafted follow-up (or where it is). Send where `automations/settings.md` says.
 
 If AI Rob had nothing for something that happened on the call, or the founder rewrites the draft, follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.

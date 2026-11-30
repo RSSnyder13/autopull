@@ -34,6 +34,9 @@ Have **AI Rob** write the call plan for this step, from the current `gtm/sales-p
 * The script for this step, fitted to this buyer.
 * The two or three coaching reminders that matter most for this seller on this call.
 * What to do if it goes sideways (no PULL, wrong person, they ask for a pilot).
+* **The must-dos:** the three to five moves the seller has to make on this call, each one something the review can check from the transcript with a yes or a no. Copy the step's must-dos from `gtm/sales-process.md` and fit them to this buyer.
+
+At the top of the plan, write the versions it was built from: `case study: vN · sales process: YYYY-MM-DD`. The review uses this to tell which version of the process each call ran on.
 
 ## 4. The materials (AI Rob)
 

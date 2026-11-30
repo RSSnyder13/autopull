@@ -21,7 +21,7 @@ The fields at the top let the automations and the factory read a deal without pa
 ---
 person: Sarah Chen
 company: Acme
-stage: call-2              # a step name from gtm/sales-process.md, or won / lost
+stage: second-call        # your own step name from gtm/sales-process.md, or won / lost
 pull: unknown              # extreme | yes | no | unknown (from AI Rob)
 case_study: v1             # which version of gtm/case-study.md they fit
 channel: referral
