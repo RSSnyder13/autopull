@@ -10,7 +10,7 @@ version: 0.2.0
 
 Builds the founder's whole PULL sales process from their own data, with almost no questions. Pull everything first, have AI Rob generate everything, then show the founder and let them correct it. Paths below are in the founder's GTM brain unless they start with `${CLAUDE_PLUGIN_ROOT}`. Every step marked **AI Rob** follows section 3 of `${CLAUDE_PLUGIN_ROOT}/START.md`.
 
-**Don't ask the founder anything until step 7.** No goals, revenue, ARR, targets or pipeline questions, ever: Autopull doesn't use them. The one exception is in step 2: if no call recorder and no email are connected, there's nothing to build from, so ask for that and nothing else.
+**Don't ask the founder anything until step 7.** No goals, revenue, ARR, targets or pipeline questions, ever: Autopull doesn't use them. The one exception is in step 1: if no call recorder and no email are connected, there's nothing to build from, so ask for that and nothing else.
 
 ## Before anything
 
@@ -22,15 +22,7 @@ If Autopull is already set up (check 2 in `START.md` passes), say so, show the s
 
 Show the founder the empty sales process page (`${CLAUDE_PLUGIN_ROOT}/brain/sales-process.html`, as `${CLAUDE_PLUGIN_ROOT}/PAGE.md` says) and tell them in one line: this is what setup builds from their own calls, and they don't need to do anything until it's done.
 
-## 1. The brain
-
-* If the working folder, or a folder inside it, is already an Autopull brain (an `AGENTS.md` with the brain's "Where things are" table), use it. Copy in any file from `${CLAUDE_PLUGIN_ROOT}/brain/` it doesn't have yet. Never overwrite one that exists.
-* If the working folder is the founder's own repo or notes, use it as the brain. Copy in every file from `${CLAUDE_PLUGIN_ROOT}/brain/` that doesn't clash. If `AGENTS.md`, `CLAUDE.md` or `README.md` already exist, add the template's content to the end of each as a "GTM brain" section instead. Leave the founder's own files where they are.
-* Otherwise, copy `${CLAUDE_PLUGIN_ROOT}/brain/` into the working folder and run `git init`.
-
-Write the brain's full path at the top of `automations/settings.md`.
-
-## 2. Find what's connected
+## 1. Find what's connected
 
 Look at the tools this agent can already use. Don't ask. Check for:
 * **Call recordings and transcripts:** Fathom, Granola, Gong, Fireflies, Otter, Zoom, or any other.
@@ -38,9 +30,18 @@ Look at the tools this agent can already use. Don't ask. Check for:
 * **CRM:** HubSpot, Salesforce, Attio, Pipedrive, or any other.
 * **Docs:** Google Drive, Notion, or the founder's own files in the working folder.
 
-Write what you found in `company/tools.md`. For anything missing, write "not connected" and what connecting it would add.
+Keep a list of what you found; step 2 writes it to `company/tools.md`. For anything missing, write "not connected" and what connecting it would add.
 
 If no call recorder and no email are connected, ask the founder for exactly one thing: connect their call recorder and email (offer to add the connectors if the app can), or paste a few call transcripts. Save pasted transcripts in `raw/calls/`.
+
+## 2. The brain
+
+The brain goes wherever the founder already keeps things. Decide from what's connected and what's in the working folder, without asking:
+* **Deals:** if the founder runs their deals in a CRM this agent can write to, the deals live there, as `deals/README.md` says. Otherwise in `deals/` in the brain's folder.
+* **Documents** (company, case study, sales process, materials, coaching, learnings, reports, settings): if the founder keeps their company docs in Notion or Google Drive and this agent can write there, put them there, one page or doc per file in the brain's default layout. Otherwise in a folder.
+* **A folder:** if the working folder, or a folder inside it, is already an Autopull brain (an `AGENTS.md` with the brain's "Where things are" table), use it and copy in any file from `${CLAUDE_PLUGIN_ROOT}/brain/` it doesn't have yet. If it's the founder's own repo or notes, copy in every file that doesn't clash; if `AGENTS.md`, `CLAUDE.md` or `README.md` already exist, add the template's content to the end of each as a "GTM brain" section. Otherwise copy `${CLAUDE_PLUGIN_ROOT}/brain/` into the working folder and run `git init`. Never overwrite a file that exists.
+
+Write where each document lives in "Where the brain lives" in `automations/settings.md`. Record where the settings are in the working folder's `CLAUDE.md` (or the agent's memory), and put it in every scheduled run's prompt, so every run finds the brain. Write what step 1 found in `company/tools.md`. Say where everything went in step 7; the founder can move it.
 
 ## 3. Pull everything
 

@@ -1,6 +1,6 @@
 # Deals
 
-One folder per buyer or opportunity, named `<person-company>` in lowercase with hyphens (for example `sarah-acme`).
+One per buyer or opportunity. If the founder's deals live in their CRM, each deal is its CRM record: `stage` is the CRM's own stage, and the fields below that the CRM doesn't have, the timeline, and links to each prep, review and draft go in dated notes on the record. Otherwise, one folder per deal, named `<person-company>` in lowercase with hyphens (for example `sarah-acme`):
 
 ```
 deals/sarah-acme/

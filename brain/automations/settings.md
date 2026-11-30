@@ -4,9 +4,17 @@ Setup fills this in with the defaults below. Change anything by telling the agen
 
 Last changed: [date]
 
-- **Brain:** [full path to this folder]
 - **Sellers:** [the people on the founder's side of the calls, so coaching is split by person]
 - **Messages go to:** the founder's own email if email is connected, otherwise this app · tested: [date, or "not yet"]
+
+## Where the brain lives
+
+Setup fills this in from what the founder already uses. "This folder" means the default path in the brain's `AGENTS.md`.
+
+- **Settings, changes, runs, reports, feedback:** [this folder / Notion page / Drive folder, with its link]
+- **Deals:** [this folder / the CRM (name), its stages are the sales process steps]
+- **Company, case study, sales process, materials, coaching, learnings:** [this folder / Notion / Drive, with links]
+- **The sales process page:** [this folder / where it was published]
 
 ## Schedule
 

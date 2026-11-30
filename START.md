@@ -18,11 +18,13 @@ Then end. When they come back, run this check again before anything else.
 
 ## 2. Autopull is set up
 
-First find the brain. It is the folder named in the request or the scheduled task. If none is named, it is the working folder, or the folder inside it, whose `AGENTS.md` has the GTM brain's "Where things are" table.
+First find the brain. The brain is the founder's documents, wherever they live: a folder or repo, Notion, Google Drive, their CRM, or a mix. Its `automations/settings.md` says where each document lives ("Where the brain lives"). Find that settings document in this order: the location named in the request or the scheduled task; the location recorded in the working folder's `CLAUDE.md` or the agent's memory; the working folder, or the folder inside it, whose `AGENTS.md` has the GTM brain's "Where things are" table.
+
+Read and write every document where the settings say it lives. The paths in the automations are the default layout, for a brain that's a folder.
 
 Autopull is set up when all of these exist in the brain:
-- The brain's folders and `automations/settings.md` (from `${CLAUDE_PLUGIN_ROOT}/brain/`).
-- A written case study in `gtm/case-study.md` and a written sales process in `gtm/sales-process.md` (more than the template's "Empty until then" text).
+- `automations/settings.md`.
+- A written case study and a written sales process (more than the template's "Empty until then" text).
 
 If any are missing, tell the founder in one line that Autopull has to be set up first, then run the `setup` automation. When setup is done, carry on with what they asked for.
 

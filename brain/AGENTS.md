@@ -1,10 +1,10 @@
 # GTM brain
 
-This folder is the founder's GTM brain, and their CRM: everything known about who buys, why, how deals move, and what the automations have learned. The founder can make it their own (their step names, their own fields on a deal, their own files). The automations only need what's in the table below. It is a private git repo, or a folder inside the founder's own repo. Every automation reads and writes here.
+This is the founder's GTM brain: everything known about who buys, why, how deals move, and what the automations have learned. It's whatever the founder already uses: this folder, their own repo, Notion, Google Drive, their CRM, or a mix. Deals can live in their CRM, with their own stage names; documents can live in Notion. "Where the brain lives" in `automations/settings.md` says where each document is, and every automation reads and writes there. The paths below are the default layout, for a brain that's a folder. The founder can make it their own. The automations only need the documents in the table below.
 
 ## Three rules
 
-1. **Never overwrite. Write a new version.** Add a dated entry, a new row, or a new dated file. Old versions stay. Git keeps the rest.
+1. **Never overwrite. Write a new version.** Add a dated entry, a new row, a new dated file, or a dated note on a CRM record. Old versions stay.
 2. **The newest version is the current one.**
 3. **Case study changes wait for the founder's yes.**
 
@@ -15,7 +15,7 @@ Also:
 
 ## Where things are
 
-| Path | What it holds | Written by |
+| Document (default path) | What it holds | Written by |
 |---|---|---|
 | `company/company.md` | What we sell, to whom, and who sells | Setup, from the founder's own data |
 | `company/product.md` | What the product does, pricing, the moment a customer "hits X" | Setup, from the founder's own data |
@@ -32,12 +32,12 @@ Also:
 | `deals/<person-company>/prep/<YYYY-MM-DD-HHMM>/` | The plan and materials for one call | Call prep |
 | `deals/<person-company>/reviews/<YYYY-MM-DD-HHMM>/` | One AI Rob deal review and the drafted next step. Never edited | Call review |
 | `deals/<person-company>/drafts/` | Replies to buyer emails and moves for deals that need one, each with what the founder did with it | Deal check |
-| `automations/settings.md` | Where the brain is, the schedule, drafts, and whether the founder reviews changes first | Setup, then the founder |
+| `automations/settings.md` | Where each document lives, the schedule, drafts, and whether the founder reviews changes first | Setup, then the founder |
 | `automations/changes.md` | Every change suggested or made, its hypothesis, and whether it worked | Weekly review |
 | `automations/runs/YYYY-MM-DD.md` | What each automation did that day and what it sent | Every automation |
 | `reports/` | The setup audit and each weekly report. Never edited | Setup, weekly review |
 | `feedback/ai-rob.md` | Every gap AI Rob had, in detail, and whether it was sent | Every automation |
-| `sales-process.html` | The page that shows it all: ICP, steps, deals, what runs, how it's improving. Rebuilt, never edited by hand | Setup, weekly review |
+| `sales-process.html` | The page that links to it all: ICP, steps, deals, what runs, how it's improving. Rebuilt, never edited by hand | Setup, weekly review |
 | `raw/calls/` | Transcripts, only when no call recorder is connected | Imports |
 | `raw/imports/` | The sales process the founder ran before Autopull, as it came | Setup |
 | `raw/evidence/` | Public posts and reviews about the buyer's situation | Automations that research |

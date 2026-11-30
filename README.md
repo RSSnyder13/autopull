@@ -4,9 +4,9 @@ This is how to implement PULL in your sales process, without having to think abo
 
 ## What you're installing
 
-- **Setup:** sets up your brain (or uses the one you have), connects your calls, email and calendar, and runs an audit of your sales: who has PULL, who your ICP is, and what your sales process should be.
+- **Setup:** sets up your brain, or uses the one you have (a folder, Notion, or your CRM), connects your calls, email and calendar, and runs an audit of your sales: who has PULL, who your ICP is, and what your sales process should be.
 - **Automations** that run every day and every week, using AI Rob for the judgment.
-- **One page** that shows it all: your ICP, the steps of your sales process, your deals, and how it's improving.
+- **One page** that links to it all: your ICP, the steps of your sales process, your deals, and how it's improving.
 
 ## What it does for you
 
