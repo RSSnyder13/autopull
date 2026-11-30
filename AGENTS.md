@@ -2,7 +2,7 @@
 
 This file is for people and agents changing the automations, the brain template or the factory. Autopull is a self-improving sales process: it starts when a sales call is booked. Outreach and content are out of scope. The rules for agents working inside a founder's brain are in `brain/AGENTS.md`.
 
-- **The README is for founders, and it stays short:** what you install, what it does, the improvement loop. `docs/loop.svg` draws the same loop. Change both together, and keep anything for maintainers in this file.
+- **The README is for founders, and it stays short:** what you install and what it does. Anything for maintainers goes in this file.
 - **Automations are skills.** Each automation lives in `automations/<automation>/SKILL.md`. A folder with only a `README.md` is a planned automation and is not loaded as a skill. Keep the table in `README.md` in step with this folder.
 - **Every automation starts with `START.md`.** An automation's `SKILL.md` runs those checks before its first step: AI Rob set up (if not, send the founder to https://airobsnyder.com/ and stop), then the factory set up (if not, run the `setup` automation). Only `setup` skips the factory check.
 - **Every gap goes back to AI Rob.** When an automation finds AI Rob has no job, asset or answer for something, it follows `FEEDBACK.md`. Every `SKILL.md` that calls AI Rob points to it.
@@ -22,7 +22,6 @@ FEEDBACK.md     how gaps in AI Rob get reported back to AI Rob
 automations/    one folder per automation (each is a skill)
 brain/          the GTM brain template, copied into the founder's private repo
 factory/        the factory app: model, engine, homepage, morning brief
-docs/           the loop diagram the README shows
 scripts/        builds the skill zips for ChatGPT and Claude.ai
 ```
 

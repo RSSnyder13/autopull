@@ -22,14 +22,12 @@ Run the checks in `${CLAUDE_PLUGIN_ROOT}/START.md`. If AI Rob isn't set up, send
 
 ## 2. The review (AI Rob)
 
-Have **AI Rob** run extreme deal review on the call, with the deal's history, the prep plan for this call, and the current `gtm/sales-process.md` and `gtm/case-study.md`. Save it as `deals/<deal>/reviews/<YYYY-MM-DD-HHMM>/review.md`. It checks the call three ways:
-* **Against the case study:** did they have PULL? The grade and the deciding evidence, in the buyer's words, and what this says about who has PULL and why.
-* **Against the script:** for each must-do in the prep plan, did the seller do it (yes or no, with the line from the transcript). If there was no prep plan, use the step's must-dos in `gtm/sales-process.md`.
-* **Against what should have happened:** what the seller should have done that wasn't in the script, and what to change, for this seller by name.
-
-Then the **next step**: what has to happen next, by when, and who does it.
-
-At the top of the review, write the versions the call ran on (from the prep plan) and the score: `must-dos: 3 of 4 · pull: yes · moved on: yes / no / not yet`. The weekly review adds these up.
+Have **AI Rob** run extreme deal review on the call, with the deal's history, the prep plan for this call, and the current `gtm/sales-process.md` and `gtm/case-study.md`. Save it as `deals/<deal>/reviews/<YYYY-MM-DD-HHMM>/review.md`. It covers:
+* **PULL:** the grade and the deciding evidence, in the buyer's words. What this call says about who has PULL (the case study).
+* **Against the script:** how the seller did against the plan and script for this call.
+* **Against what should have happened:** what the seller should have done instead, for this seller by name.
+* **Sales process:** whether this step of the process itself worked.
+* **Next step:** what has to happen next, by when, and who does it.
 
 ## 3. Draft the next step (AI Rob)
 
@@ -47,6 +45,6 @@ Have **AI Rob** draft whatever the next step needs, in the same review folder: `
 
 ## 5. Send it
 
-One message per call, as soon as it's ready: the PULL grade in one line, the must-dos score, the one coaching point, the next step, and the drafted follow-up (or where it is). Send where `automations/settings.md` says.
+One message per call, as soon as it's ready: the PULL grade in one line, the one coaching point, the next step, and the drafted follow-up (or where it is). Send where `automations/settings.md` says.
 
 If AI Rob had nothing for something that happened on the call, or the founder rewrites the draft, follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.

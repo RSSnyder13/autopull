@@ -18,7 +18,6 @@ Each change is a new dated version on top, with what changed and why. Written by
 - **Gets the buyer to:** pull, conceptual
 - **Goal:** what has to be true by the end of the step.
 - **Move on when:** the exit. "More or less" doesn't count.
-- **Must-dos:** three to five moves the seller has to make, each one the review can check from the transcript with a yes or a no.
 - **Script:** how it runs.
 - **Materials:** what call prep makes for it (deck, buyer doc, agreement).
 - **Follow-up:** what goes out after it.

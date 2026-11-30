@@ -21,7 +21,7 @@ Also:
 | `company/product.md` | What the product does, pricing, the moment a customer "hits X" | Founder, at setup |
 | `company/tools.md` | Which tools are connected and where each kind of data lives | Setup, updated when a tool is added |
 | `gtm/case-study.md` | The repeatable case study. Current version on top, every past version below | Setup, then changes the founder approves |
-| `gtm/sales-process.md` | The founder's steps, each with the factory stage it gets a buyer to, its must-dos, script, materials and follow-up. Dated versions | Setup, then the weekly review |
+| `gtm/sales-process.md` | The founder's steps, each with the factory stage it gets a buyer to, its script, materials and follow-up. Dated versions | Setup, then the weekly review |
 | `gtm/coaching.md` | What each seller should change on calls. Dated entries per seller | Setup, then the weekly review |
 | `gtm/learnings.md` | What each week taught us. One dated entry per week | Weekly review |
 | `gtm/sales.md` | One row per sales call | Call review |

@@ -47,7 +47,7 @@ Have **AI Rob** run the sales audit across all of it: the calls, the deals and h
 
 * Set `pull` and `stage` on every `deal.md`, with the deciding evidence in its timeline.
 * Write `reports/audit-YYYY-MM-DD.md`: who has PULL and who doesn't, where deals die and why, what the current process does that works and what it doesn't, the case study, and the first changes, each with what it should change.
-* Write the first `gtm/case-study.md` and `gtm/sales-process.md`, in the template's shape. Keep the founder's own step names and order where they work; AI Rob changes them only where the evidence says to. Every step names the factory stage it gets a buyer to, and its must-dos. Where it differs from what the founder ran before, say what changed and why. Anything in `gtm/overrides.md` wins.
+* Write the first `gtm/case-study.md` and `gtm/sales-process.md`, in the template's shape. Keep the founder's own step names and order where they work; AI Rob changes them only where the evidence says to. Every step names the factory stage it gets a buyer to. Where it differs from what the founder ran before, say what changed and why. Anything in `gtm/overrides.md` wins.
 * Write the first entry in `gtm/coaching.md`, one section per seller.
 * Show the founder the audit and the case study. The case study waits for their yes, as the brain's rules say.
 
