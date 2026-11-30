@@ -1,6 +1,6 @@
 ---
 name: weekly-review
-description: The weekly-review automation, which is what makes the sales process improve itself. Once a week it checks whether last week's changes were followed and whether they worked, writes down what the week taught, and has AI Rob suggest changes to the case study, the sales process (steps, scripts, materials, follow-ups) and each seller's coaching. It applies the changes or asks first, as the founder chose, and sends AI Rob feedback on its gaps. Use for "weekly sales review", "what did we learn this week", "improve my sales process", or the weekly scheduled run.
+description: The weekly-review automation, which is what makes the sales process improve itself. Once a week it gathers the week, has AI Rob judge whether last week's changes were followed and worked, find the bottleneck in the sales process (no PULL, PULL but not buying, and so on), and change the case study, the sales process (steps, scripts, materials, follow-ups) or the coaching to fix it. It applies the changes or asks first, as the founder chose, and sends AI Rob feedback on its gaps. Use for "weekly sales review", "what did we learn this week", "improve my sales process", or the weekly scheduled run.
 version: 0.2.0
 ---
 
@@ -16,42 +16,42 @@ Run the checks in `${CLAUDE_PLUGIN_ROOT}/START.md`. If AI Rob isn't set up, send
 
 ## 1. Gather the week
 
-Read, for the week since the last report in `reports/`:
-* Every review, prep and draft in `deals/`, and the rows added to `gtm/sales.md`.
+You only read and count here. No judgment. Read, for the week since the last report in `reports/`:
+* Every review, prep and draft in `deals/`, the rows added to `gtm/sales.md`, and the outcome line under each draft.
 * The runs in `automations/runs/`.
 * Open entries in `automations/changes.md`.
-* `gtm/learnings.md` (every past week), `gtm/coaching.md`, `gtm/overrides.md` and `feedback/ai-rob.md`.
+* `gtm/case-study.md`, `gtm/sales-process.md`, `gtm/learnings.md` (every past week), `gtm/coaching.md`, `gtm/overrides.md` and `feedback/ai-rob.md`.
 
-## 2. Did last week's changes get followed, and did they work? (AI Rob)
+Count, for each step of `gtm/sales-process.md`, this week and the four weeks before: calls held, how many had PULL, and how many moved to the next step. Take these from `gtm/sales.md` and the deal fields.
 
-Measure every week, from the files, never from memory. For each step of `gtm/sales-process.md`, count from `gtm/sales.md` and the deals: calls held, how many had PULL, and how many moved to the next step. For each change in `automations/changes.md` that has no result yet, have **AI Rob**:
-* Check whether it was followed in this week's calls (from the reviews) and in the emails (the outcome lines `deal-check` writes under each draft).
-* Check whether it worked: did the numbers it was meant to move move.
-* Decide: keep it, roll it back, or tweak it.
+## 2. Last week's changes (AI Rob)
 
-Write the result under the entry, with the numbers. If AI Rob predicted something that didn't happen, follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
+For each change in `automations/changes.md` that has no result yet, give **AI Rob** the change, the counts and the week's reviews and drafts, and ask it whether the change was followed, whether it worked, and whether to keep it, roll it back or tweak it. Write AI Rob's answer under the entry.
 
-## 3. What the week taught (AI Rob)
+## 3. The bottleneck (AI Rob)
 
-Have **AI Rob** write this week's entry at the top of `gtm/learnings.md`: what we learned about who has PULL, about each step of the sales process, and about each seller. Have it read the past entries first and call out patterns that keep coming back.
+Ask **AI Rob** to run its weekly plan: find the bottleneck. Give it everything from step 1 and step 2. Tell it that Autopull covers the sales process from the first meeting on, so the bottleneck is inside that: don't score pipeline or first meetings per week.
 
-## 4. Suggest changes (AI Rob)
+Take AI Rob's answer as the bottleneck, as it gave it, for example "most buyers we talk to don't have PULL" or "buyers with PULL aren't buying after call 2". Don't choose or reword it.
 
-Have **AI Rob** suggest changes, each with what exactly changes and what we expect to see:
-* **Case study:** who has PULL and where it repeats.
-* **Sales process:** the steps, scripts, materials and follow-ups.
-* **Coaching:** the most important improvements for each seller, by name.
+## 4. What the week taught (AI Rob)
 
-When the case study changes, have AI Rob update the parts of the sales process and coaching that depend on it in the same change. Add each change to `automations/changes.md`. Then, per `automations/settings.md`:
-* **Sales process, scripts, materials and coaching, "apply and notify":** write a new dated version of `gtm/sales-process.md` and a new dated entry in `gtm/coaching.md`, and mark the changes applied. Tomorrow's prep uses them.
+Have **AI Rob** write this week's entry at the top of `gtm/learnings.md`, with the bottleneck. Give it the past entries so it can call out what keeps coming back.
+
+## 5. Fix the bottleneck (AI Rob)
+
+Ask **AI Rob** for the changes that fix the bottleneck it found, and only that, each with what changes and what we expect to see. Depending on the bottleneck, that's the case study (who has PULL and where it repeats), the steps, scripts, materials and follow-ups in `gtm/sales-process.md`, or a seller's coaching. When the case study changes, AI Rob also updates the parts of the sales process and coaching that depend on it.
+
+Add each change to `automations/changes.md` as AI Rob wrote it. Then, per `automations/settings.md`:
+* **Sales process, scripts, materials and coaching, "apply and notify":** write AI Rob's new version of `gtm/sales-process.md` and its new entry in `gtm/coaching.md`, and mark the changes applied. Tomorrow's prep uses them.
 * **"Review first":** mark them suggested and ask the founder. Apply the ones they say yes to.
-* **Case study:** always wait for the founder's yes, then write a new version of `gtm/case-study.md`.
+* **Case study:** always wait for the founder's yes, then write AI Rob's new version of `gtm/case-study.md`.
 * If the setting isn't filled in, ask the founder which they want and save the answer.
 
-## 5. The report
+## 6. The report
 
 Write `reports/weekly-YYYY-MM-DD.md` and send it where `automations/settings.md` says. Keep the message short; the report has the detail.
-* The counts per step, this week and last.
+* The bottleneck, as AI Rob gave it, and the counts per step, this week and last.
 * What the week taught, in three lines.
 * Last week's changes: followed or not, worked or not, and kept, rolled back or tweaked.
 * This week's changes: what was applied (and that the founder can roll any back by asking), and what needs their yes.

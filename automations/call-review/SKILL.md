@@ -38,12 +38,12 @@ Have **AI Rob** draft whatever the next step needs, in the same review folder: `
 
 ## 4. Update the deal
 
-* In `deal.md`: update the fields (`stage`, `pull`, `next_step`, `last_contact`), write a new "Now" section linking the review, and add a timeline line. `stage` is the founder's own step name from `gtm/sales-process.md`.
+* In `deal.md`: update the fields (`stage`, `pull`, `next_step`, `last_contact`) from AI Rob's review, write a new "Now" section linking the review, and add a timeline line. `stage` is the founder's own step name from `gtm/sales-process.md`.
 * Add a row to `gtm/sales.md`.
 * Add a "Call review" section to `automations/runs/YYYY-MM-DD.md`.
 
 ## 5. Send it
 
-One message per call, as soon as it's ready: the PULL grade in one line, the one coaching point, the next step, and the drafted follow-up (or where it is). Send where `automations/settings.md` says.
+One message per call, as soon as it's ready: the PULL grade, the most important coaching point and the next step, copied from the review, and the drafted follow-up (or where it is). Send where `automations/settings.md` says.
 
 If AI Rob had nothing for something that happened on the call, or the founder rewrites the draft, follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.

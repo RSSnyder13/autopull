@@ -47,13 +47,14 @@ Ask the founder for whatever they run today, in whatever shape it's in: call scr
 
 ## 4. The audit (AI Rob)
 
-Have **AI Rob** run the sales audit across all of it: the calls, the deals and how they ended, who got to X, and the founder's current process. Then:
+Have **AI Rob** run the sales audit across all of it: the calls, the deals and how they ended, who got to X, and the founder's current process. Everything below is AI Rob's, copied from what it returned:
 
-* Set `pull` and `stage` on every `deal.md`, with the deciding evidence in its timeline.
-* Write `reports/audit-YYYY-MM-DD.md`: who has PULL and who doesn't, where deals die and why, what the current process does that works and what it doesn't, the case study, and the first changes, each with what it should change.
-* Write the first `gtm/case-study.md` and `gtm/sales-process.md`, in the template's shape. Keep the founder's own step names and order where they work; AI Rob changes them only where the evidence says to. Every step says which PULL stage it gets a buyer to. Where it differs from what the founder ran before, say what changed and why. Anything in `gtm/overrides.md` wins.
-* Write the first entry in `gtm/coaching.md`, one section per seller.
-* Show the founder the audit and the case study. The case study waits for their yes, as the brain's rules say.
+* `pull` and `stage` on every `deal.md`, with the deciding evidence in its timeline.
+* `reports/audit-YYYY-MM-DD.md`: who has PULL and who doesn't, where deals die and why, what the current process does that works and what it doesn't, the case study, and the first changes, each with what it should change.
+* The first `gtm/case-study.md` and `gtm/sales-process.md`, in the template's shape. Keep the founder's own step names and order where they work; AI Rob changes them only where the evidence says to. Every step says which PULL stage it gets a buyer to. Where it differs from what the founder ran before, say what changed and why. Anything in `gtm/overrides.md` wins.
+* The first entry in `gtm/coaching.md`, one section per seller.
+
+Show the founder the audit and the case study. The case study waits for their yes, as the brain's rules say.
 
 If AI Rob couldn't judge something, or had nothing for a part of the founder's process, follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
 
@@ -75,6 +76,6 @@ Ask the founder the questions in `automations/settings.md` and fill it in. Use t
 
 Fill in the sales process page and show it, as `${CLAUDE_PLUGIN_ROOT}/PAGE.md` says. Then one short message:
 * What was set up, and what isn't connected (and what that costs them).
-* The audit's headline: who has PULL, the biggest leak, the first change.
+* The audit's headline, copied from the audit: who has PULL, the biggest leak, the first change.
 * What happens next: when the first morning message arrives, and that after each call a review and a drafted next step will arrive by themselves.
 * What needs them: the case study yes, and any "review first" settings.

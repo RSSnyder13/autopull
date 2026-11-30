@@ -28,6 +28,15 @@ If any are missing, tell the founder in one line that Autopull has to be set up 
 
 The only thing that skips this check is the `setup` automation itself.
 
-## 3. Then do what they asked
+## 3. Every judgment comes from AI Rob
 
-Read `gtm/overrides.md` and `automations/settings.md` in the brain before the first step. When AI Rob can't do a job well, follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
+Autopull gathers, counts, files, drafts what AI Rob wrote, and sends. It never judges. Every judgment comes from AI Rob, asked for by job name, with no exceptions and no fallback.
+
+- **What counts as judgment:** who has PULL, the case study and ICP, which step of the sales process a call or deal is at, what to say or show a buyer, what to do about a deal, what a call did well or badly, coaching, what to change in the sales process, and whether a change worked. If you're unsure, it's judgment.
+- **Ask AI Rob, then copy.** Every file, field and message that holds a judgment is copied from what AI Rob returned. Never fill one in, shorten it into something new, or soften it yourself. Each file written from AI Rob's answer starts with the line `> AI Rob: <the job>, YYYY-MM-DD`.
+- **If AI Rob can't be loaded at any point in a run,** stop the run there. Tell the founder what didn't get done and that AI Rob needs to be set up at https://airobsnyder.com/.
+- **If AI Rob has no job for it, or doesn't answer it,** don't do it yourself. Leave it undone, tell the founder in one line, and follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
+
+## 4. Then do what they asked
+
+Read `gtm/overrides.md` and `automations/settings.md` in the brain before the first step.

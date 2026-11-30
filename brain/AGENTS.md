@@ -51,6 +51,6 @@ To load AI Rob:
 2. If not, and a Skillfully connector is available, load the skill named exactly `ai-rob` from it.
 3. Ask for the job by name and follow its routing.
 
-If AI Rob can't be loaded, do nothing else. Tell the founder to set it up at https://airobsnyder.com/ and ask again. Never write a PULL judgment from memory. Never copy AI Rob's instructions into this repo.
+If AI Rob can't be loaded, do nothing else. Tell the founder to set it up at https://airobsnyder.com/ and ask again. Every judgment in this brain comes from AI Rob (the plugin's `START.md` says what counts): never write one yourself, from memory or otherwise. Never copy AI Rob's instructions into this repo.
 
 When AI Rob has no job, no asset or no answer for a situation, write it up in `feedback/ai-rob.md` as the plugin's `FEEDBACK.md` says.
