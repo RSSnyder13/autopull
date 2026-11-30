@@ -8,7 +8,7 @@ version: 0.2.0
 
 > `${CLAUDE_PLUGIN_ROOT}` is the Autopull folder, two levels up from this `SKILL.md`. If the variable isn't set (Codex, ChatGPT, Claude.ai), use that folder.
 
-No deal goes quiet, and no buyer email goes unanswered, without the founder knowing what to do about it. This automation reviews the founder's open deals only. It never does outreach to new people. Paths below are in the founder's GTM brain; its `AGENTS.md` has the map and the rules. Every step marked **AI Rob** needs AI Rob loaded first, as the brain's `AGENTS.md` says.
+No deal goes quiet, and no buyer email goes unanswered, without the founder knowing what to do about it. Paths below are in the founder's GTM brain; its `AGENTS.md` has the map and the rules. Every step marked **AI Rob** needs AI Rob loaded first, as the brain's `AGENTS.md` says.
 
 ## Before anything
 
