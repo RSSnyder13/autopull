@@ -12,7 +12,7 @@ No deal goes quiet, and no buyer email goes unanswered, without the founder know
 
 ## Before anything
 
-Run the checks in `${CLAUDE_PLUGIN_ROOT}/START.md`. If AI Rob isn't set up, send the founder to https://airobsnyder.com/ and stop. If the factory isn't set up, run the `setup` automation first, then come back here.
+Run the checks in `${CLAUDE_PLUGIN_ROOT}/START.md`. If AI Rob isn't set up, send the founder to https://airobsnyder.com/ and stop. If Autopull isn't set up, run the `setup` automation first, then come back here.
 
 ## 1. Look at every open deal
 
@@ -34,7 +34,7 @@ Have **AI Rob** decide which deals need a move today. Look for:
 * A buyer who went quiet, judged against what's normal at this step. Quiet with PULL comes first.
 * A `next_step` whose date has passed.
 * A call that ended with no next meeting booked.
-* A deal with no movement for longer than `settings.staleDays` in `factory/factory.json` (45 days by default).
+* A deal with no movement for 45 days.
 * A deal graded no PULL that is still taking the founder's time.
 
 ## 5. Decide and draft the move (AI Rob)
@@ -43,7 +43,6 @@ For each deal that needs a move, ask **AI Rob** what to do about it, with the de
 * Have **AI Rob** draft the move (a follow-up, a re-plan of the next step, going to another person on the buying team, or closing the deal out) as `deals/<deal>/drafts/YYYY-MM-DD-<move>.md`.
 * If email is connected and `automations/settings.md` allows email drafts, also put it in the founder's drafts, in the thread with this buyer.
 * Add a timeline line to `deal.md` and update `next_step`.
-* If `factory/factory.json` exists, upsert one task for the deal (`source: "deal-review"`, `link` to the draft) and run `node cli.js validate` in `factory/`.
 * If AI Rob closes a deal out, set its `stage` to `lost` with the reason. Never delete it.
 
 If AI Rob has no answer for the situation, follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.

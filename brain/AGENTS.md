@@ -21,7 +21,7 @@ Also:
 | `company/product.md` | What the product does, pricing, the moment a customer "hits X" | Founder, at setup |
 | `company/tools.md` | Which tools are connected and where each kind of data lives | Setup, updated when a tool is added |
 | `gtm/case-study.md` | The repeatable case study. Current version on top, every past version below | Setup, then changes the founder approves |
-| `gtm/sales-process.md` | The founder's steps, each with the factory stage it gets a buyer to, its script, materials and follow-up. Dated versions | Setup, then the weekly review |
+| `gtm/sales-process.md` | The founder's steps, each with the PULL stage it gets a buyer to, its script, materials and follow-up. Dated versions | Setup, then the weekly review |
 | `gtm/coaching.md` | What each seller should change on calls. Dated entries per seller | Setup, then the weekly review |
 | `gtm/learnings.md` | What each week taught us. One dated entry per week | Weekly review |
 | `gtm/sales.md` | One row per sales call | Call review |
@@ -36,14 +36,14 @@ Also:
 | `automations/runs/YYYY-MM-DD.md` | What each automation did that day and what it sent | Every automation |
 | `reports/` | The setup audit and each weekly report. Never edited | Setup, weekly review |
 | `feedback/ai-rob.md` | Every gap AI Rob had, in detail, and whether it was sent | Every automation |
-| `factory/` | The factory: `factory.json` (the model), `config.json`, `versions/` | Factory refresh, and the founder on the homepage |
+| `sales-process.html` | The page that shows it all: ICP, steps, deals, what runs, how it's improving. Rebuilt, never edited by hand | Setup, weekly review |
 | `raw/calls/` | Transcripts, only when no call recorder is connected | Imports |
 | `raw/imports/` | The sales process the founder ran before Autopull, as it came | Setup |
 | `raw/evidence/` | Public posts and reviews about the buyer's situation | Automations that research |
 
 ## AI Rob
 
-AI Rob is the judgment layer. Nothing here runs without it. Before any automation or factory prompt does anything, it runs the checks in the plugin's `START.md`: AI Rob is set up, then the factory is set up.
+AI Rob is the judgment layer. Nothing here runs without it. Before any automation does anything, it runs the checks in the plugin's `START.md`: AI Rob is set up, then Autopull is set up.
 
 To load AI Rob:
 

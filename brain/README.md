@@ -6,6 +6,6 @@ Everything we know about who buys, why, how deals move, and what's working. The 
 - Each buyer has a folder in `deals/`, with the prep for every call, every review and every draft.
 - `reports/` has the audit and every weekly review. `gtm/learnings.md` has what each week taught.
 - `automations/settings.md` is where the schedule, drafts and "in the loop or not" live.
-- The factory homepage: `cd factory && node server.js`, then open http://localhost:4747.
+- Open `sales-process.html` to see it all on one page.
 
 Private. This repo holds prospects and customers.

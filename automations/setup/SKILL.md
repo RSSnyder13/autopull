@@ -1,6 +1,6 @@
 ---
 name: setup
-description: The setup automation, and the way into Autopull. Finds the founder's GTM brain or makes one, pulls in their past sales calls, deals and current sales process, has AI Rob audit it all (who has PULL, where deals die, what to change), writes the case study and an opinionated sales process, builds the factory, and schedules the daily and weekly automations. Use for "get started", "set me up", "set up Autopull", "set up my sales process", "audit my sales", "build my factory", and whenever another automation finds the factory isn't set up.
+description: The setup automation, and the way into Autopull. Finds the founder's GTM brain or makes one, pulls in their past sales calls, deals and current sales process, has AI Rob audit it all (who has PULL, where deals die, what to change), writes the case study and an opinionated sales process, shows it all on one page, and schedules the daily and weekly automations. Use for "get started", "set me up", "set up Autopull", "set up my sales process", "audit my sales", and whenever another automation finds Autopull isn't set up.
 version: 0.2.0
 ---
 
@@ -8,13 +8,17 @@ version: 0.2.0
 
 > `${CLAUDE_PLUGIN_ROOT}` is the Autopull folder, two levels up from this `SKILL.md`. If the variable isn't set (Codex, ChatGPT, Claude.ai), use that folder.
 
-Turns whatever sales process the founder has into Rob's: a brain that holds everything, an audit, a written case study and sales process, the factory, and the automations on a schedule. After setup the founder only works with customers. Paths below are in the founder's GTM brain unless they start with `${CLAUDE_PLUGIN_ROOT}`. Every step marked **AI Rob** needs AI Rob loaded first, as the brain's `AGENTS.md` says.
+Turns whatever sales process the founder has into Rob's: a brain that holds everything, an audit, a written case study and sales process, the page that shows it, and the automations on a schedule. After setup the founder only works with customers. Paths below are in the founder's GTM brain unless they start with `${CLAUDE_PLUGIN_ROOT}`. Every step marked **AI Rob** needs AI Rob loaded first, as the brain's `AGENTS.md` says.
 
 ## Before anything
 
-Run check 1 in `${CLAUDE_PLUGIN_ROOT}/START.md`: AI Rob is set up. If it isn't, send the founder to https://airobsnyder.com/ and stop. Skip check 2: this automation is what sets the factory up.
+Run check 1 in `${CLAUDE_PLUGIN_ROOT}/START.md`: AI Rob is set up. If it isn't, send the founder to https://airobsnyder.com/ and stop. Skip check 2: this automation is what sets Autopull up.
 
-If the factory is already set up (check 2 in `START.md` passes), say so, show where the homepage is, then run only what's missing: step 6 if nothing is scheduled, and step 1's top-up of template files that are missing.
+If Autopull is already set up (check 2 in `START.md` passes), say so, show the sales process page, then run only what's missing: step 5 if nothing is scheduled, and step 1's top-up of template files that are missing.
+
+## 0. Show what they're going to get
+
+Before anything else, show the founder the empty sales process page (`${CLAUDE_PLUGIN_ROOT}/brain/sales-process.html`, as `${CLAUDE_PLUGIN_ROOT}/PAGE.md` says) and tell them in one line: this is what setup builds, from their own calls.
 
 ## 1. Find the brain, or make one
 
@@ -47,20 +51,13 @@ Have **AI Rob** run the sales audit across all of it: the calls, the deals and h
 
 * Set `pull` and `stage` on every `deal.md`, with the deciding evidence in its timeline.
 * Write `reports/audit-YYYY-MM-DD.md`: who has PULL and who doesn't, where deals die and why, what the current process does that works and what it doesn't, the case study, and the first changes, each with what it should change.
-* Write the first `gtm/case-study.md` and `gtm/sales-process.md`, in the template's shape. Keep the founder's own step names and order where they work; AI Rob changes them only where the evidence says to. Every step names the factory stage it gets a buyer to. Where it differs from what the founder ran before, say what changed and why. Anything in `gtm/overrides.md` wins.
+* Write the first `gtm/case-study.md` and `gtm/sales-process.md`, in the template's shape. Keep the founder's own step names and order where they work; AI Rob changes them only where the evidence says to. Every step says which PULL stage it gets a buyer to. Where it differs from what the founder ran before, say what changed and why. Anything in `gtm/overrides.md` wins.
 * Write the first entry in `gtm/coaching.md`, one section per seller.
 * Show the founder the audit and the case study. The case study waits for their yes, as the brain's rules say.
 
 If AI Rob couldn't judge something, or had nothing for a part of the founder's process, follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
 
-## 5. Factory
-
-* Copy `${CLAUDE_PLUGIN_ROOT}/factory/` into the brain's `factory/` (everything but `test/`; keep `sample/` so the homepage has something to show until the first refresh).
-* Copy `factory/config.example.json` to `factory/config.json`. Set `refreshCommand`, `chatCommand` and `notifyCommand` for this founder's agent and where they want messages (the examples are in the file). Record the connected sources in `setup.sources`.
-* Run the first refresh: follow `factory/prompts/refresh.md`. It builds `factory/factory.json`. Run `node cli.js validate` in `factory/`.
-* Start the homepage (`node server.js` in `factory/`) and give the founder the link. Apps that can't run a local server skip this.
-
-## 6. Settings and schedule
+## 5. Settings and schedule
 
 Ask the founder the questions in `automations/settings.md` and fill it in. Use the defaults for anything they don't care about. Then schedule three runs, each with the brain's path in its prompt:
 
@@ -74,9 +71,9 @@ Ask the founder the questions in `automations/settings.md` and fill it in. Use t
 * Write what was scheduled, and where, in `automations/settings.md`.
 * Send one test message where the founder wants them and confirm they got it.
 
-## 7. Tell the founder
+## 6. Show the page and tell the founder
 
-One short message:
+Fill in the sales process page and show it, as `${CLAUDE_PLUGIN_ROOT}/PAGE.md` says. Then one short message:
 * What was set up, and what isn't connected (and what that costs them).
 * The audit's headline: who has PULL, the biggest leak, the first change.
 * What happens next: when the first morning message arrives, and that after each call a review and a drafted next step will arrive by themselves.

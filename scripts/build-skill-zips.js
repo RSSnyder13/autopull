@@ -2,7 +2,7 @@
 // Builds one uploadable skill zip per automation, for apps that take a skill
 // as a zip instead of installing the whole plugin (ChatGPT Skills, Claude.ai
 // Skills). Each zip holds <automation>/SKILL.md and its own files, plus the
-// rest of the plugin (START.md, FEEDBACK.md, brain/, factory/, automations/) in
+// rest of the plugin (START.md, FEEDBACK.md, PAGE.md, brain/, automations/) in
 // <automation>/autopull/, which stands in for ${CLAUDE_PLUGIN_ROOT}.
 //
 // Usage: node scripts/build-skill-zips.js   ->  dist/autopull-<automation>.zip
@@ -15,7 +15,7 @@ const root = path.resolve(__dirname, '..');
 const dist = path.join(root, 'dist');
 const stage = path.join(dist, 'stage');
 
-// Only files git tracks, so a founder's local config or factory state never ships.
+// Only files git tracks, so nothing local to a founder ever ships.
 const tracked = execFileSync('git', ['ls-files', '-z'], { cwd: root, encoding: 'utf8' })
   .split('\0')
   .filter(Boolean);
@@ -24,9 +24,9 @@ const pluginFiles = tracked.filter(
   (f) =>
     f === 'START.md' ||
     f === 'FEEDBACK.md' ||
+    f === 'PAGE.md' ||
     f.startsWith('brain/') ||
-    f.startsWith('automations/') ||
-    (f.startsWith('factory/') && !f.startsWith('factory/test/'))
+    f.startsWith('automations/')
 );
 
 const automations = [...new Set(

@@ -12,7 +12,7 @@ Every sales call ends with a review and the next step already drafted. Paths bel
 
 ## Before anything
 
-Run the checks in `${CLAUDE_PLUGIN_ROOT}/START.md`. If AI Rob isn't set up, send the founder to https://airobsnyder.com/ and stop. If the factory isn't set up, run the `setup` automation first, then come back here.
+Run the checks in `${CLAUDE_PLUGIN_ROOT}/START.md`. If AI Rob isn't set up, send the founder to https://airobsnyder.com/ and stop. If Autopull isn't set up, run the `setup` automation first, then come back here.
 
 ## 1. Find the calls to review
 
@@ -40,7 +40,6 @@ Have **AI Rob** draft whatever the next step needs, in the same review folder: `
 
 * In `deal.md`: update the fields (`stage`, `pull`, `next_step`, `last_contact`), write a new "Now" section linking the review, and add a timeline line. `stage` is the founder's own step name from `gtm/sales-process.md`.
 * Add a row to `gtm/sales.md`.
-* If `factory/factory.json` exists, upsert this deal's `deal-review` task (as `factory/prompts/refresh.md` step 4 describes) and run `node cli.js validate` in `factory/`.
 * Add a "Call review" section to `automations/runs/YYYY-MM-DD.md`.
 
 ## 5. Send it
