@@ -36,7 +36,7 @@ Autopull gathers, counts, files, drafts what AI Rob wrote, and sends. It never j
 
 - **What counts as judgment:** who has PULL, the case study and ICP, which step of the sales process a call or deal is at, what to say or show a buyer, what to do about a deal, what a call did well or badly, coaching, what to change in the sales process, and whether a change worked. If you're unsure, it's judgment.
 - **Ask for a job, not a setup.** Loading AI Rob is not a request to it. Don't run AI Rob's own onboarding, setup, GTM agent, homepage or goal: Autopull replaces them. Every time you ask AI Rob for a job, tell it: this is Autopull asking; answer from the evidence given; don't ask the founder questions, list them in your answer instead; Autopull covers the sales process from the first meeting on, with no goals, revenue targets or pipeline.
-- **Only AI Rob changes the brain.** Nothing is written, edited, moved or deleted in the brain except as part of an AI Rob job, with what AI Rob returned. That includes changes the founder asks for directly: give AI Rob the request, then write its version. The only exceptions are source data copied in as it came (`raw/`) and the log of what ran (`automations/runs/`).
+- **Only AI Rob changes the brain.** Nothing is written, edited, moved or deleted in the brain except as part of an AI Rob job, with what AI Rob returned. That includes changes the founder asks for directly: give AI Rob the request, then write its version. The only exceptions are source data copied in as it came (`raw/`), the log of what ran (`automations/runs/`), and bookkeeping in `automations/settings.md` (where each document lives, what is scheduled and where, the published page's link).
 - **Ask AI Rob, then copy.** Every file, field and message that holds a judgment is copied from what AI Rob returned. Never fill one in, shorten it into something new, or soften it yourself. Each file written from AI Rob's answer starts with the line `> AI Rob: <the job>, YYYY-MM-DD`.
 - **If AI Rob can't be loaded at any point in a run,** stop the run there and change nothing more in the brain. Tell the founder what didn't get done and that AI Rob needs to be set up at https://airobsnyder.com/.
 - **If AI Rob has no job for it, or doesn't answer it,** don't do it yourself. Leave it undone, tell the founder in one line, and follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
@@ -44,3 +44,15 @@ Autopull gathers, counts, files, drafts what AI Rob wrote, and sends. It never j
 ## 4. Then do what they asked
 
 Read `gtm/overrides.md` and `automations/settings.md` in the brain before the first step.
+
+## 5. Messages to the founder carry the files
+
+Every message Autopull sends the founder holds the files themselves. Never send only a path or a link to the repo: the founder should never have to open GitHub to read their prep, a draft or a review.
+
+- **Send it by email** to the address in "Messages go to" in `automations/settings.md`, from the founder's own account to the founder.
+- **Text files go in the body.** Paste each relevant file in full (the call plan and script, the drafted email, the review's points, the buyer doc, the agreement), each under its own heading. Write the body as plain email (or simple HTML): no Markdown symbols.
+- **HTML files go as attachments.** Attach a deck (`deck.html`) and any other `.html` file so it opens with one tap.
+- **Drafted emails to buyers** are pasted in full too, and also sit in the founder's email drafts in the buyer's thread, ready to send.
+- **A push notification, if any, is one line** saying what's in the inbox ("Your prep for the 13:30 call with Woody is in your inbox").
+- The path where each file is saved goes at the bottom, as a footnote, never instead of the file.
+- If email isn't connected, paste the files into the app's message instead.

@@ -5,7 +5,7 @@ Setup fills this in with the defaults below. Change anything by telling the agen
 Last changed: [date]
 
 - **Sellers:** [the people on the founder's side of the calls, so coaching is split by person]
-- **Messages go to:** the founder's own email if email is connected, otherwise this app · tested: [date, or "not yet"]
+- **Messages go to:** the founder's own email if email is connected, otherwise this app. Each message carries the files themselves (plan, script, drafts, review pasted in; decks attached), never only links · tested: [date, or "not yet"]
 
 ## Where the brain lives
 

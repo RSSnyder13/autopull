@@ -4,13 +4,14 @@ This is the founder's GTM brain: everything known about who buys, why, how deals
 
 ## Four rules
 
-1. **Only AI Rob changes this brain.** No agent (Claude, ChatGPT, Codex or any other) writes, edits, moves or deletes anything here on its own, even when the founder asks it to directly. Every change is made through an AI Rob job: ask AI Rob, then write exactly what it returned, under the line `> AI Rob: <the job>, YYYY-MM-DD`. When the founder asks for a change ("mark this deal paid", "drop this deal", "change the script"), give AI Rob the request and write its version. If AI Rob can't be loaded, change nothing. The only things written without AI Rob are source data copied in as it came (`raw/`) and the log of what ran (`automations/runs/`). The founder can still edit any file by hand.
+1. **Only AI Rob changes this brain.** No agent (Claude, ChatGPT, Codex or any other) writes, edits, moves or deletes anything here on its own, even when the founder asks it to directly. Every change is made through an AI Rob job: ask AI Rob, then write exactly what it returned, under the line `> AI Rob: <the job>, YYYY-MM-DD`. When the founder asks for a change ("mark this deal paid", "drop this deal", "change the script"), give AI Rob the request and write its version. If AI Rob can't be loaded, change nothing. The only things written without AI Rob are source data copied in as it came (`raw/`), the log of what ran (`automations/runs/`), and bookkeeping in `automations/settings.md` (where each document lives, what is scheduled and where, the published page's link). The founder can still edit any file by hand.
 2. **Never overwrite. Write a new version.** Add a dated entry, a new row, a new dated file, or a dated note on a CRM record. Old versions stay.
 3. **The newest version is the current one.**
 4. **Case study changes wait for the founder's yes.**
 
 Also:
 - **Say what you couldn't check.** If a tool isn't connected, write "not connected", never a zero.
+- **Messages to the founder carry the files.** Paste the plan, the script, the draft or the review into the message and attach any deck. Never send only a path or a link to this repo. The plugin's `START.md` section 5 says how.
 - **Draft, never send,** unless the founder has said otherwise in an automation's `settings.md`.
 - **No secrets in this repo.** API keys and tokens stay in the tools or in `.env` (ignored by git).
 
@@ -25,6 +26,7 @@ Also:
 | `gtm/sales-process.md` | The founder's steps, each with the PULL stage it gets a buyer to, its script, materials and follow-up. Dated versions | Setup, then the weekly review |
 | `gtm/materials/<step>/` | The deck, follow-up email and agreement for each step of the sales process. Call prep fits them to each buyer | AI Rob, in setup, then the weekly review |
 | `gtm/coaching.md` | What each seller should change on calls. Dated entries per seller | Setup, then the weekly review |
+| `gtm/writing.md` | How the founder writes to buyers, learned from every change they make to a draft. Dated entries. Every draft starts from it | AI Rob, in deal check |
 | `gtm/learnings.md` | What each week taught us. One dated entry per week | Weekly review |
 | `gtm/sales.md` | One row per sales call | Call review |
 | `gtm/post-sales.md` | Onboarding and getting customers to X | AI Rob |
@@ -40,6 +42,7 @@ Also:
 | `feedback/ai-rob.md` | Every gap AI Rob had, in detail, and whether it was sent | Every automation |
 | `sales-process.html` | The page that links to it all: ICP, steps, deals, what runs, how it's improving. Rebuilt, never edited by hand | Setup, weekly review |
 | `raw/calls/` | Transcripts, only when no call recorder is connected | Imports |
+| `raw/sent/<deal>/` | What the founder actually sent, as it went, next to each draft | Deal check |
 | `raw/imports/` | The sales process the founder ran before Autopull, as it came | Setup |
 | `raw/evidence/` | Public posts and reviews about the buyer's situation | Automations that research |
 
