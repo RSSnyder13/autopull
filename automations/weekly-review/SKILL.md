@@ -20,7 +20,7 @@ You only read and count here. No judgment. Read, for the week since the last rep
 * Every review, prep and draft in `deals/`, the rows added to `gtm/sales.md`, and the outcome line under each draft.
 * The runs in `automations/runs/`.
 * Open entries in `automations/changes.md`.
-* `gtm/case-study.md`, `gtm/sales-process.md`, `gtm/learnings.md` (every past week), `gtm/coaching.md`, `gtm/overrides.md` and `feedback/ai-rob.md`.
+* `gtm/case-study.md`, `gtm/sales-process.md`, `gtm/learnings.md` (every past week), `gtm/writing.md`, `gtm/coaching.md`, `gtm/overrides.md` and `feedback/ai-rob.md`.
 
 Count, for each step of `gtm/sales-process.md`, this week and the four weeks before: calls held, how many had PULL, and how many moved to the next step. Take these from `gtm/sales.md` and the deal fields.
 
@@ -52,11 +52,12 @@ Add each change to `automations/changes.md` as AI Rob wrote it. Then, per `autom
 
 ## 6. The report
 
-Write `reports/weekly-YYYY-MM-DD.md` and send it where `automations/settings.md` says. Keep the message short; the report has the detail.
+Write `reports/weekly-YYYY-MM-DD.md` and email it as `${CLAUDE_PLUGIN_ROOT}/START.md` section 5 says: a short summary on top, then the full report pasted below it. When AI Rob changed the sales process, a script, a material or the coaching, paste the new version of what changed too.
 * The bottleneck, as AI Rob gave it, and the counts per step, this week and last.
 * What the week taught, in three lines.
 * Last week's changes: followed or not, worked or not, and kept, rolled back or tweaked.
 * This week's changes: what was applied (and that the founder can roll any back by asking), and what needs their yes.
+* How the founder writes: what `gtm/writing.md` learned from this week's edits to drafts, and whether the materials' follow-up templates should change to match (AI Rob decides; apply per the settings above).
 * AI Rob feedback: what was sent this week, and anything waiting for the founder (see `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`).
 
 Then update the sales process page, as `${CLAUDE_PLUGIN_ROOT}/PAGE.md` says, and link it in the message.

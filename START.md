@@ -44,3 +44,15 @@ Autopull gathers, counts, files, drafts what AI Rob wrote, and sends. It never j
 ## 4. Then do what they asked
 
 Read `gtm/overrides.md` and `automations/settings.md` in the brain before the first step.
+
+## 5. Messages to the founder carry the files
+
+Every message Autopull sends the founder holds the files themselves. Never send only a path or a link to the repo: the founder should never have to open GitHub to read their prep, a draft or a review.
+
+- **Send it by email** to the address in "Messages go to" in `automations/settings.md`, from the founder's own account to the founder.
+- **Text files go in the body.** Paste each relevant file in full (the call plan and script, the drafted email, the review's points, the buyer doc, the agreement), each under its own heading. Write the body as plain email (or simple HTML): no Markdown symbols.
+- **HTML files go as attachments.** Attach a deck (`deck.html`) and any other `.html` file so it opens with one tap.
+- **Drafted emails to buyers** are pasted in full too, and also sit in the founder's email drafts in the buyer's thread, ready to send.
+- **A push notification, if any, is one line** saying what's in the inbox ("Your prep for the 13:30 call with Woody is in your inbox").
+- The path where each file is saved goes at the bottom, as a footnote, never instead of the file.
+- If email isn't connected, paste the files into the app's message instead.

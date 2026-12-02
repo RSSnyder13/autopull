@@ -52,8 +52,8 @@ If AI Rob has no template for one, or what it makes isn't good enough to put in 
 
 ## 6. Send it
 
-* **Morning run:** send one message for the whole day. `deal-check`'s section from today's run log goes first, then one block per call: the time, who, which call, the one thing to get, links to the plan and materials, and the coaching reminders.
-* **Booked later today:** send that call's block on its own as soon as it's ready.
-* **Reminder:** during the day, for each call starting within the hour, send a one-line reminder with the link to its plan.
+Send as `${CLAUDE_PLUGIN_ROOT}/START.md` section 5 says: the files themselves, never just links.
 
-Send where `automations/settings.md` says. If nothing is connected for messages, say where the files are.
+* **Morning run:** send one email for the whole day. `deal-check`'s section from today's run log goes first, then one block per call: the time, who, which call, the one thing to get, the coaching reminders, and the full plan with its script pasted in. Attach each call's `deck.html`, and paste the buyer doc or agreement if the call has one.
+* **Booked later today:** send that call's block, with its plan and attachments, on its own as soon as it's ready.
+* **Reminder:** during the day, for each call starting within the hour, send the plan again in full (the script, the one thing to get, the coaching reminders) with the deck attached, so it's on the founder's phone when the call starts.

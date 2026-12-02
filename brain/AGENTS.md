@@ -11,6 +11,7 @@ This is the founder's GTM brain: everything known about who buys, why, how deals
 
 Also:
 - **Say what you couldn't check.** If a tool isn't connected, write "not connected", never a zero.
+- **Messages to the founder carry the files.** Paste the plan, the script, the draft or the review into the message and attach any deck. Never send only a path or a link to this repo. The plugin's `START.md` section 5 says how.
 - **Draft, never send,** unless the founder has said otherwise in an automation's `settings.md`.
 - **No secrets in this repo.** API keys and tokens stay in the tools or in `.env` (ignored by git).
 
@@ -25,6 +26,7 @@ Also:
 | `gtm/sales-process.md` | The founder's steps, each with the PULL stage it gets a buyer to, its script, materials and follow-up. Dated versions | Setup, then the weekly review |
 | `gtm/materials/<step>/` | The deck, follow-up email and agreement for each step of the sales process. Call prep fits them to each buyer | AI Rob, in setup, then the weekly review |
 | `gtm/coaching.md` | What each seller should change on calls. Dated entries per seller | Setup, then the weekly review |
+| `gtm/writing.md` | How the founder writes to buyers, learned from every change they make to a draft. Dated entries. Every draft starts from it | AI Rob, in deal check |
 | `gtm/learnings.md` | What each week taught us. One dated entry per week | Weekly review |
 | `gtm/sales.md` | One row per sales call | Call review |
 | `gtm/post-sales.md` | Onboarding and getting customers to X | AI Rob |
@@ -40,6 +42,7 @@ Also:
 | `feedback/ai-rob.md` | Every gap AI Rob had, in detail, and whether it was sent | Every automation |
 | `sales-process.html` | The page that links to it all: ICP, steps, deals, what runs, how it's improving. Rebuilt, never edited by hand | Setup, weekly review |
 | `raw/calls/` | Transcripts, only when no call recorder is connected | Imports |
+| `raw/sent/<deal>/` | What the founder actually sent, as it went, next to each draft | Deal check |
 | `raw/imports/` | The sales process the founder ran before Autopull, as it came | Setup |
 | `raw/evidence/` | Public posts and reviews about the buyer's situation | Automations that research |
 

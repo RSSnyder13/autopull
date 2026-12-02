@@ -31,7 +31,7 @@ Have **AI Rob** run extreme deal review on the call, with the deal's history, th
 
 ## 3. Draft the next step (AI Rob)
 
-Have **AI Rob** draft whatever the next step needs, in the same review folder: `follow-up.md` (the recap or follow-up email), and `buyer-doc.md` or `agreement.md` if the next step calls for them.
+Have **AI Rob** draft whatever the next step needs, in the same review folder, starting from `gtm/writing.md`: `follow-up.md` (the recap or follow-up email), and `buyer-doc.md` or `agreement.md` if the next step calls for them.
 
 * If email is connected and `automations/settings.md` allows email drafts, also put the follow-up in the founder's drafts, as a reply in the thread with this buyer.
 * Draft, never send, unless `automations/settings.md` says otherwise.
@@ -44,6 +44,6 @@ Have **AI Rob** draft whatever the next step needs, in the same review folder: `
 
 ## 5. Send it
 
-One message per call, as soon as it's ready: the PULL grade, the most important coaching point and the next step, copied from the review, and the drafted follow-up (or where it is). Send where `automations/settings.md` says.
+One email per call, as soon as it's ready, as `${CLAUDE_PLUGIN_ROOT}/START.md` section 5 says: the PULL grade, the most important coaching point and the next step, copied from the review, then the drafted follow-up in full (it's also in the founder's email drafts), and the buyer doc or agreement if there is one. The full review goes below, under its own heading.
 
 If AI Rob had nothing for something that happened on the call, or the founder rewrites the draft, follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
