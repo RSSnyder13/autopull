@@ -28,6 +28,15 @@ Autopull is set up when all of these exist in the brain:
 
 If any are missing, tell the founder in one line that Autopull has to be set up first, then run the `setup` automation. When setup is done, carry on with what they asked for.
 
+Then check that everything built on the case study is caught up with it. Compare two dates: the case study's current version, and the newest version of the sales process. If the case study is newer, a new case study was approved after the sales process was last built, and nothing that depends on it has changed yet. Before what they asked, catch it up:
+
+1. Ask **AI Rob** to update everything that depends on the new case study. Give it the new and the previous case study, the sales process, the materials (`gtm/materials/`), the coaching, the open deals, and `gtm/overrides.md`. It returns what changes and what we expect to see, and the open deals whose next step changes because of who the case study now targets.
+2. Write what it returned as new versions: the sales process, the materials, the coaching, and a dated note on each deal it named. Follow "In the loop or not" in `automations/settings.md`: apply and tell, or ask first. Log each change in `automations/changes.md`.
+3. Rebuild the sales process page as `${CLAUDE_PLUGIN_ROOT}/PAGE.md` says.
+4. Send the founder what changed, as section 5 says, with each new version pasted in.
+
+Do this once. If `automations/changes.md` already has a catch-up for this case study version, or another run is doing it now, skip it. If AI Rob can't do it, leave everything as it was, tell the founder in one line, and follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
+
 The only thing that skips this check is the `setup` automation itself.
 
 ## 3. Every judgment comes from AI Rob
