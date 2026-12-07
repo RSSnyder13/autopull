@@ -1,7 +1,7 @@
 ---
 name: weekly-review
 description: The weekly-review automation, which is what makes the sales process improve itself. Once a week it gathers the week, has AI Rob judge whether last week's changes were followed and worked, find the bottleneck in the sales process (no PULL, PULL but not buying, and so on), and change the case study, the sales process (steps, scripts, materials, follow-ups) or the coaching to fix it. It applies the changes or asks first, as the founder chose, and sends AI Rob feedback on its gaps. Use for "weekly sales review", "what did we learn this week", "improve my sales process", or the weekly scheduled run.
-version: 0.2.0
+version: 0.3.0
 ---
 
 # Weekly review
@@ -42,7 +42,7 @@ Have **AI Rob** write this week's entry at the top of `gtm/learnings.md`, with t
 
 ## 5. Fix the bottleneck (AI Rob)
 
-Ask **AI Rob** for the changes that fix the bottleneck it found, and only that, each with what changes and what we expect to see. Depending on the bottleneck, that's the case study (who has PULL and where it repeats), the steps, scripts and follow-ups in `gtm/sales-process.md` and the materials in `gtm/materials/`, or a seller's coaching. When the case study changes, AI Rob also updates the parts of the sales process and coaching that depend on it.
+Ask **AI Rob** for the changes that fix the bottleneck it found, and only that, each with what changes and what we expect to see. Depending on the bottleneck, that's the case study (who has PULL and where it repeats), the steps, scripts and follow-ups in `gtm/sales-process.md` and the materials in `gtm/materials/` (each new material made by AI Rob's own job and template for it, never by copying the old one and changing words), or a seller's coaching. When the case study changes, AI Rob also updates the parts of the sales process and coaching that depend on it.
 
 Add each change to `automations/changes.md` as AI Rob wrote it. Then, per `automations/settings.md`:
 * **Sales process, scripts, materials and coaching, "apply and notify":** write AI Rob's new version of `gtm/sales-process.md` and its new entry in `gtm/coaching.md`, and mark the changes applied. Tomorrow's prep uses them.
@@ -52,7 +52,7 @@ Add each change to `automations/changes.md` as AI Rob wrote it. Then, per `autom
 
 ## 6. The report
 
-Write `reports/weekly-YYYY-MM-DD.md` and email it as `${CLAUDE_PLUGIN_ROOT}/START.md` section 5 says: a short summary on top, then the full report pasted below it. When AI Rob changed the sales process, a script, a material or the coaching, paste the new version of what changed too.
+Have **AI Rob** write `reports/weekly-YYYY-MM-DD.md` from steps 1 to 5 (the counts are inputs; every sentence is AI Rob's), and email it as `${CLAUDE_PLUGIN_ROOT}/START.md` section 5 says, after the check in section 3: a short summary on top, then the full report pasted below it. When AI Rob changed the sales process, a script, a material or the coaching, paste the new version of what changed too.
 * The bottleneck, as AI Rob gave it, and the counts per step, this week and last.
 * What the week taught, in three lines.
 * Last week's changes: followed or not, worked or not, and kept, rolled back or tweaked.

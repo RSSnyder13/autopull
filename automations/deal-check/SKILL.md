@@ -1,7 +1,7 @@
 ---
 name: deal-check
 description: The deal-check automation. Every morning it goes through every open deal and finds the ones that need the founder today (a buyer with PULL who went quiet, a next step that slipped, a call that ended with nothing booked, a deal that stalled), asks AI Rob what to do about each, and drafts the move. Through the day it drafts a reply to every email a buyer sends. It also checks what the founder did with yesterday's drafts. Use for "check my deals", "who's ghosting me", "what should I do about ...", "help me reply to ...", "review my pipeline", or the morning and hourly scheduled runs.
-version: 0.2.0
+version: 0.3.0
 ---
 
 # Deal check
@@ -18,7 +18,7 @@ Run the checks in `${CLAUDE_PLUGIN_ROOT}/START.md`. If AI Rob isn't set up, send
 
 For every `deals/*/deal.md` that isn't closed or lost:
 * Read the fields, the "Now" section and the latest review.
-* Check what happened since: emails in and out with this buyer, meetings booked or held, CRM changes. Update `last_contact` if it moved.
+* Gather what happened since: emails in and out with this buyer (read each message in full, not only the newest or a preview), meetings booked or held, payments, CRM changes. These are inputs for AI Rob. Any change to the deal (`last_contact`, `stage`, "Now", timeline lines) is written from AI Rob's answer in steps 4 and 5, never by you.
 
 ## 2. Buyer emails (AI Rob)
 
@@ -49,14 +49,14 @@ Have **AI Rob** decide which deals need a move today. Look for:
 For each deal that needs a move, ask **AI Rob** what to do about it, with the deal's history and latest review. Then:
 * Have **AI Rob** draft the move (a follow-up, a re-plan of the next step, going to another person on the buying team, or closing the deal out), starting from `gtm/writing.md`, as `deals/<deal>/drafts/YYYY-MM-DD-<move>.md`.
 * If email is connected and `automations/settings.md` allows email drafts, also put it in the founder's drafts, in the thread with this buyer.
-* Add a timeline line to `deal.md` and update `next_step`.
+* Write the timeline line, `next_step` and the new "Now" section in `deal.md` exactly as AI Rob returned them.
 * If AI Rob closes a deal out, set its `stage` to `lost` with the reason. Never delete it.
 
 If AI Rob has no answer for the situation, follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
 
 ## 6. Send it
 
-Add a "Deal check" section to `automations/runs/YYYY-MM-DD.md`: the deals that need the founder today, with PULL ones first. For each one: what's happening in one line, what to do, and the link to the draft. Also list how many open deals were checked and found fine.
+Add a "Deal check" section to `automations/runs/YYYY-MM-DD.md`, copied from AI Rob's answers in steps 3 to 5: the deals that need the founder today, with PULL ones first. For each one: what's happening in one line, what to do, and the link to the draft. Also list how many open deals were checked and found fine, and the AI Rob jobs that ran with their version and files. Before it goes anywhere, run the check in `${CLAUDE_PLUGIN_ROOT}/START.md` section 3.
 
 * **Morning run:** don't send anything. `call-prep` runs next and sends this section in the same message.
 * **Run on its own:** send the section as `${CLAUDE_PLUGIN_ROOT}/START.md` section 5 says, with every draft pasted in full.

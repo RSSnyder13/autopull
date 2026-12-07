@@ -1,7 +1,7 @@
 ---
 name: call-review
 description: The call-review automation. After every sales call it gets the transcript, has AI Rob run an extreme deal review (PULL, coaching, lessons on the case study and the sales process, the next step), drafts the next step (recap or follow-up email, buyer doc, agreement), and files everything in the deal's folder. Use for "review my call", "review my call with ...", when the founder pastes a transcript, when a sales call was just recorded, or the hourly scheduled run.
-version: 0.2.0
+version: 0.3.0
 ---
 
 # Call review
@@ -31,19 +31,18 @@ Have **AI Rob** run extreme deal review on the call, with the deal's history, th
 
 ## 3. Draft the next step (AI Rob)
 
-Have **AI Rob** draft whatever the next step needs, in the same review folder, starting from `gtm/writing.md`: `follow-up.md` (the recap or follow-up email), and `buyer-doc.md` or `agreement.md` if the next step calls for them.
+Have **AI Rob** draft whatever the next step needs, in the same review folder, starting from `gtm/writing.md`: `follow-up.md` (the recap or follow-up email), and `buyer-doc.md` or `agreement.md` if the next step calls for them. Each is its own AI Rob job, run with AI Rob's own procedure and template for it (`${CLAUDE_PLUGIN_ROOT}/START.md` section 3). Never copy an earlier follow-up or a file from `gtm/materials/` and change words in it. If AI Rob has no job for one, it isn't made.
 
 * If email is connected and `automations/settings.md` allows email drafts, also put the follow-up in the founder's drafts, as a reply in the thread with this buyer.
 * Draft, never send, unless `automations/settings.md` says otherwise.
 
 ## 4. Update the deal
 
-* In `deal.md`: update the fields (`stage`, `pull`, `next_step`, `last_contact`) from AI Rob's review, write a new "Now" section linking the review, and add a timeline line. `stage` is the founder's own step name from `gtm/sales-process.md`.
-* Add a row to `gtm/sales.md`.
+* Ask **AI Rob**, as part of the review job, for the deal update and the `gtm/sales.md` row. Write them exactly as returned: the fields (`stage`, `pull`, `next_step`, `last_contact`), a new "Now" section linking the review, the timeline line, and the row. `stage` is the founder's own step name from `gtm/sales-process.md`.
 * Add a "Call review" section to `automations/runs/YYYY-MM-DD.md`.
 
 ## 5. Send it
 
-One email per call, as soon as it's ready, as `${CLAUDE_PLUGIN_ROOT}/START.md` section 5 says: the PULL grade, the most important coaching point and the next step, copied from the review, then the drafted follow-up in full (it's also in the founder's email drafts), and the buyer doc or agreement if there is one. The full review goes below, under its own heading.
+Run the check in `${CLAUDE_PLUGIN_ROOT}/START.md` section 3 first. Then one email per call, as soon as it's ready, as `${CLAUDE_PLUGIN_ROOT}/START.md` section 5 says: the PULL grade, the most important coaching point and the next step, copied from the review, then the drafted follow-up in full (it's also in the founder's email drafts), and the buyer doc or agreement if there is one. The full review goes below, under its own heading.
 
 If AI Rob had nothing for something that happened on the call, or the founder rewrites the draft, follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.

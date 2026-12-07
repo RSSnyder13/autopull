@@ -1,7 +1,7 @@
 ---
 name: setup
 description: The setup automation, and the way into Autopull. With almost no questions, it pulls the founder's past sales calls (Fathom, Granola or any call recorder), email, calendar, CRM and docs, has AI Rob audit them, and has AI Rob write the founder's ICP (case study), sales process, scripts and materials for every step. It shows it all on one page, schedules the daily and weekly automations, and only then asks the founder what's different. Use for "get started", "set me up", "set up Autopull", "set up my sales process", "audit my sales", and whenever another automation finds Autopull isn't set up.
-version: 0.2.0
+version: 0.3.0
 ---
 
 # Setup
@@ -49,15 +49,16 @@ From every connected tool, without asking:
 * **Every past sales call** and its transcript.
 * **Every deal:** the emails with each buyer, meetings, CRM records, and how it ended (bought, didn't, went quiet).
 * **What the founder runs today:** call scripts, decks, playbooks, email templates and CRM stages, from their docs, their email and the CRM. Save each in `raw/imports/` as it came.
-* **The company and product:** what they sell, to whom, the price, who sells, and what a customer gets once it works. Take these from the website, docs, emails and calls. Fill in `company/company.md` and `company/product.md`, and write "not found" for anything you can't find.
+* **The company and product:** what they sell, to whom, the price, who sells, and what a customer gets once it works, from the website, docs, emails and calls. Save what you found in `raw/imports/` as it came. **AI Rob** writes `company/company.md` and `company/product.md` from it in step 4, with "not found" for anything that isn't there.
 
-Create a folder in `deals/` for each buyer, as `deals/README.md` describes.
+Create a folder in `deals/` for each buyer, as `deals/README.md` describes, with what you pulled for it in `raw/`. Its `deal.md` is AI Rob's, in step 4.
 
 ## 4. The audit (AI Rob)
 
 Ask **AI Rob** to run the sales audit on everything from step 3, as section 3 of `START.md` says. Everything below is AI Rob's, copied from what it returned:
 
-* `pull` and `stage` on every `deal.md`, with the deciding evidence in its timeline.
+* `company/company.md` and `company/product.md`.
+* Every `deal.md` (fields, "Now" and timeline), with `pull`, `stage` and the deciding evidence.
 * `reports/audit-YYYY-MM-DD.md`: who has PULL and who doesn't, where deals die and why, what the founder's current process does that works and what doesn't, and what changes.
 * `gtm/case-study.md`: the ICP, the repeatable case study.
 * `gtm/sales-process.md`, in the template's shape: the steps (keeping the founder's own names and order where they work), the PULL stage each one gets a buyer to, and the script for each.
@@ -67,7 +68,7 @@ Keep AI Rob's questions for the founder. They go in step 7.
 
 ## 5. The materials for every step (AI Rob)
 
-For every step in `gtm/sales-process.md`, ask **AI Rob** for the materials that step uses, built on the case study: the deck (`deck.html`, one self-contained HTML file), the follow-up email, and for the step where the deal closes, the agreement. Save them in `gtm/materials/<step>/`. Call prep starts from these and fits them to each buyer.
+For every step in `gtm/sales-process.md`, ask **AI Rob** for the materials that step uses, built on the case study, each with AI Rob's own job and template for it: the deck (`deck.html`, from AI Rob's sales deck job and deck template), the follow-up email, and for the step where the deal closes, the agreement (AI Rob's order form job). Save them in `gtm/materials/<step>/`. In call prep, AI Rob fits these to each buyer; Autopull never copies them itself.
 
 If AI Rob has no job for one, leave it out, say so in step 7, and follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
 
@@ -86,7 +87,7 @@ Fill in `automations/settings.md` with its defaults, without asking. Take the se
 
 ## 7. Show it, then ask
 
-Fill in the sales process page and show it, as `${CLAUDE_PLUGIN_ROOT}/PAGE.md` says. Then one message:
+Run the check in `${CLAUDE_PLUGIN_ROOT}/START.md` section 3 on everything setup made. Then fill in the sales process page and show it, as `${CLAUDE_PLUGIN_ROOT}/PAGE.md` says. Then one message:
 * What was built: the ICP, the steps and scripts, the materials, every deal, and the audit's headline (copied from the audit).
 * What it was built from, and what isn't connected.
 * What happens next: when the first morning message arrives, and that after each call a review and a drafted next step arrive by themselves. The settings it chose, and that they can change any of them by saying so.

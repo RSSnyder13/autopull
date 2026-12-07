@@ -1,6 +1,6 @@
 {
   "name": "autopull",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "A self-improving sales process by Rob Snyder. Preps every sales call, reviews every call, drafts every next step, flags stuck deals, and improves your sales process every week. Calls AI Rob for the judgment.",
   "author": {
     "name": "Rob Snyder"
