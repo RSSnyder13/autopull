@@ -5,7 +5,7 @@ The morning and hourly runs are built from these five tasks, and the founder can
 ## Prep a call
 
 1. **Is it a sales call (AI Rob).** For a meeting with someone outside the company, give **AI Rob** the invite and, if the buyer already has a deal, the deal's whole file. Ask it the "which call is this" job: is it a sales call, and which step is it. List any non-sales meetings you skipped in the day's run log, so the founder can correct them. Skip a call that already has a prep folder for this time, unless the deal changed since.
-2. **The deal.** If the deal exists, gather its whole file (`AI-ROB.md`, "Give AI Rob the context"). If it's new, create `deals/<person-company>/deal.md` (format in `deals/README.md`) from what the invite, the email thread and the CRM say. Save anything public about the buyer's situation in `raw/evidence/`.
+2. **The deal.** If the deal exists, gather its whole file (`AI-ROB.md`, "Give AI Rob the context"). If it's new, create `deals/<person-company>/deal.md` (format in `deals/README.md`) with only facts copied as they came: the people, company, emails, dates and links from the invite, the email thread and the CRM. Set `stage` from AI Rob's answer in step 1 and `pull` to `unknown`. Save anything public about the buyer's situation in `raw/evidence/` as it came, without picking or summarizing.
 3. **The plan (AI Rob).** Ask **AI Rob** for the call plan. Give it the deal's whole file, this step's section of the sales process with its script, and the seller's section of `gtm/coaching.md`. Save it as `deals/<deal>/prep/<YYYY-MM-DD-HHMM>/plan.md`. It covers:
    - which call this is, and the one thing that has to be true by the end of it,
    - what we know and what we still have to find out,
@@ -17,20 +17,21 @@ The morning and hourly runs are built from these five tasks, and the founder can
    - the buyer doc, `buyer-doc.md`,
    - the agreement, `agreement.md`, at the step where the deal closes.
 
-   If what it makes isn't fit to put in front of a buyer, still give it to the founder and say so.
+   If AI Rob says what it made isn't ready to put in front of a buyer, still give it to the founder with what AI Rob said.
 5. **Record it.** Add a timeline line to `deal.md`: `**YYYY-MM-DD** | Prep: <which call>, plan and materials in prep/<folder>/`. Update `next_step`.
 
 ## Review a call
 
-1. **The transcript.** Get it from the call recorder. If it isn't there yet, leave the call for the next run. If it still isn't there three hours after the call, ask the founder for it once. Skip a call that already has a review folder.
-2. **The review (AI Rob).** Ask **AI Rob** for an extreme deal review of the call. Give it the transcript, the prep plan and materials for this call, the deal's whole file, and the seller's section of `gtm/coaching.md`. Save it as `deals/<deal>/reviews/<YYYY-MM-DD-HHMM>/review.md`. It covers:
+1. **Which calls.** A call that ended and has a prep folder is a sales call (AI Rob said so when it was prepped). For any other call with someone outside the company, ask **AI Rob** the "which call is this" job first, with the invite and the deal's whole file if there is one.
+2. **The transcript.** Get it from the call recorder. If it isn't there yet, leave the call for the next run. If it still isn't there three hours after the call, ask the founder for it once. Skip a call that already has a review folder.
+3. **The review (AI Rob).** Ask **AI Rob** for an extreme deal review of the call. Give it the transcript, the prep plan and materials for this call, the deal's whole file, and the seller's section of `gtm/coaching.md`. Save it as `deals/<deal>/reviews/<YYYY-MM-DD-HHMM>/review.md`. It covers:
    - PULL: the grade, the deciding evidence in the buyer's words, and what this call says about the case study,
    - against the script: in its own section headed "Against the script", where the seller followed it, did something else (quoting what they said instead), or skipped it, and what the buyer did in response,
    - what the seller should have done instead,
    - whether this step of the sales process worked,
    - the next step: what, by when, and who does it.
-3. **The next step (AI Rob).** Have **AI Rob** draft what the next step needs. Give it the review from step 2, `gtm/writing.md`, and the follow-up template for this step in `gtm/materials/<step>/`. It drafts: `follow-up.md` (the "follow-up email" job), plus `buyer-doc.md` or `agreement.md` if the next step calls for them. Save them in the review folder. If `automations/settings.md` allows email drafts, also put the follow-up in the founder's drafts, as a reply in the buyer's thread.
-4. **Record it.** In `deal.md`, copy `stage`, `pull`, `next_step` and `last_contact` from the review, write a new "Now" section that links the review, and add a timeline line. `stage` is the founder's own step name. Add a row to `gtm/sales.md`.
+4. **The next step (AI Rob).** Have **AI Rob** draft what the next step needs. Give it the review from step 3, `gtm/writing.md`, and the follow-up template for this step in `gtm/materials/<step>/`. It drafts: `follow-up.md` (the "follow-up email" job), plus `buyer-doc.md` or `agreement.md` if the next step calls for them. Save them in the review folder. If `automations/settings.md` allows email drafts, also put the follow-up in the founder's drafts, as a reply in the buyer's thread.
+5. **Record it.** In `deal.md`, copy `stage`, `pull`, `next_step` and `last_contact` from the review, write a new "Now" section that links the review, and add a timeline line. `stage` is the founder's own step name. Add a row to `gtm/sales.md`.
 
 ## Reply to a buyer
 
@@ -45,12 +46,13 @@ For each email from a buyer in an open deal that hasn't been answered yet:
 Look at the open deals the run names. In the morning, that's every `deals/*/deal.md` that isn't won or lost. During the day, it's only the ones where something changed since the last run.
 
 1. **What happened.** For each deal, read its fields, the "Now" section and the latest review. Then check what happened since: emails in and out with this buyer, meetings booked or held, changes in the CRM. Update `last_contact` if it moved.
-2. **Which need a move (AI Rob).** Give **AI Rob** each of those deals' whole file and today's date, and ask for a deal review: which ones need a move today, and what the move is. It judges each one against its step in the sales process. Point out what it should look at:
-   - a buyer who went quiet (quiet with PULL comes first),
-   - a `next_step` whose date has passed,
-   - a call that ended with no next meeting booked,
-   - no movement in 45 days,
-   - a deal graded no PULL that is still taking the founder's time.
+2. **Which need a move (AI Rob).** Give **AI Rob** each of those deals' whole file, today's date, and these facts for each deal, counted, not judged:
+   - days since the buyer last wrote, and since the founder last wrote,
+   - the `next_step` and its date, and whether that date has passed,
+   - whether the last call ended with a next meeting on the calendar,
+   - days since `stage` last changed.
+
+   Ask for a deal review: which deals need a move today, in what order, and what the move is. AI Rob decides what counts as quiet or stuck at each step, not Autopull.
 3. **The move (AI Rob).** For each deal that needs one, have **AI Rob** draft it from the deal review, the deal's whole file and `gtm/writing.md`: a follow-up, a re-plan of the next step, going to someone else on the buying team, or closing the deal out. Save it as `deals/<deal>/drafts/YYYY-MM-DD-<move>.md`. If the settings allow, also put it in the founder's email drafts, in the thread. Add a timeline line and update `next_step`. If AI Rob closes a deal out, set `stage` to `lost` with the reason. Never delete a deal.
 
 ## Learn from an edit
@@ -62,4 +64,4 @@ For each draft from the last few days with no outcome yet (in `deals/*/drafts/` 
    - the outcome line under the draft: `Outcome (YYYY-MM-DD): sent as drafted / sent with changes / not sent`, and for changes, what changed,
    - a new dated entry at the top of `gtm/writing.md` if the change says something new about how the founder writes to buyers,
    - a note for the weekly review if the change says something about the deal or the step itself.
-3. If the founder rewrote most of the draft, also follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
+3. If AI Rob's answer says the founder rewrote most of the draft, also follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.

@@ -57,7 +57,7 @@ The step in the automation names anything extra its job needs. On top of that:
   - `automations/changes.md`,
   - the latest report in `reports/`.
 
-Give AI Rob what's there, not a summary of it. If it's too much for one job, give the newest material in full and the oldest as the dated headings and the lines that decide something (a PULL grade, a next step, an outcome).
+Give AI Rob what's there, never a summary or your pick of it. If it's too much for one job, cut by date, not by what seems to matter: give the newest material in full, and for older files only their fields and the lines AI Rob itself wrote at the top (`pull`, `stage`, `next_step`, outcome lines). Tell AI Rob what was cut.
 
 ## The jobs
 

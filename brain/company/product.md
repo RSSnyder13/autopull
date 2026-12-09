@@ -1,6 +1,6 @@
 # Product
 
-Filled in by `setup` from the website, docs, emails and calls. "Not found" means setup couldn't find it.
+Written by AI Rob in the setup audit, from the website, docs, emails and calls. "Not found" means the sources didn't say.
 
 Last updated: [date]
 

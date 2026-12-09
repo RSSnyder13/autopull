@@ -40,7 +40,9 @@ Autopull gathers, counts, files, sends, and copies what AI Rob produced. Every j
 - **Only AI Rob changes the brain.** Nothing in the brain is written, edited, moved or deleted except with what an AI Rob job returned. That includes changes the founder asks for directly: give AI Rob the request as a "founder's change" job, with the founder's words, the current version of what they want changed, and the context it touches (`AI-ROB.md`), then write its version. There are three exceptions:
   - source data copied in as it came (`raw/`),
   - the log of what ran (`automations/runs/`),
-  - bookkeeping in `automations/settings.md` (where each document lives, what is scheduled and where, the published page's link).
+  - bookkeeping in `automations/settings.md` (where each document lives, what is scheduled and where, the published page's link),
+  - facts copied as they came, with no characterization: a new deal's people, company, emails, dates and links; `last_contact`; and timeline lines that record what happened and link to the file,
+  - gap reports in `feedback/ai-rob.md`, written as `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md` says.
 
 Before the first step, read `gtm/overrides.md` and `automations/settings.md` in the brain.
 

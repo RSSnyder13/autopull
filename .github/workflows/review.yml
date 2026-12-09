@@ -1,0 +1,51 @@
+# On every pull request, Claude checks the change against REVIEW.md:
+# Autopull never judges, and every AI Rob job gets its context.
+# Needs the repository secret ANTHROPIC_API_KEY.
+name: Review (Autopull never judges)
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: |
+            REPO: ${{ github.repository }}
+            PR NUMBER: ${{ github.event.pull_request.number }}
+            BASE: ${{ github.event.pull_request.base.sha }}
+
+            The PR branch is checked out in the current directory.
+            Review this pull request against REVIEW.md in the repository,
+            and only against it. Read REVIEW.md, AI-ROB.md, START.md and
+            TASKS.md first. See the change with `gh pr diff`.
+
+            Report exactly as REVIEW.md's "How to report" says: one
+            top-level comment with `gh pr comment`, and one inline comment
+            per problem with `mcp__github_inline_comment__create_inline_comment`
+            (with `confirmed: true`). Only post GitHub comments.
+
+            Last, write the single word PASS or FAIL (nothing else) to the
+            file review-result.txt: FAIL if anything breaks a rule under
+            "Fails the review", otherwise PASS.
+          claude_args: |
+            --allowedTools "Read,Glob,Grep,Write(review-result.txt),mcp__github_inline_comment__create_inline_comment,Bash(gh pr comment:*),Bash(gh pr diff:*),Bash(gh pr view:*)"
+
+      - name: Fail if the review found a problem
+        run: |
+          test -f review-result.txt || { echo "The review didn't finish."; exit 1; }
+          result="$(tr -d '[:space:]' < review-result.txt)"
+          echo "Review: $result"
+          test "$result" = PASS

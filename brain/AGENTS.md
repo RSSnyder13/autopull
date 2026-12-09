@@ -4,7 +4,7 @@ This is the founder's GTM brain: everything known about who buys, why, how deals
 
 ## Four rules
 
-1. **Only AI Rob changes this brain.** No agent (Claude, ChatGPT, Codex or any other) writes, edits, moves or deletes anything here on its own, even when the founder asks it to directly. Every change is made through an AI Rob job: ask AI Rob, then write exactly what it returned, under the line `> AI Rob: <the job>, YYYY-MM-DD`. When the founder asks for a change ("mark this deal paid", "drop this deal", "change the script"), give AI Rob the request and write its version. If AI Rob can't be loaded, change nothing. The only things written without AI Rob are source data copied in as it came (`raw/`), the log of what ran (`automations/runs/`), and bookkeeping in `automations/settings.md` (where each document lives, what is scheduled and where, the published page's link). The founder can still edit any file by hand.
+1. **Only AI Rob changes this brain.** No agent (Claude, ChatGPT, Codex or any other) writes, edits, moves or deletes anything here on its own, even when the founder asks it to directly. Every change is made through an AI Rob job: ask AI Rob, then write exactly what it returned, under the line `> AI Rob: <the job>, YYYY-MM-DD`. When the founder asks for a change ("mark this deal paid", "drop this deal", "change the script"), give AI Rob the request and write its version. If AI Rob can't be loaded, change nothing. The only things written without AI Rob are source data copied in as it came (`raw/`), the log of what ran (`automations/runs/`), bookkeeping in `automations/settings.md` (where each document lives, what is scheduled and where, the published page's link), facts copied as they came with no characterization (a new deal's people, company, emails, dates and links; `last_contact`; timeline lines that record what happened and link to a file), and gap reports in `feedback/ai-rob.md`. The founder can still edit any file by hand.
 2. **Never overwrite. Write a new version.** Add a dated entry, a new row, a new dated file, or a dated note on a CRM record. Old versions stay.
 3. **The newest version is the current one.**
 4. **Case study changes wait for the founder's yes.**
@@ -19,8 +19,8 @@ Also:
 
 | Document (default path) | What it holds | Written by |
 |---|---|---|
-| `company/company.md` | What we sell, to whom, and who sells | Setup, from the founder's own data |
-| `company/product.md` | What the product does, pricing, the moment a customer "hits X" | Setup, from the founder's own data |
+| `company/company.md` | What we sell, to whom, and who sells | AI Rob, in the setup audit |
+| `company/product.md` | What the product does, pricing, the moment a customer "hits X" | AI Rob, in the setup audit |
 | `company/tools.md` | Which tools are connected and where each kind of data lives | Setup, updated when a tool is added |
 | `gtm/case-study.md` | The repeatable case study. Current version on top, every past version below | Setup, then changes the founder approves |
 | `gtm/sales-process.md` | The founder's steps, each with the PULL stage it gets a buyer to, its script, materials and follow-up. Dated versions | Setup, then the weekly run |

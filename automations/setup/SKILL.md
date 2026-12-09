@@ -49,15 +49,16 @@ From every connected tool, without asking:
 * **Every past sales call** and its transcript.
 * **Every deal:** the emails with each buyer, meetings, CRM records, and how it ended (bought, didn't, went quiet).
 * **What the founder runs today:** call scripts, decks, playbooks, email templates and CRM stages, from their docs, their email and the CRM. Save each in `raw/imports/` as it came.
-* **The company and product:** what they sell, to whom, the price, who sells, and what a customer gets once it works. Take these from the website, docs, emails and calls. Fill in `company/company.md` and `company/product.md`, and write "not found" for anything you can't find.
+* **The company and product:** what they sell, to whom, the price, who sells, and what a customer gets once it works. Save the sources as they came (the website's pages, docs, pricing) in `raw/imports/`. Don't write `company/company.md` or `company/product.md` yourself: the audit does.
 
-Create a folder in `deals/` for each buyer, as `deals/README.md` describes.
+Don't decide who is a buyer yet. The audit says which conversations are deals; step 4 creates their folders.
 
 ## 4. The audit (AI Rob)
 
-Ask **AI Rob** for the sales audit. Give it everything from step 3: every call and deal, `company/company.md` and `company/product.md`, and what the founder runs today (`raw/imports/`). Nothing is written in the brain yet, so this is all it gets. Everything below is AI Rob's, copied from what it returned:
+Ask **AI Rob** for the sales audit. Give it everything from step 3: every call, every email thread and CRM record, and everything in `raw/imports/` (what the founder runs today, and the company's own pages). Nothing is written in the brain yet, so this is all it gets. Everything below is AI Rob's, copied from what it returned:
 
-* `pull` and `stage` on every `deal.md`, with the deciding evidence in its timeline.
+* `company/company.md` and `company/product.md`, with "not found" for anything the sources don't say.
+* Which conversations are deals. Create a folder in `deals/` for each, as `deals/README.md` describes, with `pull` and `stage` on every `deal.md` and the deciding evidence in its timeline.
 * `reports/audit-YYYY-MM-DD.md`: who has PULL and who doesn't, where deals die and why, what the founder's current process does that works and what doesn't, and what changes.
 * `gtm/case-study.md`: the ICP, the repeatable case study.
 * `gtm/sales-process.md`, in the template's shape: the steps (keeping the founder's own names and order where they work), the PULL stage each one gets a buyer to, and the script for each.

@@ -64,7 +64,7 @@ Add each change to `automations/changes.md` as AI Rob wrote it. Then, per `autom
 
 ## 7. The report
 
-Write `reports/weekly-YYYY-MM-DD.md` and email it as `${CLAUDE_PLUGIN_ROOT}/START.md` section 4 says: a short summary on top, then the full report pasted below it. When AI Rob changed the sales process, a script, a material or the coaching, paste the new version of what changed too.
+Write `reports/weekly-YYYY-MM-DD.md` and email it as `${CLAUDE_PLUGIN_ROOT}/START.md` section 4 says: AI Rob's summary of the week on top (ask for it with the weekly review job; don't write your own), then the full report pasted below it. When AI Rob changed the sales process, a script, a material or the coaching, paste the new version of what changed too.
 * The bottleneck, as AI Rob gave it, and the counts per step, this week and last.
 * What the week taught, in three lines.
 * The script versus how the founder sells: for each step, where the founder departs from the script, whether AI Rob thinks it matters, and what it changed (the script, the approach, or both), with the new script text or coaching pasted in.

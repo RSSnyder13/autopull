@@ -23,7 +23,7 @@ One entry per gap, in extreme detail. Someone who has never seen this founder sh
 - **What came back:** quote or summarize it. Attach the file if it's an asset.
 - **What was wrong or missing:** exactly what failed, and how we know.
 - **The situation:** the stage of the deal, what the buyer said and did, the founder's product and price band. No buyer names (see below).
-- **What would have helped:** the instruction, template or edge case AI Rob should have had, as specifically as we can say it.
+- **What would have helped:** what AI Rob itself said it was missing, or what the founder said. Don't invent doctrine.
 - **How often:** first time, or the number of times this has come up (count the entries in `feedback/ai-rob.md`).
 - **What we did instead:** what the founder got, so Rob can judge it.
 ```
