@@ -2,7 +2,7 @@
 // Builds one uploadable skill zip per automation, for apps that take a skill
 // as a zip instead of installing the whole plugin (ChatGPT Skills, Claude.ai
 // Skills). Each zip holds <automation>/SKILL.md and its own files, plus the
-// rest of the plugin (START.md, AI-ROB.md, TASKS.md, FEEDBACK.md, PAGE.md,
+// rest of the plugin (START.md, AI-ROB.md, TASKS.md, FEEDBACK.md, PAGE.md, EMAIL.md,
 // brain/, automations/) in
 // <automation>/sales-process/, which stands in for ${CLAUDE_PLUGIN_ROOT}.
 //
@@ -28,6 +28,7 @@ const pluginFiles = tracked.filter(
     f === 'TASKS.md' ||
     f === 'FEEDBACK.md' ||
     f === 'PAGE.md' ||
+    f === 'EMAIL.md' ||
     f.startsWith('brain/') ||
     f.startsWith('automations/')
 );

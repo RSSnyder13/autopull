@@ -51,7 +51,8 @@ Before the first step, read `gtm/overrides.md` and `automations/settings.md` in 
 Every message Sales Process sends the founder contains the files themselves. Never send only a path or a link to the repo. The founder should never have to open GitHub to read their prep, a draft or a review.
 
 - **Send it by email** to the address in "Messages go to" in `automations/settings.md`, from the founder's own account to the founder.
-- **Text files go in the body.** Paste each relevant file in full, each under its own heading: the call plan and script, the drafted email, the review's points, the buyer doc, the agreement. Write the body as plain email (or simple HTML), with no Markdown symbols.
+- **It looks the way `${CLAUDE_PLUGIN_ROOT}/EMAIL.md` says.** An HTML email from its template: a short "In this email" list on top, one card per item with what needs the founder first, drafts in their own box, and the full documents below. Never a wall of text, never Markdown symbols.
+- **Text files go in the body.** Paste each relevant file in full, with its formatting kept (headings, lists, paragraphs), under the "full documents" part: the call plan and script, the drafted email, the review, the buyer doc, the agreement.
 - **HTML files go as attachments.** Attach a deck (`deck.html`) and any other `.html` file so it opens with one tap.
 - **Drafted emails to buyers** are pasted in full too. They also sit in the founder's email drafts, in the buyer's thread, ready to send.
 - **A push notification, if any, is one line** saying what's in the inbox ("Your prep for the 13:30 call with Woody is in your inbox").
