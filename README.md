@@ -96,7 +96,7 @@ Or edit `automations/settings.md` in your brain. For bigger changes, fork this r
 
 ## Your data
 
-Your GTM brain stays where you keep it. AI Rob sees what each job needs, and nothing else. Skillfully, which serves AI Rob, records how AI Rob gets used, with names taken out, so I can make it better.
+Your GTM brain stays where you keep it. AI Rob sees what each job needs. Skillfully, which serves AI Rob, records how AI Rob gets used, with names taken out, so I can make it better.
 
 ## Coming next
 
