@@ -8,7 +8,7 @@ version: 0.3.0
 
 > `${CLAUDE_PLUGIN_ROOT}` is the Autopull folder, two levels up from this `SKILL.md`. If the variable isn't set (Codex, ChatGPT, Claude.ai), use that folder.
 
-Every week the sales process gets a little better, and the founder is told what changed and why. Paths below are in the founder's GTM brain; its `AGENTS.md` has the map and the rules. Every step marked **AI Rob** is a job run through Skillfully, as `${CLAUDE_PLUGIN_ROOT}/AI-ROB.md` says. This run makes AI Rob's "weekly review" job (steps 2 to 5) and, when the materials change, its "step materials" job.
+Every week the sales process gets a little better, and the founder is told what changed and why. Paths below are in the founder's GTM brain; its `AGENTS.md` has the map and the rules. Every step marked **AI Rob** is a job run through Skillfully, as `${CLAUDE_PLUGIN_ROOT}/AI-ROB.md` says, with the brain's context for the sales process as a whole ("Give AI Rob the context" in that file) and what step 1 gathers. This run makes AI Rob's "weekly review" job (steps 2 to 5) and, when the materials change, its "step materials" job.
 
 ## Before anything
 

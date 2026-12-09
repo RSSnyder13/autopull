@@ -23,7 +23,7 @@ If any are missing, tell the founder in one line that Autopull has to be set up 
 
 **Catch up after a new case study.** Compare two dates: the case study's current version and the newest version of the sales process. If the case study is newer, a new case study was approved and nothing built on it has changed yet. Before doing what they asked:
 
-1. Ask **AI Rob** for the case study catch-up. Give it the new and the previous case study, the sales process, the materials (`gtm/materials/`), the coaching, and the open deals. It returns what changes and what we expect to see, plus the open deals whose next step changes because of who the case study now targets.
+1. Ask **AI Rob** for the case study catch-up. Give it the new and the previous case study, the materials (`gtm/materials/`), the coaching, and each open deal's whole file, on top of the context for the sales process as a whole (`${CLAUDE_PLUGIN_ROOT}/AI-ROB.md`, "Give AI Rob the context"). It returns what changes and what we expect to see, plus the open deals whose next step changes because of who the case study now targets.
 2. Write what it returned as new versions: the sales process, the materials, the coaching, and a dated note on each deal it named. Follow "In the loop or not" in `automations/settings.md`: apply and tell, or ask first. Log each change in `automations/changes.md`.
 3. Rebuild the sales process page as `${CLAUDE_PLUGIN_ROOT}/PAGE.md` says.
 4. Send the founder what changed, as section 4 says, with each new version pasted in.
@@ -37,7 +37,7 @@ The `setup` automation skips this whole check, because it's what sets Autopull u
 Autopull gathers, counts, files, sends, and copies what AI Rob produced. Every judgment comes from AI Rob, as `${CLAUDE_PLUGIN_ROOT}/AI-ROB.md` says, with no exceptions and no fallback.
 
 - **What counts as judgment:** who has PULL; the case study and ICP; which step of the sales process a call or deal is at; what to say or show a buyer; what to do about a deal; what a call did well or badly; coaching; what to change in the sales process; whether a change worked. If you're unsure whether something is judgment, treat it as judgment.
-- **Only AI Rob changes the brain.** Nothing in the brain is written, edited, moved or deleted except with what an AI Rob job returned. That includes changes the founder asks for directly: give AI Rob the request as a "founder's change" job, then write its version. There are three exceptions:
+- **Only AI Rob changes the brain.** Nothing in the brain is written, edited, moved or deleted except with what an AI Rob job returned. That includes changes the founder asks for directly: give AI Rob the request as a "founder's change" job, with the founder's words, the current version of what they want changed, and the context it touches (`AI-ROB.md`), then write its version. There are three exceptions:
   - source data copied in as it came (`raw/`),
   - the log of what ran (`automations/runs/`),
   - bookkeeping in `automations/settings.md` (where each document lives, what is scheduled and where, the published page's link).

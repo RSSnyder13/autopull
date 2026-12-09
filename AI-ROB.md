@@ -26,10 +26,42 @@ Every step marked **AI Rob** in an automation names a job from the table below. 
 
 1. **Find AI Rob's procedure for it.** Use AI Rob's `SKILL.md` and route the job the way that file says. Read the procedure file, and any file it says to load, with `read_skill_file`. Read only paths that are in the manifest. Read them again for every job, even if you read them earlier in this run, because answers drift when they come from memory.
 2. **Tell it who's asking.** Say: this is Autopull asking for this job. Answer from the evidence given. Don't ask the founder questions; list any questions in the answer instead. Autopull covers the sales process from the first meeting on: no goals, revenue targets or pipeline. Don't run AI Rob's onboarding, setup, checklist, GTM agent, homepage or factory, because Autopull replaces them for this founder. No PS.
-3. **Give it the evidence.** Give it what the step lists, plus the brain's `gtm/overrides.md`.
-4. **Do the job exactly as AI Rob's procedure says.** What it produces is the answer.
+3. **Give it what the brain already knows.** Read it first and hand it over, as "Give AI Rob the context" below says. AI Rob knows Rob's method; only the brain knows this founder. A job run without the founder's history comes back generic.
+4. **Do the job exactly as AI Rob's procedure says.** What it produces is the answer. Where AI Rob's procedure says to read the founder's own files (their case study, sales process, sales log, overrides, deals), those files are this brain's, wherever "Where the brain lives" says they are.
+
+## Give AI Rob the context
+
+Before every job, read from the brain what the job needs, and give it to AI Rob with the job. Read each document where `automations/settings.md` says it lives (a folder, Notion, Drive, the CRM). If a document is missing or a tool isn't connected, tell AI Rob that ("not set up yet", "CRM not connected"). Never skip it without saying so.
+
+The step in the automation names anything extra its job needs. On top of that:
+
+- **Every job gets the founder's standing context:**
+  - `company/company.md` and `company/product.md`,
+  - the current case study (`gtm/case-study.md`, newest version, and whether the founder has approved it),
+  - the current sales process (`gtm/sales-process.md`, newest version),
+  - `gtm/overrides.md`.
+- **A job about one deal also gets the deal's whole file:**
+  - `deal.md` (fields, "Now" and the full timeline),
+  - the plan from every earlier prep,
+  - every earlier review,
+  - every draft with its outcome line,
+  - what the founder actually sent (`raw/sent/<deal>/`),
+  - the email thread with the buyer,
+  - the CRM record if there is one,
+  - `raw/evidence/` for this buyer.
+- **A job that writes to a buyer also gets** `gtm/writing.md` (how this founder writes) and the matching template in `gtm/materials/<step>/`.
+- **A job about a seller's call also gets** that seller's section of `gtm/coaching.md`, so AI Rob can see whether the seller did what they were last coached to do.
+- **A job about the sales process as a whole also gets:**
+  - `gtm/learnings.md` (every past week),
+  - `gtm/sales.md`,
+  - `automations/changes.md`,
+  - the latest report in `reports/`.
+
+Give AI Rob what's there, not a summary of it. If it's too much for one job, give the newest material in full and the oldest as the dated headings and the lines that decide something (a PULL grade, a next step, an outcome).
 
 ## The jobs
+
+Each job below gets the context above that fits it: "one deal" for every job about a deal or call, "writes to a buyer" for every draft, "a seller's call" for plans and reviews, and "the sales process as a whole" for the audit, step materials, the weekly review and the case study catch-up.
 
 | Job | What Autopull asks for | Used in |
 |---|---|---|

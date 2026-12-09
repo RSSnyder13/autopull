@@ -55,7 +55,7 @@ Create a folder in `deals/` for each buyer, as `deals/README.md` describes.
 
 ## 4. The audit (AI Rob)
 
-Ask **AI Rob** for the sales audit, giving it everything from step 3. Everything below is AI Rob's, copied from what it returned:
+Ask **AI Rob** for the sales audit. Give it everything from step 3: every call and deal, `company/company.md` and `company/product.md`, and what the founder runs today (`raw/imports/`). Nothing is written in the brain yet, so this is all it gets. Everything below is AI Rob's, copied from what it returned:
 
 * `pull` and `stage` on every `deal.md`, with the deciding evidence in its timeline.
 * `reports/audit-YYYY-MM-DD.md`: who has PULL and who doesn't, where deals die and why, what the founder's current process does that works and what doesn't, and what changes.
@@ -67,7 +67,7 @@ Keep AI Rob's questions for the founder. They go in step 7.
 
 ## 5. The materials for every step (AI Rob)
 
-For every step in `gtm/sales-process.md`, ask **AI Rob** for the step materials: what that step uses, built on the case study: the deck (`deck.html`, one self-contained HTML file), the follow-up email, and for the step where the deal closes, the agreement. Save them in `gtm/materials/<step>/`. "Prep a call" starts from these and fits them to each buyer.
+For every step in `gtm/sales-process.md`, ask **AI Rob** for the step materials. Give it the audit, the step's section of the sales process, `company/product.md`, and the founder's old deck and templates from `raw/imports/` if there are any. It makes what that step uses, built on the case study: the deck (`deck.html`, one self-contained HTML file), the follow-up email, and for the step where the deal closes, the agreement. Save them in `gtm/materials/<step>/`. "Prep a call" starts from these and fits them to each buyer.
 
 If AI Rob has no job for one, leave it out, say so in step 7, and follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
 
