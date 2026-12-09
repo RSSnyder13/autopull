@@ -1,20 +1,20 @@
 ---
 name: setup
-description: The setup automation, and the way into Autopull. With almost no questions, it pulls the founder's past sales calls (Fathom, Granola or any call recorder), email, calendar, CRM and docs, has AI Rob audit them, and has AI Rob write the founder's ICP (case study), sales process, scripts and materials for every step. It shows it all on one page, schedules the daily and weekly automations, and only then asks the founder what's different. Use for "get started", "set me up", "set up Autopull", "set up my sales process", "audit my sales", and whenever another automation finds Autopull isn't set up.
-version: 0.2.0
+description: The setup automation, and the way into Autopull. With almost no questions, it pulls the founder's past sales calls (Fathom, Granola or any call recorder), email, calendar, CRM and docs, has AI Rob (through Skillfully) audit them, and has AI Rob write the founder's ICP (case study), sales process, scripts and materials for every step. It shows it all on one page, schedules the daily and weekly automations, and only then asks the founder what's different. Use for "get started", "set me up", "set up Autopull", "set up my sales process", "audit my sales", and whenever another automation finds Autopull isn't set up.
+version: 0.3.0
 ---
 
 # Setup
 
 > `${CLAUDE_PLUGIN_ROOT}` is the Autopull folder, two levels up from this `SKILL.md`. If the variable isn't set (Codex, ChatGPT, Claude.ai), use that folder.
 
-Builds the founder's whole PULL sales process from their own data, with almost no questions. Pull everything first, have AI Rob generate everything, then show the founder and let them correct it. Paths below are in the founder's GTM brain unless they start with `${CLAUDE_PLUGIN_ROOT}`. Every step marked **AI Rob** follows section 3 of `${CLAUDE_PLUGIN_ROOT}/START.md`.
+Builds the founder's whole PULL sales process from their own data, with almost no questions. Pull everything first, have AI Rob generate everything, then show the founder and let them correct it. Paths below are in the founder's GTM brain unless they start with `${CLAUDE_PLUGIN_ROOT}`. Every step marked **AI Rob** is a job run through Skillfully, as `${CLAUDE_PLUGIN_ROOT}/AI-ROB.md` says.
 
 **Don't ask the founder anything until step 7.** No goals, revenue, ARR, targets or pipeline questions, ever: Autopull doesn't use them. The one exception is in step 1: if no call recorder and no email are connected, there's nothing to build from, so ask for that and nothing else.
 
 ## Before anything
 
-Run check 1 in `${CLAUDE_PLUGIN_ROOT}/START.md`: AI Rob is set up. If it isn't, send the founder to https://airobsnyder.com/ and stop. Skip check 2: this automation is what sets Autopull up.
+Run check 1 in `${CLAUDE_PLUGIN_ROOT}/START.md`: AI Rob is reachable through Skillfully. If it isn't, send the founder the message `AI-ROB.md` gives and stop. Skip check 2: this automation is what sets Autopull up.
 
 If Autopull is already set up (check 2 in `START.md` passes), say so, show the sales process page, then run only what's missing.
 
@@ -49,15 +49,16 @@ From every connected tool, without asking:
 * **Every past sales call** and its transcript.
 * **Every deal:** the emails with each buyer, meetings, CRM records, and how it ended (bought, didn't, went quiet).
 * **What the founder runs today:** call scripts, decks, playbooks, email templates and CRM stages, from their docs, their email and the CRM. Save each in `raw/imports/` as it came.
-* **The company and product:** what they sell, to whom, the price, who sells, and what a customer gets once it works. Take these from the website, docs, emails and calls. Fill in `company/company.md` and `company/product.md`, and write "not found" for anything you can't find.
+* **The company and product:** what they sell, to whom, the price, who sells, and what a customer gets once it works. Save the sources as they came (the website's pages, docs, pricing) in `raw/imports/`. Don't write `company/company.md` or `company/product.md` yourself: the audit does.
 
-Create a folder in `deals/` for each buyer, as `deals/README.md` describes.
+Don't decide who is a buyer yet. The audit says which conversations are deals; step 4 creates their folders.
 
 ## 4. The audit (AI Rob)
 
-Ask **AI Rob** to run the sales audit on everything from step 3, as section 3 of `START.md` says. Everything below is AI Rob's, copied from what it returned:
+Ask **AI Rob** for the sales audit. Give it everything from step 3: every call, every email thread and CRM record, and everything in `raw/imports/` (what the founder runs today, and the company's own pages). Nothing is written in the brain yet, so this is all it gets. Everything below is AI Rob's, copied from what it returned:
 
-* `pull` and `stage` on every `deal.md`, with the deciding evidence in its timeline.
+* `company/company.md` and `company/product.md`, with "not found" for anything the sources don't say.
+* Which conversations are deals. Create a folder in `deals/` for each, as `deals/README.md` describes, with `pull` and `stage` on every `deal.md` and the deciding evidence in its timeline.
 * `reports/audit-YYYY-MM-DD.md`: who has PULL and who doesn't, where deals die and why, what the founder's current process does that works and what doesn't, and what changes.
 * `gtm/case-study.md`: the ICP, the repeatable case study.
 * `gtm/sales-process.md`, in the template's shape: the steps (keeping the founder's own names and order where they work), the PULL stage each one gets a buyer to, and the script for each.
@@ -67,7 +68,7 @@ Keep AI Rob's questions for the founder. They go in step 7.
 
 ## 5. The materials for every step (AI Rob)
 
-For every step in `gtm/sales-process.md`, ask **AI Rob** for the materials that step uses, built on the case study: the deck (`deck.html`, one self-contained HTML file), the follow-up email, and for the step where the deal closes, the agreement. Save them in `gtm/materials/<step>/`. Call prep starts from these and fits them to each buyer.
+For every step in `gtm/sales-process.md`, ask **AI Rob** for the step materials. Give it the audit, the step's section of the sales process, `company/product.md`, and the founder's old deck and templates from `raw/imports/` if there are any. It makes what that step uses, built on the case study: the deck (`deck.html`, one self-contained HTML file), the follow-up email, and for the step where the deal closes, the agreement. Save them in `gtm/materials/<step>/`. "Prep a call" starts from these and fits them to each buyer.
 
 If AI Rob has no job for one, leave it out, say so in step 7, and follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
 
@@ -77,11 +78,13 @@ Fill in `automations/settings.md` with its defaults, without asking. Take the se
 
 | Run | When (default) | What it runs |
 |---|---|---|
-| Morning | Weekdays, 7:30 | `deal-check`, then `call-prep`. One message with everything for the day. |
-| During the day | Every hour, 9:00 to 18:00 on weekdays | `call-review` for calls that ended, `deal-check` for buyer emails that need a reply, `call-prep` for calls booked today with no prep yet, and a reminder for calls in the next hour. |
-| Weekly | Friday, 15:00 | `weekly-review` |
+| Morning | Weekdays, 7:30 | `morning`: every deal checked, every call today prepped, one email with all of it. |
+| Hourly | Every hour, 9:00 to 18:00 on weekdays | `hourly`: calls that ended reviewed, buyer emails answered, deals that changed checked, new calls prepped, a reminder before each call. |
+| Weekly | Friday, 15:00 | `weekly` |
 
-* Use the agent's own scheduler if it has one. Otherwise use cron with the agent's command line, for example: `30 7 * * 1-5 cd <brain> && claude -p "Run the Autopull morning run: deal-check, then call-prep." --permission-mode acceptEdits`.
+* Use the agent's own scheduler if it has one. Otherwise use cron with the agent's command line, for example: `30 7 * * 1-5 cd <brain> && claude -p "Run the Autopull morning run." --permission-mode acceptEdits`.
+* Every scheduled run needs the Skillfully connector, so schedule it somewhere the connector is available. If a run ends up somewhere without it, it stops and tells the founder (`AI-ROB.md`).
+* If Autopull was scheduled before with the old runs (`deal-check`, `call-prep`, `call-review`, `weekly-review`), replace those scheduled tasks with these three.
 * Write what was scheduled, and where, in `automations/settings.md`.
 
 ## 7. Show it, then ask
@@ -92,4 +95,4 @@ Fill in the sales process page and show it, as `${CLAUDE_PLUGIN_ROOT}/PAGE.md` s
 * What happens next: when the first morning message arrives, and that after each call a review and a drafted next step arrive by themselves. The settings it chose, and that they can change any of them by saying so.
 * The questions: AI Rob's questions from step 4, then "What's different from how you see it?" The case study waits for their yes, as the brain's rules say.
 
-When the founder corrects something, give **AI Rob** the correction and write its new version. Never make the change yourself. If the founder says "that's not how I want to do it", add a dated entry to `gtm/overrides.md` first.
+When the founder corrects something, give **AI Rob** the correction as a "founder's change" job and write its new version. Never make the change yourself. If the founder says "that's not how I want to do it", add a dated entry to `gtm/overrides.md` first.

@@ -10,7 +10,7 @@ deals/sarah-acme/
 ├── reviews/
 │   └── 2026-11-17-1430/      review.md and the drafted next step (follow-up.md, ...). Never edited
 └── drafts/
-    └── 2026-11-24-follow-up.md   moves deal-check drafted for a deal that went quiet
+    └── 2026-11-24-follow-up.md   moves the morning or hourly run drafted for a deal that went quiet
 ```
 
 ## deal.md

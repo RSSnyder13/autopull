@@ -1,67 +1,59 @@
 # Before anything
 
-Every automation runs these two checks first, in this order. Do not skip one because the founder asked for something specific: if a check fails, that check is the next step.
+Every automation runs these checks first, in this order. Don't skip one because the founder asked for something specific: if a check fails, fixing it is the next step.
 
-## 1. AI Rob is set up
+## 1. AI Rob is reachable
 
-AI Rob is the judgment layer. Nothing in Autopull runs without it.
-
-Check, in order:
-1. An `ai-rob` skill is installed. Load it.
-2. If not, a Skillfully connector is available with a skill named exactly `ai-rob`. Load it from there.
-
-If neither works, stop here. Do no gathering, filing or setup. Tell the founder, in one short message:
-
-> Autopull needs AI Rob to run. Set it up at https://airobsnyder.com/, then ask me again.
-
-Then end. When they come back, run this check again before anything else.
+AI Rob makes every judgment, and it runs through Skillfully. Reach it as `${CLAUDE_PLUGIN_ROOT}/AI-ROB.md` says ("Reach AI Rob"). If it can't be reached, stop before you gather, file or set up anything. Send the founder the message that file gives, then end. When they come back, run this check again before anything else.
 
 ## 2. Autopull is set up
 
-First find the brain. The brain is the founder's documents, wherever they live: a folder or repo, Notion, Google Drive, their CRM, or a mix. Its `automations/settings.md` says where each document lives ("Where the brain lives"). Find that settings document in this order: the location named in the request or the scheduled task; the location recorded in the working folder's `CLAUDE.md` or the agent's memory; the working folder, or the folder inside it, whose `AGENTS.md` has the GTM brain's "Where things are" table.
+First find the brain. The brain is the founder's documents, wherever they live: a folder or repo, Notion, Google Drive, their CRM, or a mix. Its `automations/settings.md` says where each document lives ("Where the brain lives"). Look for that settings document in this order:
+1. the location named in the request or the scheduled task,
+2. the location recorded in the working folder's `CLAUDE.md` or `AGENTS.md`, or in the agent's memory,
+3. the working folder, or the folder inside it, whose `AGENTS.md` has the GTM brain's "Where things are" table.
 
 Read and write every document where the settings say it lives. The paths in the automations are the default layout, for a brain that's a folder.
 
 Autopull is set up when all of these exist in the brain:
-- `automations/settings.md`.
-- A written case study and a written sales process (more than the template's "Empty until then" text).
+- `automations/settings.md`,
+- a written case study and a written sales process (more than the template's "Empty until then" text).
 
 If any are missing, tell the founder in one line that Autopull has to be set up first, then run the `setup` automation. When setup is done, carry on with what they asked for.
 
-Then check that everything built on the case study is caught up with it. Compare two dates: the case study's current version, and the newest version of the sales process. If the case study is newer, a new case study was approved after the sales process was last built, and nothing that depends on it has changed yet. Before what they asked, catch it up:
+**Catch up after a new case study.** Compare two dates: the case study's current version and the newest version of the sales process. If the case study is newer, a new case study was approved and nothing built on it has changed yet. Before doing what they asked:
 
-1. Ask **AI Rob** to update everything that depends on the new case study. Give it the new and the previous case study, the sales process, the materials (`gtm/materials/`), the coaching, the open deals, and `gtm/overrides.md`. It returns what changes and what we expect to see, and the open deals whose next step changes because of who the case study now targets.
+1. Ask **AI Rob** for the case study catch-up. Give it the new and the previous case study, the materials (`gtm/materials/`), the coaching, and each open deal's whole file, on top of the context for the sales process as a whole (`${CLAUDE_PLUGIN_ROOT}/AI-ROB.md`, "Give AI Rob the context"). It returns what changes and what we expect to see, plus the open deals whose next step changes because of who the case study now targets.
 2. Write what it returned as new versions: the sales process, the materials, the coaching, and a dated note on each deal it named. Follow "In the loop or not" in `automations/settings.md`: apply and tell, or ask first. Log each change in `automations/changes.md`.
 3. Rebuild the sales process page as `${CLAUDE_PLUGIN_ROOT}/PAGE.md` says.
-4. Send the founder what changed, as section 5 says, with each new version pasted in.
+4. Send the founder what changed, as section 4 says, with each new version pasted in.
 
-Do this once. If `automations/changes.md` already has a catch-up for this case study version, or another run is doing it now, skip it. If AI Rob can't do it, leave everything as it was, tell the founder in one line, and follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
+Do this once. Skip it if `automations/changes.md` already has a catch-up for this case study version, or if another run is doing it now.
 
-The only thing that skips this check is the `setup` automation itself.
+The `setup` automation skips this whole check, because it's what sets Autopull up.
 
-## 3. Every judgment comes from AI Rob
+## 3. Autopull never judges
 
-Autopull gathers, counts, files, drafts what AI Rob wrote, and sends. It never judges. Every judgment comes from AI Rob, asked for by job name, with no exceptions and no fallback.
+Autopull gathers, counts, files, sends, and copies what AI Rob produced. Every judgment comes from AI Rob, as `${CLAUDE_PLUGIN_ROOT}/AI-ROB.md` says, with no exceptions and no fallback.
 
-- **What counts as judgment:** who has PULL, the case study and ICP, which step of the sales process a call or deal is at, what to say or show a buyer, what to do about a deal, what a call did well or badly, coaching, what to change in the sales process, and whether a change worked. If you're unsure, it's judgment.
-- **Ask for a job, not a setup.** Loading AI Rob is not a request to it. Don't run AI Rob's own onboarding, setup, GTM agent, homepage or goal: Autopull replaces them. Every time you ask AI Rob for a job, tell it: this is Autopull asking; answer from the evidence given; don't ask the founder questions, list them in your answer instead; Autopull covers the sales process from the first meeting on, with no goals, revenue targets or pipeline.
-- **Only AI Rob changes the brain.** Nothing is written, edited, moved or deleted in the brain except as part of an AI Rob job, with what AI Rob returned. That includes changes the founder asks for directly: give AI Rob the request, then write its version. The only exceptions are source data copied in as it came (`raw/`), the log of what ran (`automations/runs/`), and bookkeeping in `automations/settings.md` (where each document lives, what is scheduled and where, the published page's link).
-- **Ask AI Rob, then copy.** Every file, field and message that holds a judgment is copied from what AI Rob returned. Never fill one in, shorten it into something new, or soften it yourself. Each file written from AI Rob's answer starts with the line `> AI Rob: <the job>, YYYY-MM-DD`.
-- **If AI Rob can't be loaded at any point in a run,** stop the run there and change nothing more in the brain. Tell the founder what didn't get done and that AI Rob needs to be set up at https://airobsnyder.com/.
-- **If AI Rob has no job for it, or doesn't answer it,** don't do it yourself. Leave it undone, tell the founder in one line, and follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
+- **What counts as judgment:** who has PULL; the case study and ICP; which step of the sales process a call or deal is at; what to say or show a buyer; what to do about a deal; what a call did well or badly; coaching; what to change in the sales process; whether a change worked. If you're unsure whether something is judgment, treat it as judgment.
+- **Only AI Rob changes the brain.** Nothing in the brain is written, edited, moved or deleted except with what an AI Rob job returned. That includes changes the founder asks for directly: give AI Rob the request as a "founder's change" job, with the founder's words, the current version of what they want changed, and the context it touches (`AI-ROB.md`), then write its version. There are three exceptions:
+  - source data copied in as it came (`raw/`),
+  - the log of what ran (`automations/runs/`),
+  - bookkeeping in `automations/settings.md` (where each document lives, what is scheduled and where, the published page's link),
+  - facts copied as they came, with no characterization: a new deal's people, company, emails, dates and links; `last_contact`; and timeline lines that record what happened and link to the file,
+  - gap reports in `feedback/ai-rob.md`, written as `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md` says.
 
-## 4. Then do what they asked
+Before the first step, read `gtm/overrides.md` and `automations/settings.md` in the brain.
 
-Read `gtm/overrides.md` and `automations/settings.md` in the brain before the first step.
+## 4. Messages to the founder carry the files
 
-## 5. Messages to the founder carry the files
-
-Every message Autopull sends the founder holds the files themselves. Never send only a path or a link to the repo: the founder should never have to open GitHub to read their prep, a draft or a review.
+Every message Autopull sends the founder contains the files themselves. Never send only a path or a link to the repo. The founder should never have to open GitHub to read their prep, a draft or a review.
 
 - **Send it by email** to the address in "Messages go to" in `automations/settings.md`, from the founder's own account to the founder.
-- **Text files go in the body.** Paste each relevant file in full (the call plan and script, the drafted email, the review's points, the buyer doc, the agreement), each under its own heading. Write the body as plain email (or simple HTML): no Markdown symbols.
+- **Text files go in the body.** Paste each relevant file in full, each under its own heading: the call plan and script, the drafted email, the review's points, the buyer doc, the agreement. Write the body as plain email (or simple HTML), with no Markdown symbols.
 - **HTML files go as attachments.** Attach a deck (`deck.html`) and any other `.html` file so it opens with one tap.
-- **Drafted emails to buyers** are pasted in full too, and also sit in the founder's email drafts in the buyer's thread, ready to send.
+- **Drafted emails to buyers** are pasted in full too. They also sit in the founder's email drafts, in the buyer's thread, ready to send.
 - **A push notification, if any, is one line** saying what's in the inbox ("Your prep for the 13:30 call with Woody is in your inbox").
-- The path where each file is saved goes at the bottom, as a footnote, never instead of the file.
-- If email isn't connected, paste the files into the app's message instead.
+- **Paths go at the bottom.** The path where each file is saved goes in a footnote, never in place of the file.
+- **If email isn't connected,** paste the files into the app's message instead.

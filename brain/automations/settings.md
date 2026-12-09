@@ -18,11 +18,11 @@ Setup fills this in from what the founder already uses. "This folder" means the 
 
 ## Schedule
 
-- **Morning run (deal-check, then call-prep):** weekdays 7:30
-- **During the day (call-review, replies to buyer emails, same-day call-prep, reminders):** every hour, 9:00 to 18:00, weekdays
+- **Morning run (`morning`: every deal checked, today's calls prepped, one email):** weekdays 7:30
+- **Hourly run (`hourly`: call reviews, replies to buyer emails, deals that changed, same-day prep, reminders):** every hour, 9:00 to 18:00, weekdays
 - **Reminder before each call:** within the hour before
-- **Weekly review:** Friday 15:00
-- **Scheduled in:** [the agent's scheduler / cron on <machine>] · [task names or ids]
+- **Weekly run (`weekly`):** Friday 15:00
+- **Scheduled in (somewhere the Skillfully connector is available):** [the agent's scheduler / cron on <machine>] · [task names or ids]
 
 ## Drafts
 
@@ -36,6 +36,9 @@ Setup fills this in from what the founder already uses. "This folder" means the 
 - **Case study:** always waits for my yes
 
 ## Feedback to AI Rob
+
+Sent through Skillfully, to Rob.
+
 
 - **Send feedback on AI Rob's gaps:** send automatically, with buyer names taken out
 - **Include our company and product in it:** no
