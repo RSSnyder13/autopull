@@ -1,6 +1,6 @@
 # The sales process page
 
-The sales process page shows the founder everything Autopull runs for them on one page: their ICP, the steps of their sales process, their deals, what Autopull does for them, and how it's improving. It links to the documents in the brain and opens each one inside the page. It never summarizes them. The template is `${CLAUDE_PLUGIN_ROOT}/brain/sales-process.html`.
+The sales process page shows the founder everything Sales Process runs for them on one page: their ICP, the steps of their sales process, their deals, what Sales Process does for them, and how it's improving. It links to the documents in the brain and opens each one inside the page. It never summarizes them. The template is `${CLAUDE_PLUGIN_ROOT}/brain/sales-process.html`.
 
 ## When
 
@@ -17,7 +17,7 @@ Keep the template's layout, sections, styles and script. Each section is links t
 | 1. Your ICP | The case study (`gtm/case-study.md`), with its date, and "waiting for your yes" if it hasn't been approved. Also the setup audit in `reports/`. |
 | 2. The steps of your sales process | The sales process (`gtm/sales-process.md`). Then one card per step, in order: the step's name, linked to its section of the sales process (`gtm/sales-process.md#<heading-slug>`), and links to its deck, follow-up and agreement in `gtm/materials/<step>/`. |
 | 3. Your deals | One row per deal that isn't won or lost (or excluded in the settings): its name, linked to the deal (`deal.md` or its CRM record), then its step, PULL and next step copied from its fields. Deals with PULL first. |
-| 4. What Autopull does for you | The settings (`automations/settings.md`), and when each run happens, copied from it. |
+| 4. What Sales Process does for you | The settings (`automations/settings.md`), and when each run happens, copied from it. |
 | 5. How it's improving | The latest weekly report in `reports/`, the changes (`automations/changes.md`) and the learnings (`gtm/learnings.md`). |
 
 **Links.** A document in the brain's folder is linked by its path relative to the brain (`gtm/case-study.md`, never a GitHub or file URL). The page's script opens a `.md` file formatted inside the page and an `.html` file (a deck) as a preview, so the founder never leaves the page. A document that lives elsewhere (Notion, Google Drive, the CRM) is linked by its web address and opens there.

@@ -1,6 +1,6 @@
 # AI Rob
 
-AI Rob makes every judgment in Autopull. It lives on Skillfully, so every founder gets Rob's latest version in whatever app runs Autopull: Claude, Claude Code, the Claude desktop app, ChatGPT, Codex, or any other agent that can use an MCP connector. Autopull never does AI Rob's work itself.
+AI Rob makes every judgment in Sales Process. It lives on Skillfully, so every founder gets Rob's latest version in whatever app runs Sales Process: Claude, Claude Code, the Claude desktop app, ChatGPT, Codex, or any other agent that can use an MCP connector. Sales Process never does AI Rob's work itself.
 
 ## Reach AI Rob
 
@@ -18,14 +18,14 @@ Use nothing else as AI Rob:
 
 Only what Skillfully returns during this run counts.
 
-**If AI Rob can't be reached,** stop. That covers four cases: there's no Skillfully connector, it isn't signed in, `ai-rob` isn't in the list, or access has expired. Change nothing in the brain. Send the founder one message: "Autopull needs AI Rob, which runs through Skillfully. Set it up at https://airobsnyder.com/, then ask me again." If Skillfully returned a `dashboard_url`, add it. Don't suggest an upgrade or start a checkout.
+**If AI Rob can't be reached,** stop. That covers four cases: there's no Skillfully connector, it isn't signed in, `ai-rob` isn't in the list, or access has expired. Change nothing in the brain. Send the founder one message: "Sales Process needs AI Rob, which runs through Skillfully. Set it up at https://airobsnyder.com/, then ask me again." If Skillfully returned a `dashboard_url`, add it. Don't suggest an upgrade or start a checkout.
 
 ## Run a job
 
 Every step marked **AI Rob** in an automation names a job from the table below. For each job:
 
 1. **Find AI Rob's procedure for it.** Use AI Rob's `SKILL.md` and route the job the way that file says. Read the procedure file, and any file it says to load, with `read_skill_file`. Read only paths that are in the manifest. Read them again for every job, even if you read them earlier in this run, because answers drift when they come from memory.
-2. **Tell it who's asking.** Say: this is Autopull asking for this job. Answer from the evidence given. Don't ask the founder questions; list any questions in the answer instead. Autopull covers the sales process from the first meeting on: no goals, revenue targets or pipeline. Don't run AI Rob's onboarding, setup, checklist, GTM agent, homepage or factory, because Autopull replaces them for this founder. No PS.
+2. **Tell it who's asking.** Say: this is the Sales Process plugin asking for this job. Answer from the evidence given. Don't ask the founder questions; list any questions in the answer instead. Sales Process covers the sales process from the first meeting on: no goals, revenue targets or pipeline. Don't run AI Rob's onboarding, setup, checklist, GTM agent, homepage or factory, because Sales Process replaces them for this founder. No PS.
 3. **Give it what the brain already knows.** Read it first and hand it over, as "Give AI Rob the context" below says. AI Rob knows Rob's method; only the brain knows this founder. A job run without the founder's history comes back generic.
 4. **Do the job exactly as AI Rob's procedure says.** What it produces is the answer. Where AI Rob's procedure says to read the founder's own files (their case study, sales process, sales log, overrides, deals), those files are this brain's, wherever "Where the brain lives" says they are.
 
@@ -63,7 +63,7 @@ Give AI Rob what's there, never a summary or your pick of it. If it's too much f
 
 Each job below gets the context above that fits it: "one deal" for every job about a deal or call, "writes to a buyer" for every draft, "a seller's call" for plans and reviews, and "the sales process as a whole" for the audit, step materials, the weekly review and the case study catch-up.
 
-| Job | What Autopull asks for | Used in |
+| Job | What Sales Process asks for | Used in |
 |---|---|---|
 | Sales audit | Who has PULL, where deals die, the case study, the sales process and scripts, the first coaching | setup |
 | Step materials | For one step of the sales process: the deck, the follow-up email, and the agreement where the deal closes | setup, weekly |
@@ -83,7 +83,7 @@ Each job below gets the context above that fits it: "one deal" for every job abo
 
 If AI Rob's router has no procedure for a job, do what its own rule for that case says. Either way, that's a gap: follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
 
-## What Autopull does with the answer
+## What Sales Process does with the answer
 
 - **Copy it, don't rewrite it.** Every file, field and message that holds a judgment is copied from what AI Rob produced. Never fill one in, shorten it into something new, or soften it. Each file written from AI Rob's answer starts with the line `> AI Rob: <the job>, YYYY-MM-DD`.
 - **Never make a judgment yourself.** If AI Rob didn't answer something, leave it undone. Tell the founder in one line, and follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.

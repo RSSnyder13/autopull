@@ -52,7 +52,7 @@ Look at the open deals the run names. In the morning, that's every `deals/*/deal
    - whether the last call ended with a next meeting on the calendar,
    - days since `stage` last changed.
 
-   Ask for a deal review: which deals need a move today, in what order, and what the move is. AI Rob decides what counts as quiet or stuck at each step, not Autopull.
+   Ask for a deal review: which deals need a move today, in what order, and what the move is. AI Rob decides what counts as quiet or stuck at each step, not Sales Process.
 3. **The move (AI Rob).** For each deal that needs one, have **AI Rob** draft it from the deal review, the deal's whole file and `gtm/writing.md`: a follow-up, a re-plan of the next step, going to someone else on the buying team, or closing the deal out. Save it as `deals/<deal>/drafts/YYYY-MM-DD-<move>.md`. If the settings allow, also put it in the founder's email drafts, in the thread. Add a timeline line and update `next_step`. If AI Rob closes a deal out, set `stage` to `lost` with the reason. Never delete a deal.
 
 ## Learn from an edit

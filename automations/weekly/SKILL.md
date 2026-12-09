@@ -1,12 +1,12 @@
 ---
 name: weekly
-description: The Autopull weekly run, which is what makes the sales process improve itself. Once a week it gathers the week, has AI Rob (through Skillfully) judge whether last week's changes were followed and worked, find the bottleneck in the sales process (no PULL, PULL but not buying, and so on), and change the case study, the sales process (steps, scripts, materials, follow-ups) or the coaching to fix it. It applies the changes or asks first, as the founder chose, and sends AI Rob feedback on its gaps. Use for "did I follow my script", "should I change my script or how I run calls", "weekly sales review", "what did we learn this week", "improve my sales process", or the weekly scheduled run.
+description: The Sales Process weekly run, which is what makes the sales process improve itself. Once a week it gathers the week, has AI Rob (through Skillfully) judge whether last week's changes were followed and worked, find the bottleneck in the sales process (no PULL, PULL but not buying, and so on), and change the case study, the sales process (steps, scripts, materials, follow-ups) or the coaching to fix it. It applies the changes or asks first, as the founder chose, and sends AI Rob feedback on its gaps. Use for "did I follow my script", "should I change my script or how I run calls", "weekly sales review", "what did we learn this week", "improve my sales process", or the weekly scheduled run.
 version: 0.3.0
 ---
 
 # Weekly
 
-> `${CLAUDE_PLUGIN_ROOT}` is the Autopull folder, two levels up from this `SKILL.md`. If the variable isn't set (Codex, ChatGPT, Claude.ai), use that folder.
+> `${CLAUDE_PLUGIN_ROOT}` is the Sales Process folder, two levels up from this `SKILL.md`. If the variable isn't set (Codex, ChatGPT, Claude.ai), use that folder.
 
 Every week the sales process gets a little better, and the founder is told what changed and why. Paths below are in the founder's GTM brain; its `AGENTS.md` has the map and the rules. Every step marked **AI Rob** is a job run through Skillfully, as `${CLAUDE_PLUGIN_ROOT}/AI-ROB.md` says, with the brain's context for the sales process as a whole ("Give AI Rob the context" in that file) and what step 1 gathers. This run makes AI Rob's "weekly review" job (steps 2 to 5) and, when the materials change, its "step materials" job.
 
@@ -42,7 +42,7 @@ Whether the founder followed the script, and if not, whether that matters. Skip 
 
 ## 4. The bottleneck (AI Rob)
 
-Ask **AI Rob** to run its weekly plan: find the bottleneck. Give it everything from steps 1 to 3, and no pipeline numbers (outreach, replies, meetings booked). Tell it that Autopull covers the sales process from the first meeting on, so the bottleneck has to be inside that, in the sales process or the deals already in it. Pipeline and the number of first meetings are never the bottleneck here.
+Ask **AI Rob** to run its weekly plan: find the bottleneck. Give it everything from steps 1 to 3, and no pipeline numbers (outreach, replies, meetings booked). Tell it that Sales Process covers the sales process from the first meeting on, so the bottleneck has to be inside that, in the sales process or the deals already in it. Pipeline and the number of first meetings are never the bottleneck here.
 
 If there were no sales calls and no deal moved this week, there's nothing new to judge. Skip steps 3 to 6, change nothing, and say so in one line in the report: "No sales calls this week, so the sales process stays as it is." If there were few, AI Rob works from what there is: the calls, the deals still open, and the past weeks.
 

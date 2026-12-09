@@ -43,12 +43,12 @@ Also:
 | `sales-process.html` | The page that links to it all: ICP, steps, deals, what runs, how it's improving. Rebuilt, never edited by hand | Setup, weekly run |
 | `raw/calls/` | Transcripts, only when no call recorder is connected | Imports |
 | `raw/sent/<deal>/` | What the founder actually sent, as it went, next to each draft | Morning, hourly |
-| `raw/imports/` | The sales process the founder ran before Autopull, as it came | Setup |
+| `raw/imports/` | The sales process the founder ran before Sales Process, as it came | Setup |
 | `raw/evidence/` | Public posts and reviews about the buyer's situation | Automations that research |
 
 ## AI Rob
 
-AI Rob makes every judgment here, and it runs through the Skillfully connector, in whatever app runs the automations. Nothing here runs without it. Before any automation does anything, it runs the checks in the plugin's `START.md`: AI Rob is reachable, then Autopull is set up.
+AI Rob makes every judgment here, and it runs through the Skillfully connector, in whatever app runs the automations. Nothing here runs without it. Before any automation does anything, it runs the checks in the plugin's `START.md`: AI Rob is reachable, then Sales Process is set up.
 
 The plugin's `AI-ROB.md` says how to reach AI Rob and run its jobs. In short:
 

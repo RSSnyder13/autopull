@@ -1,8 +1,8 @@
 {
-  "name": "autopull",
+  "name": "sales-process",
   "version": "0.3.0",
   "private": true,
-  "description": "Autopull: a self-improving PULL sales process. The automations and the brain template.",
+  "description": "Sales Process: a self-improving PULL sales process. The automations and the brain template.",
   "license": "MIT",
   "engines": {
     "node": ">=18"

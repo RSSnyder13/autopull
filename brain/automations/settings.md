@@ -1,4 +1,4 @@
-# Autopull settings
+# Sales Process settings
 
 Setup fills this in with the defaults below. Change anything by telling the agent, or by editing this file.
 

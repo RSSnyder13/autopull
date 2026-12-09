@@ -1,22 +1,22 @@
 ---
 name: setup
-description: The setup automation, and the way into Autopull. With almost no questions, it pulls the founder's past sales calls (Fathom, Granola or any call recorder), email, calendar, CRM and docs, has AI Rob (through Skillfully) audit them, and has AI Rob write the founder's ICP (case study), sales process, scripts and materials for every step. It shows it all on one page, schedules the daily and weekly automations, and only then asks the founder what's different. Use for "get started", "set me up", "set up Autopull", "set up my sales process", "audit my sales", and whenever another automation finds Autopull isn't set up.
+description: The setup automation, and the way into Sales Process. With almost no questions, it pulls the founder's past sales calls (Fathom, Granola or any call recorder), email, calendar, CRM and docs, has AI Rob (through Skillfully) audit them, and has AI Rob write the founder's ICP (case study), sales process, scripts and materials for every step. It shows it all on one page, schedules the daily and weekly automations, and only then asks the founder what's different. Use for "get started", "set me up", "set up Sales Process", "set up my sales process", "audit my sales", and whenever another automation finds Sales Process isn't set up.
 version: 0.3.0
 ---
 
 # Setup
 
-> `${CLAUDE_PLUGIN_ROOT}` is the Autopull folder, two levels up from this `SKILL.md`. If the variable isn't set (Codex, ChatGPT, Claude.ai), use that folder.
+> `${CLAUDE_PLUGIN_ROOT}` is the Sales Process folder, two levels up from this `SKILL.md`. If the variable isn't set (Codex, ChatGPT, Claude.ai), use that folder.
 
 Builds the founder's whole PULL sales process from their own data, with almost no questions. Pull everything first, have AI Rob generate everything, then show the founder and let them correct it. Paths below are in the founder's GTM brain unless they start with `${CLAUDE_PLUGIN_ROOT}`. Every step marked **AI Rob** is a job run through Skillfully, as `${CLAUDE_PLUGIN_ROOT}/AI-ROB.md` says.
 
-**Don't ask the founder anything until step 7.** No goals, revenue, ARR, targets or pipeline questions, ever: Autopull doesn't use them. The one exception is in step 1: if no call recorder and no email are connected, there's nothing to build from, so ask for that and nothing else.
+**Don't ask the founder anything until step 7.** No goals, revenue, ARR, targets or pipeline questions, ever: Sales Process doesn't use them. The one exception is in step 1: if no call recorder and no email are connected, there's nothing to build from, so ask for that and nothing else.
 
 ## Before anything
 
-Run check 1 in `${CLAUDE_PLUGIN_ROOT}/START.md`: AI Rob is reachable through Skillfully. If it isn't, send the founder the message `AI-ROB.md` gives and stop. Skip check 2: this automation is what sets Autopull up.
+Run check 1 in `${CLAUDE_PLUGIN_ROOT}/START.md`: AI Rob is reachable through Skillfully. If it isn't, send the founder the message `AI-ROB.md` gives and stop. Skip check 2: this automation is what sets Sales Process up.
 
-If Autopull is already set up (check 2 in `START.md` passes), say so, show the sales process page, then run only what's missing.
+If Sales Process is already set up (check 2 in `START.md` passes), say so, show the sales process page, then run only what's missing.
 
 ## 0. Show what they're going to get
 
@@ -39,7 +39,7 @@ If no call recorder and no email are connected, ask the founder for exactly one 
 The brain goes wherever the founder already keeps things. Decide from what's connected and what's in the working folder, without asking:
 * **Deals:** if the founder runs their deals in a CRM this agent can write to, the deals live there, as `deals/README.md` says. Otherwise in `deals/` in the brain's folder.
 * **Documents** (company, case study, sales process, materials, coaching, learnings, reports, settings): if the founder keeps their company docs in Notion or Google Drive and this agent can write there, put them there, one page or doc per file in the brain's default layout. Otherwise in a folder.
-* **A folder:** if the working folder, or a folder inside it, is already an Autopull brain (an `AGENTS.md` with the brain's "Where things are" table), use it and copy in any file from `${CLAUDE_PLUGIN_ROOT}/brain/` it doesn't have yet. If it's the founder's own repo or notes, copy in every file that doesn't clash; if `AGENTS.md`, `CLAUDE.md` or `README.md` already exist, add the template's content to the end of each as a "GTM brain" section. Otherwise copy `${CLAUDE_PLUGIN_ROOT}/brain/` into the working folder and run `git init`. Never overwrite a file that exists.
+* **A folder:** if the working folder, or a folder inside it, is already a Sales Process brain (an `AGENTS.md` with the brain's "Where things are" table), use it and copy in any file from `${CLAUDE_PLUGIN_ROOT}/brain/` it doesn't have yet. If it's the founder's own repo or notes, copy in every file that doesn't clash; if `AGENTS.md`, `CLAUDE.md` or `README.md` already exist, add the template's content to the end of each as a "GTM brain" section. Otherwise copy `${CLAUDE_PLUGIN_ROOT}/brain/` into the working folder and run `git init`. Never overwrite a file that exists.
 
 Write where each document lives in "Where the brain lives" in `automations/settings.md`. Record where the settings are in the working folder's `CLAUDE.md` (or the agent's memory), and put it in every scheduled run's prompt, so every run finds the brain. Write what step 1 found in `company/tools.md`. Say where everything went in step 7; the founder can move it.
 
@@ -82,9 +82,9 @@ Fill in `automations/settings.md` with its defaults, without asking. Take the se
 | Hourly | Every hour, 9:00 to 18:00 on weekdays | `hourly`: calls that ended reviewed, buyer emails answered, deals that changed checked, new calls prepped, a reminder before each call. |
 | Weekly | Friday, 15:00 | `weekly` |
 
-* Use the agent's own scheduler if it has one. Otherwise use cron with the agent's command line, for example: `30 7 * * 1-5 cd <brain> && claude -p "Run the Autopull morning run." --permission-mode acceptEdits`.
+* Use the agent's own scheduler if it has one. Otherwise use cron with the agent's command line, for example: `30 7 * * 1-5 cd <brain> && claude -p "Run the Sales Process morning run." --permission-mode acceptEdits`.
 * Every scheduled run needs the Skillfully connector, so schedule it somewhere the connector is available. If a run ends up somewhere without it, it stops and tells the founder (`AI-ROB.md`).
-* If Autopull was scheduled before with the old runs (`deal-check`, `call-prep`, `call-review`, `weekly-review`), replace those scheduled tasks with these three.
+* If Sales Process was scheduled before with the old runs (`deal-check`, `call-prep`, `call-review`, `weekly-review`), replace those scheduled tasks with these three.
 * Write what was scheduled, and where, in `automations/settings.md`.
 
 ## 7. Show it, then ask
