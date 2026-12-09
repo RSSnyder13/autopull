@@ -1,32 +1,32 @@
 # Sales Process
 
-**A self-improving sales process that does everything except talk to your customers.** Made by Rob Snyder.
+A sales process that runs itself and gets better every week. It does everything except talk to your customers. By Rob Snyder.
 
-If you're selling, you want to spend your time with customers. Not prepping calls, writing follow-ups, chasing deals that went quiet, or trying to work out in your head what to change about your pitch. Sales Process does all of that for you, and gets better every week from what actually happens on your calls.
+Look at your last week. How much of it went to prepping calls, writing follow-ups, chasing deals that went quiet, and trying to work out in your head why people aren't buying? None of that is talking to customers.
 
-```
-Install it  →  say "set up my sales process"  →  get your first morning email tomorrow
-```
+Sales Process does all of it. You show up to the call.
 
-## What it does for you
+Install it, say "set up my sales process", and your first morning email shows up tomorrow.
 
-**On day one,** it goes through your past calls, emails and deals and builds:
+## What it does
+
+**Day one.** It goes through your past calls, emails and deals, and builds:
 - your ICP: who has a real reason to buy from you, and why,
-- your sales process: the steps, and a script for each one,
-- the materials for every step: decks, follow-up emails, and an agreement for the close,
-- an audit of every deal you have open.
+- your sales process: the steps, and a script for each,
+- the materials for every step: decks, follow-ups, and the agreement you close with,
+- a review of every deal you have open.
 
-**Every morning,** one email with everything for the day: each sales call with its plan, script and deck, and every deal that needs you, with the next move already drafted.
+**Every morning.** One email. Every sales call today with its plan, script and deck. Every deal that needs you, with the next move already written.
 
-**After every call,** a review of how it went and what to do next, with the follow-up email waiting in your drafts.
+**After every call.** A review of the call. The follow-up is already in your drafts.
 
-**Through the day,** a drafted reply to every email a buyer sends, and a reminder with your plan before each call.
+**During the day.** A drafted reply to every buyer email. Your plan again, an hour before each call.
 
-**Every week,** it looks at what happened and changes your ICP, your scripts or your materials to fix what isn't working. It also checks whether you followed your script, and whether the script should change to fit how you sell, or how you sell should change to fit the script. Then it checks whether last week's changes worked.
+**Every week.** It finds what isn't working and changes your ICP, your scripts or your materials. It checks whether you followed the script. If you didn't, it tells you which one should change: the script, or you. Then it checks whether last week's changes worked.
 
-Everything lands in your inbox, ready to read on your phone. Nothing goes to a buyer without you: it drafts, you send.
+It all comes to your inbox, so you can read it on your phone. It never emails a buyer. You do.
 
-### What a morning email looks like
+### A morning email (example)
 
 ```
 Your day: 2 calls, 1 deal that needs you
@@ -45,21 +45,22 @@ CALLS
 14:00  Priya (Globex)  ·  Call 2, with her CFO
   ...
 ```
-*(An example. Yours is built from your own deals.)*
+
+Yours is built from your own deals.
 
 ## How it works
 
-Three parts:
+Every decision in here (who has a real reason to buy, what to say on a call, what to do about a deal, what to change) is made by [AI Rob](https://airobsnyder.com/): my judgment, as a skill. Sales Process never makes those decisions itself. It does the legwork. It pulls your calls and emails, hands them to AI Rob with everything it knows about the deal, files what comes back, and sends it to you.
 
-1. **Your GTM brain.** Your ICP, your sales process, every deal, every review, and what changed each week. If you already keep these somewhere (a folder, a repo, Notion, Google Drive, your CRM), it uses that. If not, it creates one.
-2. **AI Rob, for every judgment.** Who has a real reason to buy, what to say on a call, what to do about a deal, what to change: all of it comes from [AI Rob](https://airobsnyder.com/), Rob's method as a skill, loaded fresh every time and given everything your brain knows about the deal. The automations never make those calls themselves.
-3. **Four automations** that do the rest: setup, a morning run, an hourly run during the working day, and a weekly run. They gather your calls and emails, ask AI Rob, file the answers in your brain, and send them to you.
+Everything lives in your GTM brain: your ICP, your sales process, every deal, every review, and what changed each week. If you already keep these somewhere (a folder, a repo, Notion, Google Drive, your CRM), it uses that. If not, it makes one.
 
-## Before you start
+There are four automations: setup, a morning run, an hourly run during the work day, and a weekly run.
 
-- **AI Rob.** Sales Process runs on it. It's paid, with a 5-day free trial and no credit card needed. Get it at [airobsnyder.com](https://airobsnyder.com/), then connect Skillfully in the app you'll use.
-- **Your calls and email.** A call recorder (Fathom, Granola, Gong, or any other) plus your email and calendar. A CRM and your docs help, but aren't needed.
-- **An app that can run on a schedule** for the automatic part: Claude Code, the Claude desktop app, or Codex. In ChatGPT or Claude on the web, it runs when you ask.
+## What you need
+
+- **AI Rob.** Sales Process runs on it. It's paid, with a 5-day free trial and no credit card. Get it at [airobsnyder.com](https://airobsnyder.com/), then connect Skillfully in the app you use.
+- **Your calls and email.** A call recorder (Fathom, Granola, Gong, any of them) and your email and calendar. A CRM helps. So do your docs. You don't need either.
+- **An app that runs things on a schedule,** if you want it to run on its own: Claude Code, the Claude desktop app, or Codex. In ChatGPT or Claude on the web, you ask for each run.
 
 ## Install
 
@@ -81,31 +82,28 @@ codex plugin add sales-process@sales-process
 
 **ChatGPT and Claude on the web:** download the `sales-process-*.zip` files from the latest [release](https://github.com/RSSnyder13/sales-process/releases) and upload them as skills, `sales-process-setup.zip` first. Then ask for each run yourself: "run my morning", "review my call with Sam", "run my weekly".
 
-Start a new chat, then say **"set up my sales process"**. Setup asks you almost nothing. It builds everything from your own calls, shows it to you on one page, and only then asks what's different from how you see it. Your ICP never changes without your yes.
+Then start a new chat and say **"set up my sales process"**. Setup asks you almost nothing. It builds everything from your own calls and shows it to you on one page. Then it asks what you see differently. Your ICP doesn't change until you say yes.
 
 ## Make it yours
 
-This is a starting point that works for me. You'll want things your way. Tell it, in plain words:
+This is how I'd run it. You'll want some things your way, so tell it:
 - "Send my updates to Slack instead of email."
 - "Ask me before you change a script."
 - "Skip the morning email on Fridays."
 - "That's not how I want to run call 2." It writes that down and does it your way from then on.
 
-Or edit `automations/settings.md` in your brain. For bigger changes, fork this repo. The one rule to keep: the automations do the legwork and AI Rob makes the calls (see `AGENTS.md`).
+Or edit `automations/settings.md` in your brain. For bigger changes, fork this repo. Keep one rule: the automations do the legwork, and AI Rob makes the decisions (see `AGENTS.md`).
 
 ## Your data
 
-Your brain is yours: it lives in your own folder, repo, Notion, Drive or CRM. To do a job, AI Rob sees what that job needs. Skillfully, which serves AI Rob, keeps a record of how AI Rob is used, with names taken out, so I can keep making it better.
+Your GTM brain stays where you keep it. AI Rob sees what each job needs, and nothing else. Skillfully, which serves AI Rob, records how AI Rob gets used, with names taken out, so I can make it better.
 
 ## Coming next
 
-More self-improving automation packs, built the same way:
-- testing an early-stage idea,
-- LinkedIn outbound,
-- tracking toward your goals.
+More automations, built the same way: testing an early-stage idea, LinkedIn outbound, and tracking toward your goals.
 
 ## Questions
 
-Email me at rob@reframeb2b.com.
+Email me: rob@reframeb2b.com
 
 MIT license.
