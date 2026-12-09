@@ -5,8 +5,8 @@
   "author": {
     "name": "Rob Snyder"
   },
-  "homepage": "https://github.com/RSSnyder13/sales-process",
-  "repository": "https://github.com/RSSnyder13/sales-process",
+  "homepage": "https://github.com/RSSnyder13/robs-sales-process",
+  "repository": "https://github.com/RSSnyder13/robs-sales-process",
   "license": "MIT",
   "keywords": [
     "sales",
@@ -26,7 +26,7 @@
       "Interactive",
       "Write"
     ],
-    "websiteURL": "https://github.com/RSSnyder13/sales-process",
+    "websiteURL": "https://github.com/RSSnyder13/robs-sales-process",
     "defaultPrompt": [
       "Set up Sales Process",
       "Run my morning",

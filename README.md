@@ -25,20 +25,20 @@ Note: This uses AI Rob for sales judgment (paid, with a 5-day free trial).
 **Claude Code**
 
 ```
-/plugin marketplace add RSSnyder13/sales-process
+/plugin marketplace add RSSnyder13/robs-sales-process
 /plugin install sales-process@sales-process
 ```
 
-**Claude desktop app:** Customize → Plugins → Add marketplace → `RSSnyder13/sales-process`, then install Sales Process.
+**Claude desktop app:** Customize → Plugins → Add marketplace → `RSSnyder13/robs-sales-process`, then install Sales Process.
 
 **Codex**
 
 ```
-codex plugin marketplace add RSSnyder13/sales-process
+codex plugin marketplace add RSSnyder13/robs-sales-process
 codex plugin add sales-process@sales-process
 ```
 
-**ChatGPT and Claude on the web:** download the zip files from the latest [release](https://github.com/RSSnyder13/sales-process/releases) and upload them as skills, `sales-process-setup.zip` first.
+**ChatGPT and Claude on the web:** download the zip files from the latest [release](https://github.com/RSSnyder13/robs-sales-process/releases) and upload them as skills, `sales-process-setup.zip` first.
 
 Then say "set up my sales process."
 
