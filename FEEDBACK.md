@@ -19,7 +19,7 @@ One entry per gap, in extreme detail. Someone who has never seen this founder sh
 ```markdown
 ## [YYYY-MM-DD] [automation] · [no job | no asset | didn't work | contradiction | had to guess]
 
-- **What we asked AI Rob for:** the job, by name, and what we gave it.
+- **What we asked AI Rob for:** the job, by name (from the table in `AI-ROB.md`), the AI Rob file it ran, and what we gave it.
 - **What came back:** quote or summarize it. Attach the file if it's an asset.
 - **What was wrong or missing:** exactly what failed, and how we know.
 - **The situation:** the stage of the deal, what the buyer said and did, the founder's product and price band. No buyer names (see below).
@@ -31,9 +31,8 @@ One entry per gap, in extreme detail. Someone who has never seen this founder sh
 ## Where it goes
 
 1. **Always** add the entry to `feedback/ai-rob.md` in the brain, newest on top.
-2. **Send it** to AI Rob if `automations/settings.md` says to:
-   - If AI Rob came from Skillfully, submit it as feedback on the skill named `ai-rob` through the Skillfully connector.
-   - If not, or the submit fails, leave it in the file. The weekly review lists what's waiting, and the founder can email it to rob@reframeb2b.com.
+2. **Send it** to AI Rob if `automations/settings.md` says to: submit it with the Skillfully connector's `submit_skill_feedback`, on the skill named `ai-rob`, in the same Skillfully session as the run. The app may ask the founder to allow it; if they decline, don't ask again or send it another way.
+   - If the submit fails or isn't allowed, leave it in the file. The weekly review lists what's waiting, and the founder can email it to rob@reframeb2b.com.
    - Write "sent [date]" under the entry when it goes.
 3. If the setting is "ask me first", list the new entries in the next message to the founder and send only the ones they say yes to.
 

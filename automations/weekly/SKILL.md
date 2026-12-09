@@ -1,18 +1,18 @@
 ---
-name: weekly-review
-description: The weekly-review automation, which is what makes the sales process improve itself. Once a week it gathers the week, has AI Rob judge whether last week's changes were followed and worked, find the bottleneck in the sales process (no PULL, PULL but not buying, and so on), and change the case study, the sales process (steps, scripts, materials, follow-ups) or the coaching to fix it. It applies the changes or asks first, as the founder chose, and sends AI Rob feedback on its gaps. Use for "weekly sales review", "what did we learn this week", "improve my sales process", or the weekly scheduled run.
-version: 0.2.0
+name: weekly
+description: The Autopull weekly run, which is what makes the sales process improve itself. Once a week it gathers the week, has AI Rob (through Skillfully) judge whether last week's changes were followed and worked, find the bottleneck in the sales process (no PULL, PULL but not buying, and so on), and change the case study, the sales process (steps, scripts, materials, follow-ups) or the coaching to fix it. It applies the changes or asks first, as the founder chose, and sends AI Rob feedback on its gaps. Use for "weekly sales review", "what did we learn this week", "improve my sales process", or the weekly scheduled run.
+version: 0.3.0
 ---
 
-# Weekly review
+# Weekly
 
 > `${CLAUDE_PLUGIN_ROOT}` is the Autopull folder, two levels up from this `SKILL.md`. If the variable isn't set (Codex, ChatGPT, Claude.ai), use that folder.
 
-Every week the sales process gets a little better, and the founder is told what changed and why. Paths below are in the founder's GTM brain; its `AGENTS.md` has the map and the rules. Every step marked **AI Rob** needs AI Rob loaded first, as the brain's `AGENTS.md` says.
+Every week the sales process gets a little better, and the founder is told what changed and why. Paths below are in the founder's GTM brain; its `AGENTS.md` has the map and the rules. Every step marked **AI Rob** is a job run through Skillfully, as `${CLAUDE_PLUGIN_ROOT}/AI-ROB.md` says. This run makes AI Rob's "weekly review" job (steps 2 to 5) and, when the materials change, its "step materials" job.
 
 ## Before anything
 
-Run the checks in `${CLAUDE_PLUGIN_ROOT}/START.md`. If AI Rob isn't set up, send the founder to https://airobsnyder.com/ and stop. If Autopull isn't set up, run the `setup` automation first, then come back here.
+Run the checks in `${CLAUDE_PLUGIN_ROOT}/START.md`.
 
 ## 1. Gather the week
 
@@ -52,7 +52,7 @@ Add each change to `automations/changes.md` as AI Rob wrote it. Then, per `autom
 
 ## 6. The report
 
-Write `reports/weekly-YYYY-MM-DD.md` and email it as `${CLAUDE_PLUGIN_ROOT}/START.md` section 5 says: a short summary on top, then the full report pasted below it. When AI Rob changed the sales process, a script, a material or the coaching, paste the new version of what changed too.
+Write `reports/weekly-YYYY-MM-DD.md` and email it as `${CLAUDE_PLUGIN_ROOT}/START.md` section 4 says: a short summary on top, then the full report pasted below it. When AI Rob changed the sales process, a script, a material or the coaching, paste the new version of what changed too.
 * The bottleneck, as AI Rob gave it, and the counts per step, this week and last.
 * What the week taught, in three lines.
 * Last week's changes: followed or not, worked or not, and kept, rolled back or tweaked.
