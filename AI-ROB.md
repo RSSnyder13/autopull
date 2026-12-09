@@ -76,6 +76,7 @@ Each job below gets the context above that fits it: "one deal" for every job abo
 | Reply to a buyer | The reply to an email a buyer sent | hourly |
 | Deal review | Which open deals need a move today, what the move is, and the draft | morning, hourly |
 | Learn from an edit | What the founder changed in a draft before sending it, and what that says about how they write | morning |
+| Script versus approach | Across calls: where the seller follows the script and where they do something else, whether it matters, and whether to change the script, the approach, or both | weekly |
 | Weekly review | Whether last week's changes worked, the bottleneck, what the week taught, and the changes that fix it | weekly |
 | Case study catch-up | Everything that depends on a new case study, brought up to date | any run (`START.md` section 2) |
 | Founder's change | A change the founder asked for directly, made AI Rob's way | any run |

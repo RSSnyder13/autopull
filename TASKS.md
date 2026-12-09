@@ -25,7 +25,7 @@ The morning and hourly runs are built from these five tasks, and the founder can
 1. **The transcript.** Get it from the call recorder. If it isn't there yet, leave the call for the next run. If it still isn't there three hours after the call, ask the founder for it once. Skip a call that already has a review folder.
 2. **The review (AI Rob).** Ask **AI Rob** for an extreme deal review of the call. Give it the transcript, the prep plan and materials for this call, the deal's whole file, and the seller's section of `gtm/coaching.md`. Save it as `deals/<deal>/reviews/<YYYY-MM-DD-HHMM>/review.md`. It covers:
    - PULL: the grade, the deciding evidence in the buyer's words, and what this call says about the case study,
-   - how the seller did against the plan and script,
+   - against the script: in its own section headed "Against the script", where the seller followed it, did something else (quoting what they said instead), or skipped it, and what the buyer did in response,
    - what the seller should have done instead,
    - whether this step of the sales process worked,
    - the next step: what, by when, and who does it.
