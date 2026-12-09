@@ -1,12 +1,12 @@
 ---
 name: morning
-description: The Autopull morning run. Before the day starts, it has AI Rob (through Skillfully) check every open deal, learn from what the founder sent yesterday, and prep every sales call on today's calendar (plan, script, deck, buyer doc or agreement), then sends the founder one email with all of it. Use for "prep my calls for today", "check my deals", "who's ghosting me", "what needs me today", "review my pipeline", or the weekday morning scheduled run.
+description: The Sales Process morning run. Before the day starts, it has AI Rob (through Skillfully) check every open deal, learn from what the founder sent yesterday, and prep every sales call on today's calendar (plan, script, deck, buyer doc or agreement), then sends the founder one email with all of it. Use for "prep my calls for today", "check my deals", "who's ghosting me", "what needs me today", "review my pipeline", or the weekday morning scheduled run.
 version: 0.3.0
 ---
 
 # Morning
 
-> `${CLAUDE_PLUGIN_ROOT}` is the Autopull folder, two levels up from this `SKILL.md`. If the variable isn't set (Codex, ChatGPT, Claude.ai), use that folder.
+> `${CLAUDE_PLUGIN_ROOT}` is the Sales Process folder, two levels up from this `SKILL.md`. If the variable isn't set (Codex, ChatGPT, Claude.ai), use that folder.
 
 The founder starts the day knowing which deals need them, with every call already prepped. AI Rob makes every judgment, through Skillfully, as `${CLAUDE_PLUGIN_ROOT}/AI-ROB.md` says. This run is a schedule; the work itself is in `${CLAUDE_PLUGIN_ROOT}/TASKS.md`.
 

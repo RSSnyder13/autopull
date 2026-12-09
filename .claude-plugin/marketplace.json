@@ -1,22 +1,22 @@
 {
-  "name": "autopull",
+  "name": "sales-process",
   "owner": {
     "name": "Rob Snyder"
   },
   "metadata": {
-    "description": "Autopull by Rob Snyder: a self-improving sales process.",
+    "description": "Sales Process by Rob Snyder: a self-improving sales process.",
     "version": "0.3.0"
   },
   "plugins": [
     {
-      "name": "autopull",
+      "name": "sales-process",
       "source": "./",
       "description": "A self-improving sales process: every call prepped and reviewed, every next step drafted, the process improved every week.",
       "version": "0.3.0",
       "author": {
         "name": "Rob Snyder"
       },
-      "homepage": "https://github.com/RSSnyder13/autopull",
+      "homepage": "https://github.com/RSSnyder13/robs-sales-process",
       "license": "MIT",
       "category": "productivity",
       "keywords": [

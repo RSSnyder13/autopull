@@ -6,7 +6,7 @@ Every automation runs these checks first, in this order. Don't skip one because 
 
 AI Rob makes every judgment, and it runs through Skillfully. Reach it as `${CLAUDE_PLUGIN_ROOT}/AI-ROB.md` says ("Reach AI Rob"). If it can't be reached, stop before you gather, file or set up anything. Send the founder the message that file gives, then end. When they come back, run this check again before anything else.
 
-## 2. Autopull is set up
+## 2. Sales Process is set up
 
 First find the brain. The brain is the founder's documents, wherever they live: a folder or repo, Notion, Google Drive, their CRM, or a mix. Its `automations/settings.md` says where each document lives ("Where the brain lives"). Look for that settings document in this order:
 1. the location named in the request or the scheduled task,
@@ -15,11 +15,11 @@ First find the brain. The brain is the founder's documents, wherever they live: 
 
 Read and write every document where the settings say it lives. The paths in the automations are the default layout, for a brain that's a folder.
 
-Autopull is set up when all of these exist in the brain:
+Sales Process is set up when all of these exist in the brain:
 - `automations/settings.md`,
 - a written case study and a written sales process (more than the template's "Empty until then" text).
 
-If any are missing, tell the founder in one line that Autopull has to be set up first, then run the `setup` automation. When setup is done, carry on with what they asked for.
+If any are missing, tell the founder in one line that Sales Process has to be set up first, then run the `setup` automation. When setup is done, carry on with what they asked for.
 
 **Catch up after a new case study.** Compare two dates: the case study's current version and the newest version of the sales process. If the case study is newer, a new case study was approved and nothing built on it has changed yet. Before doing what they asked:
 
@@ -30,11 +30,11 @@ If any are missing, tell the founder in one line that Autopull has to be set up 
 
 Do this once. Skip it if `automations/changes.md` already has a catch-up for this case study version, or if another run is doing it now.
 
-The `setup` automation skips this whole check, because it's what sets Autopull up.
+The `setup` automation skips this whole check, because it's what sets Sales Process up.
 
-## 3. Autopull never judges
+## 3. Sales Process never judges
 
-Autopull gathers, counts, files, sends, and copies what AI Rob produced. Every judgment comes from AI Rob, as `${CLAUDE_PLUGIN_ROOT}/AI-ROB.md` says, with no exceptions and no fallback.
+Sales Process gathers, counts, files, sends, and copies what AI Rob produced. Every judgment comes from AI Rob, as `${CLAUDE_PLUGIN_ROOT}/AI-ROB.md` says, with no exceptions and no fallback.
 
 - **What counts as judgment:** who has PULL; the case study and ICP; which step of the sales process a call or deal is at; what to say or show a buyer; what to do about a deal; what a call did well or badly; coaching; what to change in the sales process; whether a change worked. If you're unsure whether something is judgment, treat it as judgment.
 - **Only AI Rob changes the brain.** Nothing in the brain is written, edited, moved or deleted except with what an AI Rob job returned. That includes changes the founder asks for directly: give AI Rob the request as a "founder's change" job, with the founder's words, the current version of what they want changed, and the context it touches (`AI-ROB.md`), then write its version. There are three exceptions:
@@ -48,7 +48,7 @@ Before the first step, read `gtm/overrides.md` and `automations/settings.md` in 
 
 ## 4. Messages to the founder carry the files
 
-Every message Autopull sends the founder contains the files themselves. Never send only a path or a link to the repo. The founder should never have to open GitHub to read their prep, a draft or a review.
+Every message Sales Process sends the founder contains the files themselves. Never send only a path or a link to the repo. The founder should never have to open GitHub to read their prep, a draft or a review.
 
 - **Send it by email** to the address in "Messages go to" in `automations/settings.md`, from the founder's own account to the founder.
 - **Text files go in the body.** Paste each relevant file in full, each under its own heading: the call plan and script, the drafted email, the review's points, the buyer doc, the agreement. Write the body as plain email (or simple HTML), with no Markdown symbols.

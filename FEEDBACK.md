@@ -1,6 +1,6 @@
 # Feedback to AI Rob
 
-Autopull runs Rob's method every day for every deal, so it finds AI Rob's gaps first. Every gap goes back to AI Rob, in detail, so AI Rob gets better for every founder. Every automation follows this file.
+Sales Process runs Rob's method every day for every deal, so it finds AI Rob's gaps first. Every gap goes back to AI Rob, in detail, so AI Rob gets better for every founder. Every automation follows this file.
 
 ## When to give feedback
 

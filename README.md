@@ -1,45 +1,68 @@
-# Autopull (by Rob Snyder)
+# Sales Process
 
-This is how to implement PULL in your sales process, without having to think about it.
+A self-improving sales process that automates everything other than talking with customers, made by Rob Snyder.
 
-## What you're installing
+If you're selling, don't want to do all the admin work, just want to meet with customers, and want your sales process to keep improving without having to figure it all out in your head, this is for you.
 
-- **Setup:** sets up your brain, or uses the one you have (a folder, Notion, or your CRM), connects your calls, email and calendar, and runs an audit of your sales: who has PULL, who your ICP is, and what your sales process should be.
-- **Automations** that run every morning, every hour of the working day, and every week. Every judgment comes from AI Rob, through Skillfully, so you always get Rob's latest.
-- **One page** that links to it all: your ICP, the steps of your sales process, your deals, and how it's improving.
+This handles:
 
-## What it does for you
+* ICP definition
+* Sales material creation (e.g., decks, scripts, emails)
+* Sales process creation
 
-- **Your day:** every morning, what you need for every sales call and every deal.
-- **Before your calls:** the script and plan for the call, and the deck.
-- **After your calls:** a review of the call and the next step, drafted.
-- **Your deals:** tells you who's gone quiet and what to do, and drafts replies to buyers.
-- **Your week:** analyzes everything, suggests changes to your ICP, your sales process and your coaching, then checks whether you followed them and whether they worked. You can have the changes made for you and just be told what changed.
+It reviews every call and deal, drafts next steps, and iterates on your ICP and sales process based on what happens in your calls and deals.
+
+It sends you a daily brief and a weekly review. It also preps you before calls and reviews them after.
+
+If you don't have a GTM brain, it will create one for you. If you do have one, it will use that.
+
+You can customize it to your heart's desire. This is a starting point that works for me, but you'll have different preferences (e.g., send updates to Slack).
+
+Note: This uses AI Rob for sales judgment (paid, with a 5-day free trial).
 
 ## Install
-
-**First, AI Rob.** Autopull runs on AI Rob, through the Skillfully connector. Set it up at https://airobsnyder.com/ and connect Skillfully in the app you'll use. Autopull won't run without it.
-
-Then install Autopull, and say **"set up Autopull"**.
 
 **Claude Code**
 
 ```
-/plugin marketplace add RSSnyder13/autopull
-/plugin install autopull@autopull
+/plugin marketplace add RSSnyder13/robs-sales-process
+/plugin install sales-process@sales-process
 ```
 
-**Claude desktop app (Cowork):** Customize → Plugins → Add marketplace → enter `RSSnyder13/autopull`, then install **Autopull**.
+**Claude desktop app:** Customize → Plugins → Add marketplace → `RSSnyder13/robs-sales-process`, then install Sales Process.
 
 **Codex**
 
 ```
-codex plugin marketplace add RSSnyder13/autopull
-codex plugin add autopull@autopull
+codex plugin marketplace add RSSnyder13/robs-sales-process
+codex plugin add sales-process@sales-process
 ```
 
-Start a new thread after installing.
+**ChatGPT and Claude on the web:** download the zip files from the latest [release](https://github.com/RSSnyder13/robs-sales-process/releases) and upload them as skills, `sales-process-setup.zip` first.
 
-**ChatGPT and Claude.ai:** download the `autopull-*.zip` files from the latest [release](https://github.com/RSSnyder13/autopull/releases) and upload them as skills (`autopull-setup.zip` first), and connect Skillfully there too. If the app can't run tasks on a schedule, ask for each run yourself ("run my morning", "review my call", "run my weekly").
+Then say "set up my sales process."
 
-Questions, or what you want next: rob@reframeb2b.com
+## Using it
+
+Once it's set up, it runs on its own every morning, every hour of the workday, and every Friday (in Claude Code, the Claude desktop app, or Codex). You can also ask for things directly:
+
+* "Prep my calls for today"
+* "Review my call with Sam"
+* "Help me reply to Dana"
+* "What should I do about the Acme deal?"
+* "Run my weekly review"
+
+## What you need
+
+* AI Rob, connected through Skillfully: [airobsnyder.com](https://airobsnyder.com/)
+* A call recorder (Fathom, Granola, Gong, etc.) and your email and calendar
+
+## Coming soon
+
+Stay tuned for more "self-improving automation packs":
+
+* Early-stage idea development and testing
+* LinkedIn outbound
+* Tracking towards goals
+
+Questions: rob@reframeb2b.com · MIT license

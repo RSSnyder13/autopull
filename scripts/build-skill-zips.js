@@ -4,9 +4,9 @@
 // Skills). Each zip holds <automation>/SKILL.md and its own files, plus the
 // rest of the plugin (START.md, AI-ROB.md, TASKS.md, FEEDBACK.md, PAGE.md,
 // brain/, automations/) in
-// <automation>/autopull/, which stands in for ${CLAUDE_PLUGIN_ROOT}.
+// <automation>/sales-process/, which stands in for ${CLAUDE_PLUGIN_ROOT}.
 //
-// Usage: node scripts/build-skill-zips.js   ->  dist/autopull-<automation>.zip
+// Usage: node scripts/build-skill-zips.js   ->  dist/sales-process-<automation>.zip
 
 const fs = require('fs');
 const path = require('path');
@@ -38,9 +38,9 @@ const automations = [...new Set(
     .map((f) => f.split('/')[1])
 )];
 
-const NOTE_RE = /^> `\$\{CLAUDE_PLUGIN_ROOT\}` is the Autopull folder.*$/m;
+const NOTE_RE = /^> `\$\{CLAUDE_PLUGIN_ROOT\}` is the Sales Process folder.*$/m;
 const ZIP_NOTE =
-  '> `${CLAUDE_PLUGIN_ROOT}` is the `autopull/` folder next to this `SKILL.md`.';
+  '> `${CLAUDE_PLUGIN_ROOT}` is the `sales-process/` folder next to this `SKILL.md`.';
 
 function copy(rel, to) {
   fs.mkdirSync(path.dirname(to), { recursive: true });
@@ -65,9 +65,9 @@ for (const name of automations) {
   }
   fs.writeFileSync(skillMd, text.replace(NOTE_RE, ZIP_NOTE));
 
-  for (const f of pluginFiles) copy(f, path.join(skillDir, 'autopull', f));
+  for (const f of pluginFiles) copy(f, path.join(skillDir, 'sales-process', f));
 
-  const zip = path.join(dist, `autopull-${name}.zip`);
+  const zip = path.join(dist, `sales-process-${name}.zip`);
   execFileSync('zip', ['-qr', zip, name], { cwd: stage });
   console.log(path.relative(root, zip));
 }

@@ -1,12 +1,12 @@
 {
-  "name": "autopull",
+  "name": "sales-process",
   "version": "0.3.0",
   "description": "A self-improving sales process by Rob Snyder. Preps every sales call, reviews every call, drafts every next step, flags stuck deals, and improves your sales process every week. Every judgment comes from AI Rob, through Skillfully.",
   "author": {
     "name": "Rob Snyder"
   },
-  "homepage": "https://github.com/RSSnyder13/autopull",
-  "repository": "https://github.com/RSSnyder13/autopull",
+  "homepage": "https://github.com/RSSnyder13/robs-sales-process",
+  "repository": "https://github.com/RSSnyder13/robs-sales-process",
   "license": "MIT",
   "keywords": [
     "sales",
@@ -17,7 +17,7 @@
   ],
   "skills": "./automations/",
   "interface": {
-    "displayName": "Autopull",
+    "displayName": "Sales Process",
     "shortDescription": "A self-improving sales process by Rob Snyder",
     "longDescription": "Audits your sales, writes your case study and sales process, then preps every call (plan, script, deck), reviews every call, drafts every next step, flags stuck deals and improves the process every week. Needs AI Rob through the Skillfully connector (https://airobsnyder.com/) for the judgment.",
     "developerName": "Rob Snyder",
@@ -26,9 +26,9 @@
       "Interactive",
       "Write"
     ],
-    "websiteURL": "https://github.com/RSSnyder13/autopull",
+    "websiteURL": "https://github.com/RSSnyder13/robs-sales-process",
     "defaultPrompt": [
-      "Set up Autopull",
+      "Set up Sales Process",
       "Run my morning",
       "Run my weekly"
     ]
