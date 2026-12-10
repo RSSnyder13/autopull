@@ -12,6 +12,8 @@ This handles:
 
 It reviews every call and deal, drafts next steps, and iterates on your ICP and sales process based on what happens in your calls and deals.
 
+It drafts follow-up emails for you in Gmail/etc.
+
 It sends you a daily brief and a weekly review. It also preps you before calls and reviews them after.
 
 If you don't have a GTM brain, it will create one for you. If you do have one, it will use that.
