@@ -1,7 +1,7 @@
 ---
 name: weekly
 description: The Sales Process weekly run, which is what makes the sales process improve itself. Once a week it gathers the week, has AI Rob (through Skillfully) judge whether last week's changes were followed and worked, find the bottleneck in the sales process (no PULL, PULL but not buying, and so on), and change the case study, the sales process (steps, scripts, materials, follow-ups) or the coaching to fix it. It applies the changes or asks first, as the founder chose, and sends AI Rob feedback on its gaps. Use for "did I follow my script", "should I change my script or how I run calls", "weekly sales review", "what did we learn this week", "improve my sales process", or the weekly scheduled run.
-version: 0.3.0
+version: 0.3.1
 ---
 
 # Weekly

@@ -1,6 +1,6 @@
 {
   "name": "sales-process",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "A self-improving sales process by Rob Snyder. Preps every sales call, reviews every call, drafts every next step, flags stuck deals, and improves your sales process every week. Every judgment comes from AI Rob, through Skillfully.",
   "author": {
     "name": "Rob Snyder"

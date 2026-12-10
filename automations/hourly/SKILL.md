@@ -1,7 +1,7 @@
 ---
 name: hourly
 description: The Sales Process hourly run. Through the working day it has AI Rob (through Skillfully) review every sales call that just ended and draft the next step, draft a reply to every buyer email, check any deal where something changed, prep calls booked since the morning, and remind the founder before each call. Each one goes to the founder by email as soon as it's ready. Use for "review my call", "review my call with ...", a pasted call transcript, "help me reply to ...", "what should I do about ...", "prep my call with ...", "make the deck for my call 2", "draft the agreement for ...", or the hourly scheduled run.
-version: 0.3.0
+version: 0.3.1
 ---
 
 # Hourly
@@ -34,10 +34,10 @@ Add an "Hourly" section to `automations/runs/YYYY-MM-DD.md` with what ran, for w
 
 ## 4. Send it
 
-Send each one as soon as it's ready, as `${CLAUDE_PLUGIN_ROOT}/START.md` section 4 says:
+First run "Triage the email" in `TASKS.md` for everything this run made. Send only what AI Rob put in, in its order, each one as soon as it's ready, as `${CLAUDE_PLUGIN_ROOT}/START.md` section 4 and `${CLAUDE_PLUGIN_ROOT}/EMAIL.md` say:
 - **A call review:** one email per call. The PULL grade, the most important coaching point and the next step, copied from the review. Then the drafted follow-up in full (it's also in the founder's email drafts), plus the buyer doc or agreement if there is one. The full review goes below, under its own heading.
 - **A reply or a deal move:** the draft in full, with one line on what's happening.
 - **A call booked today:** its plan with the script, the deck attached, and the buyer doc or agreement pasted in.
 - **A call in the next hour:** the plan again in full (the script, the one thing to get, the coaching reminders) with the deck attached, so it's on the founder's phone when the call starts.
 
-If nothing happened, send nothing.
+If nothing happened, or AI Rob left everything out, send nothing.

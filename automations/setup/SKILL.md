@@ -1,7 +1,7 @@
 ---
 name: setup
 description: The setup automation, and the way into Sales Process. With almost no questions, it pulls the founder's past sales calls (Fathom, Granola or any call recorder), email, calendar, CRM and docs, has AI Rob (through Skillfully) audit them, and has AI Rob write the founder's ICP (case study), sales process, scripts and materials for every step. It shows it all on one page, schedules the daily and weekly automations, and only then asks the founder what's different. Use for "get started", "set me up", "set up Sales Process", "set up my sales process", "audit my sales", and whenever another automation finds Sales Process isn't set up.
-version: 0.3.0
+version: 0.3.1
 ---
 
 # Setup

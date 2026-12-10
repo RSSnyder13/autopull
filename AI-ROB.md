@@ -75,6 +75,7 @@ Each job below gets the context above that fits it: "one deal" for every job abo
 | Follow-up email | The recap or follow-up after a call, from its review | hourly |
 | Reply to a buyer | The reply to an email a buyer sent | hourly |
 | Deal review | Which open deals need a move today, what the move is, and the draft | morning, hourly |
+| Triage the email | From everything a run made, which items go in the founder's email, in what order, the one line for each, and why any are left out | morning, hourly |
 | Learn from an edit | What the founder changed in a draft before sending it, and what that says about how they write | morning |
 | Script versus approach | Across calls: where the seller follows the script and where they do something else, whether it matters, and whether to change the script, the approach, or both | weekly |
 | Weekly review | Whether last week's changes worked, the bottleneck, what the week taught, and the changes that fix it | weekly |

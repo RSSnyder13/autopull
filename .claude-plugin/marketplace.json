@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Sales Process by Rob Snyder: a self-improving sales process.",
-    "version": "0.3.0"
+    "version": "0.3.1"
   },
   "plugins": [
     {
       "name": "sales-process",
       "source": "./",
       "description": "A self-improving sales process: every call prepped and reviewed, every next step drafted, the process improved every week.",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "author": {
         "name": "Rob Snyder"
       },
