@@ -1,7 +1,7 @@
 ---
 name: morning
 description: The Sales Process morning run. Before the day starts, it has AI Rob (through Skillfully) check every open deal, learn from what the founder sent yesterday, and prep every sales call on today's calendar (plan, script, deck, buyer doc or agreement), then sends the founder one email with all of it. Use for "prep my calls for today", "check my deals", "who's ghosting me", "what needs me today", "review my pipeline", or the weekday morning scheduled run.
-version: 0.3.1
+version: 0.4.0
 ---
 
 # Morning
@@ -37,7 +37,7 @@ Add a "Morning" section to `automations/runs/YYYY-MM-DD.md` with:
 
 First run "Triage the email" in `TASKS.md` for everything steps 1 and 2 made, and anything waiting for the founder (a case study waiting for their yes, AI Rob feedback waiting to be approved). Then send one email for the whole day, as `${CLAUDE_PLUGIN_ROOT}/START.md` section 4 and `${CLAUDE_PLUGIN_ROOT}/EMAIL.md` say, with only the items AI Rob put in, in AI Rob's order:
 - **A deal move:** what's happening and what to do, with its draft pasted in full.
-- **A call:** the time, who, which call, the one thing to get, the coaching reminders, with the full plan and script under "The full documents" below. Attach each call's `deck.html`, and paste in the buyer doc or agreement if the call has one.
+- **A call:** the time, who and the meeting link, then the plan's questions for the founder and its crib sheet, copied. Attach the full plan, the call's deck, and the buyer doc or agreement if the call has one.
 - **Something waiting:** what it is and what the founder has to say.
 
 If there are no calls and no deal needs a move, or AI Rob left everything out, send one line saying so.

@@ -6,12 +6,16 @@ The morning and hourly runs are built from these six tasks, and the founder can 
 
 1. **Is it a sales call (AI Rob).** For a meeting with someone outside the company, give **AI Rob** the invite and, if the buyer already has a deal, the deal's whole file. Ask it the "which call is this" job: is it a sales call, and which step is it. List any non-sales meetings you skipped in the day's run log, so the founder can correct them. Skip a call that already has a prep folder for this time, unless the deal changed since.
 2. **The deal.** If the deal exists, gather its whole file (`AI-ROB.md`, "Give AI Rob the context"). If it's new, create `deals/<person-company>/deal.md` (format in `deals/README.md`) with only facts copied as they came: the people, company, emails, dates and links from the invite, the email thread and the CRM. Set `stage` from AI Rob's answer in step 1 and `pull` to `unknown`. Save anything public about the buyer's situation in `raw/evidence/` as it came, without picking or summarizing.
-3. **The plan (AI Rob).** Ask **AI Rob** for the call plan. Give it the deal's whole file, this step's section of the sales process with its script, and the seller's section of `gtm/coaching.md`. Save it as `deals/<deal>/prep/<YYYY-MM-DD-HHMM>/plan.md`. It covers:
-   - which call this is, and the one thing that has to be true by the end of it,
+3. **The plan (AI Rob).** Ask **AI Rob** for the call plan (the "call plan" job: for a first call with this person AI Rob runs its Call 1 prep, for the next call with the same champion its Call 2 prep). Give it the deal's whole file, this step's section of `gtm/sales-process.md` with the founder's own script for it, word for word, the seller's section of `gtm/coaching.md`, and the seller's reviewed calls. Ask it to compare the founder's script with its own for this call and to fit the founder's script to this buyer. Save its answer as it came as `deals/<deal>/prep/<YYYY-MM-DD-HHMM>/plan.md`. AI Rob's procedure decides the sections; for a first call they are:
+   - questions only the founder can answer, first,
+   - the crib sheet (the call on one screen),
+   - where the founder's script differs from AI Rob's for this call,
    - what we know and what we still have to find out,
    - the script, fitted to this buyer,
-   - the two or three coaching reminders that matter most for this seller on this call,
+   - coaching, only where the seller's own reviewed calls back it,
    - what to do if the call goes sideways.
+
+   Don't change the founder's script in `gtm/sales-process.md` from here. The differences AI Rob found go in the email for the founder to see, and in the run log for the weekly "script versus approach" job.
 4. **The materials (AI Rob).** Find the materials this step lists in `gtm/sales-process.md`. Have **AI Rob** make each one. Give it the plan from step 3, the template in `gtm/materials/<step>/`, the deck this buyer saw last time if there was one, and `gtm/writing.md`. Save each in the same prep folder:
    - the deck, `deck.html` (the "sales deck" job),
    - the buyer doc, `buyer-doc.md`,
@@ -60,7 +64,7 @@ Look at the open deals the run names. In the morning, that's every `deals/*/deal
 Before the morning or hourly run sends anything, AI Rob decides what the founder sees and in what order. Sales Process doesn't put anything in the email, or order it, on its own.
 
 1. **List what the run made.** Every item, as facts only: the kind (a deal move, a call prep, a call review, a reply, a reminder, something waiting on the founder), who and the company, the time if it's a call, and the files it made or still has open (drafts that haven't gone out yet included).
-2. **Ask AI Rob (the "triage the email" job).** Give **AI Rob** the list, today's date and calendar, and for each item the deal's whole file and what the run made for it (the deal review, the plan, the review, the draft). Ask: which items go in the email, in what order (what needs the founder first), the one line for each, and for each item left out, why.
+2. **Ask AI Rob (the "triage the email" job).** Give **AI Rob** the list, today's date and calendar, and for each item the deal's whole file and what the run made for it (the deal review, the plan, the review, the draft). Ask: which items go in the email, in what order (what needs the founder first), and for each item left out, why. AI Rob doesn't write the one line for each item: that line is copied from the item's own file ("The one thing" in a call plan, the move in a deal review, the next step in a call review).
 3. **Record it.** Copy AI Rob's answer into the run's section of `automations/runs/YYYY-MM-DD.md`. The email is built from it as `${CLAUDE_PLUGIN_ROOT}/EMAIL.md` says: only the items AI Rob put in, in its order, and the ones it left out in one line at the bottom with its reasons.
 
 If AI Rob leaves everything out, send nothing.
