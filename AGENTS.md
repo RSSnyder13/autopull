@@ -32,6 +32,7 @@ AI-ROB.md       how to reach AI Rob through Skillfully, and the jobs Sales Proce
 TASKS.md        the work the morning and hourly runs share
 FEEDBACK.md     how gaps in AI Rob get reported back to AI Rob, through Skillfully
 PAGE.md         when and how to build the founder's sales process page
+EMAIL.md        how every email to the founder looks (layout and HTML template)
 automations/    one folder per automation (each is a skill)
 brain/          the GTM brain template, copied into the founder's private repo
 scripts/        builds the skill zips for ChatGPT and Claude.ai

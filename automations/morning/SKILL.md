@@ -37,7 +37,7 @@ Add a "Morning" section to `automations/runs/YYYY-MM-DD.md` with:
 
 Send one email for the whole day, as `${CLAUDE_PLUGIN_ROOT}/START.md` section 4 says:
 1. **Deals first.** Each deal that needs a move, with its draft pasted in full.
-2. **Then one block per call:** the time, who, which call, the one thing to get, the coaching reminders, and the full plan with its script. Attach each call's `deck.html`, and paste in the buyer doc or agreement if the call has one.
+2. **Then one block per call:** the time, who, which call, the one thing to get, the coaching reminders, with the full plan and script under "The full documents" below. Attach each call's `deck.html`, and paste in the buyer doc or agreement if the call has one.
 3. **Then anything waiting** for the founder: a case study waiting for their yes, or AI Rob feedback waiting to be approved.
 
 If there are no calls and no deal needs a move, send one line saying so.

@@ -10,9 +10,11 @@ This handles:
 * Sales material creation (e.g., decks, scripts, emails)
 * Sales process creation
 
-It reviews every call and deal, drafts next steps, and iterates on your ICP and sales process based on what happens in your calls and deals.
+It reviews every call and deal and iterates on your ICP and sales process based on what happens in your calls and deals.
 
-It sends you a daily brief and a weekly review. It also preps you before calls and reviews them after.
+It writes your emails for you. After every call, the follow-up is waiting in your email drafts, in the thread with the buyer. When a buyer emails you, a reply is waiting there too. When a deal goes quiet, the nudge is already drafted. You read it, edit it if you want, and hit send. It never sends anything to a buyer on its own, and it learns from every edit you make.
+
+It sends you a daily brief and a weekly review, as clean, easy-to-scan emails. It also preps you before calls and reviews them after.
 
 If you don't have a GTM brain, it will create one for you. If you do have one, it will use that.
 
