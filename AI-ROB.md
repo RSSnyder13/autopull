@@ -63,30 +63,35 @@ Give AI Rob what's there, never a summary or your pick of it. If it's too much f
 
 Each job below gets the context above that fits it: "one deal" for every job about a deal or call, "writes to a buyer" for every draft, "a seller's call" for plans and reviews, and "the sales process as a whole" for the audit, step materials, the weekly review and the case study catch-up.
 
-| Job | What Sales Process asks for | Used in |
-|---|---|---|
-| Sales audit | Who has PULL, where deals die, the case study, the sales process and scripts, the first coaching | setup |
-| Step materials | For one step of the sales process: the deck, the follow-up email, and the agreement where the deal closes | setup, weekly |
-| Which call is this | Is this meeting a sales call, and which step of the sales process is it | morning, hourly |
-| Call plan | The plan and script for this call, fitted to this buyer, with the seller's coaching reminders | morning, hourly |
-| Sales deck | The deck for this call, as one self-contained HTML file | morning, hourly |
-| Buyer doc or agreement | What the buyer gets before or at this step | morning, hourly |
-| Extreme deal review | The review of a call that just happened: PULL, coaching, the sales process, the next step | hourly |
-| Follow-up email | The recap or follow-up after a call, from its review | hourly |
-| Reply to a buyer | The reply to an email a buyer sent | hourly |
-| Deal review | Which open deals need a move today, what the move is, and the draft | morning, hourly |
-| Triage the email | From everything a run made, which items go in the founder's email, in what order, the one line for each, and why any are left out | morning, hourly |
-| Learn from an edit | What the founder changed in a draft before sending it, and what that says about how they write | morning |
-| Script versus approach | Across calls: where the seller follows the script and where they do something else, whether it matters, and whether to change the script, the approach, or both | weekly |
-| Weekly review | Whether last week's changes worked, the bottleneck, what the week taught, and the changes that fix it | weekly |
-| Case study catch-up | Everything that depends on a new case study, brought up to date | any run (`START.md` section 2) |
-| Founder's change | A change the founder asked for directly, made AI Rob's way | any run |
+| Job | What Sales Process asks for | Used in | AI Rob file |
+|---|---|---|---|
+| Sales audit | Who has PULL, where deals die, the case study, the sales process and scripts, the first coaching | setup | `do-audit.md` |
+| Step materials | For one step of the sales process: the deck, the follow-up email, and the agreement where the deal closes | setup, weekly | `do-sales-deck.md`, `do-follow-up-email.md`, `do-order-form.md` |
+| Which call is this | Is this meeting a sales call, and which step of the sales process is it | morning, hourly | none yet |
+| Call plan | The plan and script for this call, fitted to this buyer, with the seller's coaching reminders | morning, hourly | first call with this person: `do-call-1-prep.md`; next call with the same champion: `do-call-2-prep.md` |
+| Sales deck | The deck for this call, as one self-contained HTML file | morning, hourly | `do-sales-deck.md` |
+| Buyer doc or agreement | What the buyer gets before or at this step | morning, hourly | buyer doc: `do-call-2-prep.md`; agreement: `do-order-form.md` |
+| Extreme deal review | The review of a call that just happened: PULL, coaching, the sales process, the next step | hourly | `extreme-deal-review.md` |
+| Follow-up email | The recap or follow-up after a call, from its review | hourly | `do-follow-up-email.md` |
+| Reply to a buyer | The reply to an email a buyer sent | hourly | `do-sales-email.md` |
+| Deal review | Which open deals need a move today, what the move is, and the draft | morning, hourly | `do-deal-review.md` |
+| Triage the email | From everything a run made, which items go in the founder's email, in what order, and why any are left out | morning, hourly | none yet |
+| Learn from an edit | What the founder changed in a draft before sending it, and what that says about how they write | morning | none yet |
+| Script versus approach | Across calls: where the seller follows the script and where they do something else, whether it matters, and whether to change the script, the approach, or both | weekly | `do-call-script.md` (UPDATE) |
+| Weekly review | Whether last week's changes worked, the bottleneck, what the week taught, and the changes that fix it | weekly | `do-plan.md` |
+| Case study catch-up | Everything that depends on a new case study, brought up to date | any run (`START.md` section 2) | none yet |
+| Founder's change | A change the founder asked for directly, made AI Rob's way | any run | `SKILL.md`, Founder overrides |
 
-If AI Rob's router has no procedure for a job, do what its own rule for that case says. Either way, that's a gap: follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
+The last column is the file AI Rob's router sends the job to today, so a run can check it read the right one. AI Rob's `SKILL.md` is still what decides; if it routes the job somewhere else, use that and note it in the run log.
+
+**A job with no AI Rob file ("none yet") is not AI Rob's words.** AI Rob's router then answers "by analogy", which is the model writing, not Rob's method. Its answer can still be used, but:
+- in the founder's email, everything from that job carries a gray line: "No AI Rob procedure for this yet: this part was written by analogy, not by Rob's method",
+- never present it as a procedure's output, and never use it to write coaching, a script, the case study or the sales process,
+- follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md` (a "no job" gap) the first time in a run.
 
 ## What Sales Process does with the answer
 
-- **Copy it, don't rewrite it.** Every file, field and message that holds a judgment is copied from what AI Rob produced. Never fill one in, shorten it into something new, or soften it. Each file written from AI Rob's answer starts with the line `> AI Rob: <the job>, YYYY-MM-DD`.
+- **Copy it, don't rewrite it.** Every file, field and message that holds a judgment is copied from what AI Rob produced. Never fill one in, shorten it into something new, or soften it. Each file written from AI Rob's answer starts with the line `> AI Rob: <the job> (<the AI Rob file it ran>), YYYY-MM-DD`, or `(no AI Rob procedure)` when there wasn't one.
 - **Never make a judgment yourself.** If AI Rob didn't answer something, leave it undone. Tell the founder in one line, and follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
 - **If AI Rob stops being reachable mid-run,** stop the run there and change nothing more in the brain. Tell the founder what didn't get done.
 

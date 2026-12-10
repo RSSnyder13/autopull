@@ -51,10 +51,9 @@ Before the first step, read `gtm/overrides.md` and `automations/settings.md` in 
 Every message Sales Process sends the founder contains the files themselves. Never send only a path or a link to the repo. The founder should never have to open GitHub to read their prep, a draft or a review.
 
 - **Send it by email** to the address in "Messages go to" in `automations/settings.md`, from the founder's own account to the founder.
-- **It looks the way `${CLAUDE_PLUGIN_ROOT}/EMAIL.md` says.** An HTML email from its template: a short "In this email" list on top, one card per item with what needs the founder first, drafts in their own box, and the full documents below. Never a wall of text, never Markdown symbols, never plain text alone.
+- **It looks the way `${CLAUDE_PLUGIN_ROOT}/EMAIL.md` says.** An HTML email from its template: a short "In this email" list on top, one card per item with what needs the founder first, drafts in their own box, and the full documents attached. Never a wall of text, never Markdown symbols, never plain text alone.
 - **AI Rob decides what's in it and in what order.** Every morning and hourly email is triaged first ("Triage the email" in `${CLAUDE_PLUGIN_ROOT}/TASKS.md`). Nothing goes in that AI Rob left out, and nothing is ordered by Sales Process.
-- **Text files go in the body.** Paste each relevant file in full, with its formatting kept (headings, lists, paragraphs), under the "full documents" part: the call plan and script, the drafted email, the review, the buyer doc, the agreement.
-- **HTML files go as attachments.** Attach a deck (`deck.html`) and any other `.html` file so it opens with one tap.
+- **Full documents go as attachments.** Each full document (the call plan and script, the review, the buyer doc, the agreement, the weekly report) is attached as its own HTML file, rendered as `EMAIL.md` says, so it opens with one tap and the email stays short. Attach a deck (`deck.html`) and any other `.html` file the same way. Nothing is left out: every file the founder would need is in the email, in the body or attached.
 - **Drafted emails to buyers** are pasted in full too. They also sit in the founder's email drafts, in the buyer's thread, ready to send.
 - **A push notification, if any, is one line** saying what's in the inbox ("Your prep for the 13:30 call with Woody is in your inbox").
 - **Paths go at the bottom.** The path where each file is saved goes in a footnote, never in place of the file.

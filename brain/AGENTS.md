@@ -11,7 +11,7 @@ This is the founder's GTM brain: everything known about who buys, why, how deals
 
 Also:
 - **Say what you couldn't check.** If a tool isn't connected, write "not connected", never a zero.
-- **Messages to the founder carry the files.** Paste the plan, the script, the draft or the review into the message and attach any deck. Never send only a path or a link to this repo. The plugin's `START.md` section 4 says what goes in, and its `EMAIL.md` how it looks.
+- **Messages to the founder carry the files.** Put the plan, the script, the draft or the review in the message: drafts in the body, full documents and decks attached as HTML files. Never send only a path or a link to this repo. The plugin's `START.md` section 4 says what goes in, and its `EMAIL.md` how it looks.
 - **Draft, never send,** unless the founder has said otherwise in an automation's `settings.md`.
 - **No secrets in this repo.** API keys and tokens stay in the tools or in `.env` (ignored by git).
 
