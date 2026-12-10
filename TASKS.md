@@ -1,6 +1,6 @@
 # Tasks
 
-The morning and hourly runs are built from these five tasks, and the founder can ask for any one of them on its own. Paths are in the founder's GTM brain; its `AGENTS.md` has the map. Every step marked **AI Rob** is a job run as `${CLAUDE_PLUGIN_ROOT}/AI-ROB.md` says, and every job gets the context from the brain that "Give AI Rob the context" in that file lists. Each step below names only what it adds on top of that. Whenever AI Rob has no job, asset or answer for something, follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
+The morning and hourly runs are built from these six tasks, and the founder can ask for any one of them on its own. Paths are in the founder's GTM brain; its `AGENTS.md` has the map. Every step marked **AI Rob** is a job run as `${CLAUDE_PLUGIN_ROOT}/AI-ROB.md` says, and every job gets the context from the brain that "Give AI Rob the context" in that file lists. Each step below names only what it adds on top of that. Whenever AI Rob has no job, asset or answer for something, follow `${CLAUDE_PLUGIN_ROOT}/FEEDBACK.md`.
 
 ## Prep a call
 
@@ -54,6 +54,16 @@ Look at the open deals the run names. In the morning, that's every `deals/*/deal
 
    Ask for a deal review: which deals need a move today, in what order, and what the move is. AI Rob decides what counts as quiet or stuck at each step, not Sales Process.
 3. **The move (AI Rob).** For each deal that needs one, have **AI Rob** draft it from the deal review, the deal's whole file and `gtm/writing.md`: a follow-up, a re-plan of the next step, going to someone else on the buying team, or closing the deal out. Save it as `deals/<deal>/drafts/YYYY-MM-DD-<move>.md`. If the settings allow, also put it in the founder's email drafts, in the thread. Add a timeline line and update `next_step`. If AI Rob closes a deal out, set `stage` to `lost` with the reason. Never delete a deal.
+
+## Triage the email
+
+Before the morning or hourly run sends anything, AI Rob decides what the founder sees and in what order. Sales Process doesn't put anything in the email, or order it, on its own.
+
+1. **List what the run made.** Every item, as facts only: the kind (a deal move, a call prep, a call review, a reply, a reminder, something waiting on the founder), who and the company, the time if it's a call, and the files it made or still has open (drafts that haven't gone out yet included).
+2. **Ask AI Rob (the "triage the email" job).** Give **AI Rob** the list, today's date and calendar, and for each item the deal's whole file and what the run made for it (the deal review, the plan, the review, the draft). Ask: which items go in the email, in what order (what needs the founder first), the one line for each, and for each item left out, why.
+3. **Record it.** Copy AI Rob's answer into the run's section of `automations/runs/YYYY-MM-DD.md`. The email is built from it as `${CLAUDE_PLUGIN_ROOT}/EMAIL.md` says: only the items AI Rob put in, in its order, and the ones it left out in one line at the bottom with its reasons.
+
+If AI Rob leaves everything out, send nothing.
 
 ## Learn from an edit
 
